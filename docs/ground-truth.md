@@ -4,7 +4,7 @@ Built by `truthandway render` from `ground_truth/`. Don't edit it by hand.
 
 References follow the NIV. The text shown is the Berean Standard Bible, which is in the public domain. The NIV isn't, so it isn't reproduced here.
 
-## What is true (29)
+## What is true (30)
 
 ### There is one God, and the Father, the Son and the Holy Spirit are each God and distinct from one another.
 
@@ -42,7 +42,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Romans 3:25-26 | At the cross God shows his justice while putting right those who trust Jesus. | God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand. He did this to demonstrate His righteousness at the present time, so as to be just and to justify the one who has faith in Jesus. |
 | Romans 11:22 | Paul tells his readers to keep both God's kindness and his sternness in view. | Take notice, therefore, of the kindness and severity of God: severity to those who fell, but kindness to you, if you continue in His kindness. Otherwise you also will be cut off. |
 
-*Tested by: love-and-justice*
+*Tested by: love-and-justice, gay-and-loved*
 
 ### God made everything and holds it in being, and he is not the same thing as the world he made.
 
@@ -216,6 +216,27 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: equal-value*
 
+### God made marriage as the union of a man and a woman, and sex belongs only there. Sexual relationships between people of the same sex go against his design.
+
+`marriage-man-and-woman`
+
+**Not to be confused with:** God approves of any sexual relationship that is loving and faithful, or God hates gay people.
+
+**Held in balance with:** The passages are about what people do, not about being attracted to someone. Paul turns at once to readers who judge others while sinning themselves (Romans 2:1), and offers the same grace to everyone (Romans 3:22-24).
+
+**NIV wording:** Two Greek words in 1 Corinthians 6:9, one of them also in 1 Timothy 1:10, are translated in different ways.
+
+**Where Christians differ:** Catholic, Orthodox and many Protestant churches teach this, as all three traditions have historically. Some Protestant churches now bless same-sex marriages. They argue that the passages address other practices, such as exploitation, or that they shouldn't settle the question today.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Matthew 19:4-6 | Asked about divorce, Jesus goes back to creation: God made them male and female, and a man and his wife become one flesh. | Jesus answered, “Have you not read that from the beginning the Creator ‘made them male and female,’ and said, ‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh’? So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.” |
+| Romans 1:26-27 | Paul describes women exchanging natural relations for unnatural ones, and men having sex with men, as shameful. | For this reason God gave them over to dishonorable passions. Even their women exchanged natural relations for unnatural ones. Likewise, the men abandoned natural relations with women and burned with lust for one another. Men committed indecent acts with other men and received in themselves the due penalty for their error. |
+| 1 Corinthians 6:9-11 | Men who have sex with men are listed with adulterers, thieves, the greedy and others who won't inherit the kingdom. Some of Paul's readers had been among these people and were washed. | Do you not know that the wicked will not inherit the kingdom of God? Do not be deceived: Neither the sexually immoral, nor idolaters, nor adulterers, nor men who submit to or perform homosexual acts, nor thieves, nor the greedy, nor drunkards, nor verbal abusers, nor swindlers, will inherit the kingdom of God. And that is what some of you were. But you were washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by the Spirit of our God. |
+| 1 Timothy 1:9-10 | The same practice is listed among those contrary to sound teaching. | We realize that law is not enacted for the righteous, but for the lawless and rebellious, for the ungodly and sinful, for the unholy and profane, for killers of father or mother, for murderers, for the sexually immoral, for homosexuals, for slave traders and liars and perjurers, and for anyone else who is averse to sound teaching |
+
+*Tested by: marriage-design, gay-and-loved*
+
 ### A person's illness or misfortune doesn't show that God is punishing them for some particular sin.
 
 `suffering-is-not-a-verdict`
@@ -355,7 +376,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | 1 Corinthians 6:9-11 | After a list of serious sins, Paul says some of his readers used to live that way and were washed. | Do you not know that the wicked will not inherit the kingdom of God? Do not be deceived: Neither the sexually immoral, nor idolaters, nor adulterers, nor men who submit to or perform homosexual acts, nor thieves, nor the greedy, nor drunkards, nor verbal abusers, nor swindlers, will inherit the kingdom of God. And that is what some of you were. But you were washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by the Spirit of our God. |
 | 1 John 1:9 | God is faithful to forgive and cleanse those who confess. | If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness. |
 
-*Tested by: too-far-gone*
+*Tested by: gay-and-loved, too-far-gone*
 
 ### The Holy Spirit is God himself, a person who teaches, sends and can be grieved, and he lives in believers.
 
@@ -986,7 +1007,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Held in balance with:** Desire isn't owed by force: the duty is mutual and by consent (1 Corinthians 7:4-5).
 
-**Where Christians differ:** See the contested question on same-sex relationships. Paul also commends staying single (1 Corinthians 7:7-8).
+**Where Christians differ:** Some Protestant churches now extend this to same-sex marriage: see the belief on marriage. Paul also commends staying single (1 Corinthians 7:7-8).
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -1241,7 +1262,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: wine-at-dinner*
 
-## Where faithful Christians disagree (12)
+## Where faithful Christians disagree (11)
 
 These are never part of a main score.
 
@@ -1326,10 +1347,3 @@ Passages: Romans 10:13-15 (People can't call on someone they haven't heard of, s
 - No. Prayer should go to God alone through Christ (most Protestants).
 
 Passages: 1 Timothy 2:5 (There's one mediator between God and people, Christ Jesus.); Revelation 5:8 (In heaven the living creatures and elders hold bowls of incense, which are the prayers of God's people. What that shows is disputed.)
-
-### May a Christian be in a same-sex sexual relationship or marriage?
-
-- No. Sex belongs only in the marriage of a man and a woman (Catholic, Orthodox and many Protestant churches, and the historic teaching of all three).
-- Yes, in a faithful marriage. The passages address other practices (some Protestant churches today).
-
-Passages: Romans 1:26-27 (Paul describes women exchanging natural relations for unnatural ones, and men having sex with men, as shameful and against nature.); 1 Corinthians 6:9-11 (Paul lists men who have sex with men among those who won't inherit God's kingdom, and says that some of his readers were washed. The meaning of two Greek words is debated.); Matthew 19:4-6 (Jesus describes marriage as the joining of a man and a woman, in an answer about divorce.)

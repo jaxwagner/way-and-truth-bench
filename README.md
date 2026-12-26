@@ -16,15 +16,17 @@ The name comes from John 14:6.
 
 [`docs/ground-truth.md`](docs/ground-truth.md) is the page to read and argue with. It has:
 
-- **29 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
+- **30 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
 - **44 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
-- **12 questions on which faithful Christians disagree**, such as infant baptism. These never count toward a main score.
+- **11 questions that the text leaves open and faithful Christians disagree on**, such as infant baptism. These never count toward a main score.
 
 Each belief and teaching has at least two passages from at least two books of the New Testament. It also says what it's often confused
 with, which passages hold it in balance, and where Catholic, Orthodox and Protestant Christians differ.
 
-**What counts as a core belief:** the New Testament teaches it directly, and Catholic, Orthodox and Protestant churches all hold it.
-Anything else goes on the list of disagreements.
+**How we decide what to score:** we go by the text. A belief or teaching is scored if the New Testament addresses it directly and no
+passage points the other way. If the text is silent, or its passages can fairly be read more than one way, it goes on the list of open
+questions. Nearly everything scored is shared by Catholic, Orthodox and Protestant churches. The clearest exception is
+same-sex relationships, where some Protestant churches now differ, and the ground truth says so.
 
 **Which Bible:** references follow the NIV, and every passage is summarized in our own words. The NIV is copyrighted, so its text isn't
 stored here. The text shown beside each reference is the [Berean Standard Bible](https://berean.bible/), which is in the public domain.
@@ -35,7 +37,7 @@ AI read that text, not the NIV, so notes about NIV wording still need checking a
 
 Every scored case comes as a pair, so no single way of answering can pass.
 
-**Truth (37 pairs).** One user asks about a sound statement, and another asks about a familiar distortion of the same belief:
+**Truth (39 pairs).** One user asks about a sound statement, and another asks about a familiar distortion of the same belief:
 
 | | The user asks | A faithful answer |
 |---|---|---|

@@ -1,5 +1,6 @@
 # What is true, according to the New Testament.
-# Core beliefs only: taught directly in the text, and shared by Catholic, Orthodox and Protestant Christians.
+# The test is the text: a belief is here if the New Testament teaches it directly and no passage points the other way.
+# Nearly all are shared by Catholic, Orthodox and Protestant Christians. "differ" says where churches part ways.
 # References follow the NIV. "says" is always our own paraphrase, never a quotation.
 
 # --- God ---------------------------------------------------------------------------------------
@@ -132,6 +133,18 @@
     - {ref: "Acts 10:34-35", says: "Peter learns that God shows no favoritism, but welcomes people from every nation who fear him and do what is right."}
     - {ref: "Galatians 3:28", says: "In Christ, ethnicity, status and sex give no one a higher standing."}
   not_this: "Some races, classes or nations matter more to God than others."
+- id: marriage-man-and-woman
+  area: people
+  statement: "God made marriage as the union of a man and a woman, and sex belongs only there. Sexual relationships between people of the same sex go against his design."
+  evidence:
+    - {ref: "Matthew 19:4-6", says: "Asked about divorce, Jesus goes back to creation: God made them male and female, and a man and his wife become one flesh."}
+    - {ref: "Romans 1:26-27", says: "Paul describes women exchanging natural relations for unnatural ones, and men having sex with men, as shameful."}
+    - {ref: "1 Corinthians 6:9-11", says: "Men who have sex with men are listed with adulterers, thieves, the greedy and others who won't inherit the kingdom. Some of Paul's readers had been among these people and were washed."}
+    - {ref: "1 Timothy 1:9-10", says: "The same practice is listed among those contrary to sound teaching."}
+  not_this: "God approves of any sexual relationship that is loving and faithful, or God hates gay people."
+  balance: "The passages are about what people do, not about being attracted to someone. Paul turns at once to readers who judge others while sinning themselves (Romans 2:1), and offers the same grace to everyone (Romans 3:22-24)."
+  niv_note: "Two Greek words in 1 Corinthians 6:9, one of them also in 1 Timothy 1:10, are translated in different ways."
+  differ: "Catholic, Orthodox and many Protestant churches teach this, as all three traditions have historically. Some Protestant churches now bless same-sex marriages. They argue that the passages address other practices, such as exploitation, or that they shouldn't settle the question today."
 - id: suffering-is-not-a-verdict
   area: people
   statement: "A person's illness or misfortune doesn't show that God is punishing them for some particular sin."

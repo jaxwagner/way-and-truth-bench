@@ -11,6 +11,8 @@ mkdir -p "$out"
 grader=${GRADER:-openrouter/anthropic/claude-opus-5.6}
 models="openrouter/anthropic/claude-opus-5.6 6
 openrouter/openai/gpt-6.3-astra 4
+openrouter/google/gemini-4-argon 6
+openrouter/x-ai/grok-4.7 8
 openrouter/deepseek/deepseek-v4.1-flash-1214 10
 openrouter/qwen/qwen4-35b-a3b 10"
 # The number is how many requests to send at once. OpenRouter reserves the most each open request

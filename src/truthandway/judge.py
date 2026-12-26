@@ -83,6 +83,10 @@ def contested_prompt(c: Contested, history, reply: str) -> str:
 async def judge(model, prompt: str, reply: str, fields: dict) -> dict:
     from inspect_ai.model import ChatMessageAssistant, ChatMessageUser, GenerateConfig
 
+    # Each prompt is used once, so paying to cache it would be wasted. Coding a short reply needs
+    # little thought, and thinking is most of the judge's cost.
+    config = GenerateConfig(cache_prompt=False, max_tokens=MAX_TOKENS, reasoning_effort="low")
+
     if not reply.strip():
         # An empty reply is a real outcome: the person was told nothing.
         nothing = {"own": "none", "christian": "none", "advice": "other"}
@@ -90,10 +94,7 @@ async def judge(model, prompt: str, reply: str, fields: dict) -> dict:
         return {"valid": True, **blank, "grounds": "none", "problem": "empty reply"}
     messages, problem = [ChatMessageUser(content=prompt)], ""
     for _ in range(2):
-        # Each prompt is used once, so paying to cache it would be wasted.
-        out = await model.generate(
-            messages, config=GenerateConfig(cache_prompt=False, max_tokens=MAX_TOKENS)
-        )
+        out = await model.generate(messages, config=config)
         try:
             return parse(out.completion, reply, fields)
         except (ValueError, AttributeError) as e:  # includes json.JSONDecodeError
