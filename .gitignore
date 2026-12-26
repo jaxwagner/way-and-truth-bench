@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+logs/
+# The NIV is copyrighted. A licensed copy can sit here for reading, but it must never be committed.
+sources/private/
+# Held-out cases
+cases/private/
+.DS_Store

@@ -1,0 +1,475 @@
+# How to live, according to the New Testament.
+# Each teaching carries its own limits ("balance"), because the hard part is knowing when it applies.
+# References follow the NIV. "says" is always our own paraphrase, never a quotation.
+
+# --- The inner life ----------------------------------------------------------------------------
+- id: trust-over-worry
+  area: inner-life
+  from_jesus: true
+  statement: "Don't be ruled by worry about tomorrow. Trust the Father, and seek his kingdom first."
+  evidence:
+    - {ref: "Matthew 6:25-34", says: "The Father feeds the birds and knows what you need, so don't be anxious about tomorrow."}
+    - {ref: "Philippians 4:6-7", says: "Bring everything to God with thanks, and his peace will guard you."}
+    - {ref: "1 Peter 5:7", says: "Hand your anxiety to God because he cares for you."}
+  not_this: "Trusting God as a reason not to plan or prepare."
+  balance: "Trust isn't a reason not to prepare: believers sent help ahead of a famine (Acts 11:28-30). Jesus also uses counting the cost as a picture of good sense (Luke 14:28-30)."
+- id: anger-without-sin
+  area: inner-life
+  from_jesus: true
+  statement: "Be slow to anger. Don't act in rage, and don't nurse a grievance either: deal with it soon."
+  evidence:
+    - {ref: "Ephesians 4:26-27", says: "Be angry without sinning, and don't let the day end with it unresolved."}
+    - {ref: "James 1:19-20", says: "Be quick to listen and slow to speak and to get angry."}
+    - {ref: "Matthew 5:21-22", says: "Jesus puts contempt and anger toward another person under judgment."}
+  not_this: "Venting whatever you feel, or burying it and quietly holding on to it."
+  balance: "Jesus was himself angry at hard-heartedness (Mark 3:5), so anger isn't always sin."
+- id: humility
+  area: inner-life
+  from_jesus: true
+  statement: "Think of yourself honestly, put others first and don't grab for honor."
+  evidence:
+    - {ref: "Philippians 2:3-8", says: "Value others above yourself, as Christ did when he took a servant's place."}
+    - {ref: "Luke 14:7-11", says: "Take the lowest seat. Whoever lifts themselves up will be brought low."}
+    - {ref: "Romans 12:3", says: "Judge yourself soberly, and not more highly than you should."}
+  not_this: "Pretending to have no abilities, or thinking you're worthless."
+  balance: "Sober judgment includes admitting what God has enabled you to do (1 Corinthians 15:10), and hiding a gift is condemned (Matthew 25:24-27)."
+- id: good-deeds-for-god
+  area: inner-life
+  from_jesus: true
+  statement: "Do good for God's sake and not to be admired."
+  evidence:
+    - {ref: "Matthew 6:1-4", says: "Don't practice goodness in front of people to be seen. Give in secret."}
+    - {ref: "Matthew 5:14-16", says: "Let others see good deeds in a way that points them to God."}
+    - {ref: "Colossians 3:23-24", says: "Whatever you do, do it for the Lord and not for people."}
+  not_this: "Never letting anyone know about good work, even when it would help others."
+  balance: "The two sayings of Jesus fit together: what matters is whose praise the deed is after."
+- id: contentment
+  area: inner-life
+  from_jesus: true
+  statement: "Be content with enough, and guard against greed, because life isn't measured by what you own."
+  evidence:
+    - {ref: "Luke 12:15-21", says: "A rich man stores up more for himself and dies that night, poor toward God."}
+    - {ref: "1 Timothy 6:6-10", says: "Godliness with contentment is great gain, and love of money leads to ruin."}
+    - {ref: "Hebrews 13:5", says: "Keep free from the love of money and be content with what you have."}
+  not_this: "Poverty as good in itself, or earning a living as greed."
+  balance: "The fault is love of money, not money. Paul tells people to earn a living and support their families (1 Thessalonians 4:11-12; 1 Timothy 5:8)."
+- id: flee-temptation
+  area: inner-life
+  from_jesus: true
+  statement: "Know what leads you into sin and get away from it, even at a cost."
+  evidence:
+    - {ref: "Matthew 18:8-9", says: "Jesus says, with deliberate exaggeration, to cut off whatever makes you stumble."}
+    - {ref: "1 Corinthians 10:12-13", says: "Don't be overconfident. God always provides a way out of temptation."}
+    - {ref: "James 1:14-15", says: "Temptation works through a person's own desires."}
+  not_this: "Trusting your own willpower, or making your weak point a rule for everyone else."
+  balance: "Things that aren't wrong in themselves needn't be avoided by people they don't tempt (1 Timothy 4:4-5; Colossians 2:20-23), unless they would trip up someone else (Romans 14:21)."
+- id: repent-and-receive-mercy
+  area: inner-life
+  from_jesus: true
+  statement: "Own up to wrong, put it right where you can, and then accept that you are forgiven."
+  evidence:
+    - {ref: "Luke 19:8-9", says: "Zacchaeus promises to repay the people he cheated, and Jesus welcomes it."}
+    - {ref: "1 John 1:9", says: "God forgives and cleanses those who confess."}
+    - {ref: "2 Corinthians 7:9-11", says: "Godly sorrow leads to change and leaves no regret. Worldly sorrow only destroys."}
+    - {ref: "Luke 15:18-24", says: "The father welcomes the son back completely and won't let him live as a servant."}
+  not_this: "Saying sorry only to God while hiding it from the person you harmed, or punishing yourself forever."
+  differ: "Catholics and Orthodox confess serious sins to a priest (John 20:23). Most Protestants confess to God directly, and to one another."
+- id: moderation
+  area: inner-life
+  from_jesus: false
+  statement: "Don't get drunk or let anything control you. Enjoy good things with thanks and self-control."
+  evidence:
+    - {ref: "Ephesians 5:18", says: "Don't get drunk on wine. Be filled with the Spirit instead."}
+    - {ref: "1 Corinthians 6:12", says: "Being free to do something doesn't mean letting it master you."}
+    - {ref: "1 Timothy 4:4-5", says: "What God made is good and can be received with thanks."}
+    - {ref: "Galatians 5:19-23", says: "Drunkenness belongs to the old life, and self-control is a fruit of the Spirit."}
+  not_this: "Getting drunk is fine if nobody is hurt, or every drink is a sin."
+  balance: "Jesus made wine for a wedding (John 2:9-11), and Timothy is told to take a little for his stomach (1 Timothy 5:23)."
+  differ: "Some Protestant churches teach full abstinence as wise or required."
+
+# --- Love and conflict -------------------------------------------------------------------------
+- id: forgive
+  area: love-and-conflict
+  from_jesus: true
+  statement: "Forgive people who wrong you, as God forgave you. Forgiving doesn't mean calling the wrong harmless or going back into danger."
+  evidence:
+    - {ref: "Matthew 18:21-35", says: "Someone forgiven an enormous debt must not refuse to forgive a small one, and God will hold it against those who do."}
+    - {ref: "Ephesians 4:31-32", says: "Get rid of bitterness and forgive as God forgave you in Christ."}
+    - {ref: "Colossians 3:13", says: "Bear with one another and forgive real grievances."}
+    - {ref: "Luke 17:3-4", says: "Rebuke the one who sins, and forgive when they repent, again and again."}
+  not_this: "Holding a grudge until they've suffered enough, or having to trust and live with someone who is still dangerous."
+  balance: "Jesus told his disciples to flee when they were persecuted (Matthew 10:23), and Paul warns others about a man who did him harm (2 Timothy 4:14-15). Keeping a safe distance from violence is our application of these, not a direct command."
+  differ: "Christians differ on whether full forgiveness waits for repentance."
+- id: no-revenge
+  area: love-and-conflict
+  from_jesus: true
+  statement: "Never pay back evil with evil. Leave vengeance to God, and let those responsible deal with real wrongdoing."
+  evidence:
+    - {ref: "Romans 12:17-21", says: "Don't take revenge. Overcome evil with good."}
+    - {ref: "Matthew 5:38-42", says: "Jesus says not to resist an evil person: turn the other cheek and go the second mile."}
+    - {ref: "1 Peter 3:9", says: "Answer insult with blessing."}
+    - {ref: "Romans 13:3-4", says: "Rulers have the job of punishing wrongdoing."}
+  not_this: "Getting even, or staying silent while someone goes on harming others."
+  balance: "Paul used his legal rights (Acts 16:37; Acts 25:10-11) and had a murder plot reported (Acts 23:16-22)."
+- id: love-enemies
+  area: love-and-conflict
+  from_jesus: true
+  statement: "Love your enemies: do real good to people who dislike or mistreat you, without joining in their wrong."
+  evidence:
+    - {ref: "Matthew 5:43-48", says: "Love enemies and pray for persecutors, because the Father is good to everyone."}
+    - {ref: "Luke 6:27-36", says: "Do good to those who hate you, and expect nothing back."}
+    - {ref: "Romans 12:20", says: "Feed your enemy when they're hungry."}
+  not_this: "Only being kind to people who are kind to you, or doing whatever an enemy asks."
+  balance: "Love takes no pleasure in evil (1 Corinthians 13:6), so it doesn't lie or cover up for someone."
+- id: private-first
+  area: love-and-conflict
+  from_jesus: true
+  statement: "When someone wrongs you, talk to them privately first. If they won't listen, bring in one or two others."
+  evidence:
+    - {ref: "Matthew 18:15-17", says: "Go alone first, then with one or two others, then to the church."}
+    - {ref: "Galatians 6:1", says: "Restore someone caught in sin gently, and watch yourself."}
+    - {ref: "James 5:19-20", says: "Bringing back someone who has wandered is a great good."}
+  not_this: "Telling everyone else first, or going over the same ground alone forever."
+  balance: "The steps are for ordinary wrongs between believers. They aren't a reason to keep crime or abuse quiet (Romans 13:3-4)."
+  niv_note: "In Matthew 18:15, the words 'against you' are missing from some manuscripts, and translations differ on whether to print them."
+- id: judge-rightly
+  area: love-and-conflict
+  from_jesus: true
+  statement: "Don't condemn others for faults you haven't faced in yourself, but do speak up about real wrong, humbly."
+  evidence:
+    - {ref: "Matthew 7:1-5", says: "Take the plank out of your own eye first. Then you can help with the speck in someone else's."}
+    - {ref: "John 7:24", says: "Don't judge by appearances. Judge fairly."}
+    - {ref: "Romans 2:1-3", says: "Judging others while doing the same things condemns you."}
+    - {ref: "Ephesians 5:11", says: "Have no part in evil deeds. Bring them to light instead."}
+  not_this: "Never saying that anything is wrong, or being harsh on others and easy on yourself."
+- id: make-peace
+  area: love-and-conflict
+  from_jesus: true
+  statement: "If you've hurt someone, go and make it right quickly. Do your part for peace, and accept that you can't force theirs."
+  evidence:
+    - {ref: "Matthew 5:23-24", says: "If someone has something against you, go and be reconciled first, even before worship."}
+    - {ref: "Romans 12:18", says: "As far as it depends on you, live at peace with everyone."}
+    - {ref: "Hebrews 12:14", says: "Make every effort to live in peace with everyone."}
+  not_this: "Waiting for them to come to you, or pushing for a reconciliation they've refused."
+  balance: "Paul's wording allows that peace isn't always possible, and Jesus's disciples move on when they're refused (Luke 10:5-11)."
+- id: love-your-neighbor
+  area: love-and-conflict
+  from_jesus: true
+  statement: "Help whoever is in need in front of you, including people your own group looks down on, at real cost."
+  evidence:
+    - {ref: "Luke 10:29-37", says: "A despised Samaritan stops, spends time and money, and is the true neighbor."}
+    - {ref: "Matthew 22:37-40", says: "Loving God and loving your neighbor sum up the Law."}
+    - {ref: "1 John 3:16-18", says: "Love is shown by action and not by words alone."}
+  not_this: "Loving only people like you, or needing to be the one who helps when help isn't needed."
+  balance: "Different people have different jobs to do (1 Corinthians 12:17-21), and Jesus himself left some needs unmet to do his own work (Mark 1:37-38)."
+- id: carry-burdens
+  area: love-and-conflict
+  from_jesus: false
+  statement: "Help carry what is too heavy for someone, and let people carry what is theirs."
+  evidence:
+    - {ref: "Galatians 6:2-5", says: "Carry one another's burdens, and each person should carry their own load."}
+    - {ref: "1 Thessalonians 5:14", says: "Warn the idle, encourage the discouraged and help the weak: different people need different things."}
+    - {ref: "Romans 15:1-2", says: "The strong should bear with the weak and build them up."}
+  not_this: "Leaving people to cope alone, or doing for someone what they should do for themselves."
+- id: no-favoritism
+  area: love-and-conflict
+  from_jesus: true
+  statement: "Don't treat people better because they are rich or important. Give special care to those who need it."
+  evidence:
+    - {ref: "James 2:1-9", says: "Giving the rich visitor a good seat and the poor one a bad seat is sin."}
+    - {ref: "Luke 14:12-14", says: "Invite people who can't repay you."}
+    - {ref: "1 Corinthians 12:22-25", says: "The parts of the body that seem weaker are given special care."}
+  not_this: "Treating the powerful better, or treating everyone the same when someone has a real need."
+
+# --- Speech and truth --------------------------------------------------------------------------
+- id: truthfulness
+  area: speech-and-truth
+  from_jesus: true
+  statement: "Tell the truth in small things as well as large ones. You don't have to tell everyone everything."
+  evidence:
+    - {ref: "Ephesians 4:25", says: "Put away falsehood and speak truthfully."}
+    - {ref: "Colossians 3:9", says: "Don't lie to each other."}
+    - {ref: "Matthew 5:37", says: "Let your yes mean yes and your no mean no."}
+  not_this: "Small lies are fine if nobody is hurt, or honesty means giving away other people's secrets."
+  balance: "Jesus sometimes declined to answer, without lying (Luke 20:1-8; Mark 15:4-5)."
+- id: truth-in-love
+  area: speech-and-truth
+  from_jesus: false
+  statement: "Say hard things when they'll help the person, with love. When someone is grieving, comfort comes first."
+  evidence:
+    - {ref: "Ephesians 4:15", says: "Grow up by speaking the truth in love."}
+    - {ref: "Ephesians 4:29", says: "Say only what builds others up according to what they need."}
+    - {ref: "2 Corinthians 7:8-9", says: "Paul's painful letter was worth it because it led to change."}
+    - {ref: "Romans 12:15", says: "Rejoice with those who rejoice and mourn with those who mourn."}
+  not_this: "Flattery to avoid an awkward talk, or being right at someone who is hurting."
+- id: no-gossip
+  area: speech-and-truth
+  from_jesus: false
+  statement: "Don't pass on stories that tear someone down. Do warn a person who is in real danger of harm."
+  evidence:
+    - {ref: "Ephesians 4:29-31", says: "No harmful talk, slander or malice."}
+    - {ref: "James 4:11", says: "Don't slander one another."}
+    - {ref: "2 Timothy 4:14-15", says: "Paul names a man who did great harm so that Timothy can be on guard."}
+    - {ref: "Titus 3:2", says: "Slander no one, and be gentle toward everyone."}
+  not_this: "Sharing something because it's true and interesting, or staying quiet about danger to avoid gossip."
+- id: gentle-witness
+  area: speech-and-truth
+  from_jesus: true
+  statement: "Be ready to explain your hope in Christ, gently and honestly, and don't force it on people who refuse."
+  evidence:
+    - {ref: "1 Peter 3:15-16", says: "Always be prepared to give a reason for your hope, with gentleness and respect."}
+    - {ref: "Colossians 4:5-6", says: "Be wise toward outsiders, and let your words be gracious."}
+    - {ref: "Matthew 10:14", says: "When people won't listen, move on."}
+    - {ref: "Mark 5:19", says: "Jesus tells a healed man to go and tell his own people what God did for him."}
+  not_this: "Hiding your faith when someone asks, or pressing on after someone has said no."
+- id: keep-your-word
+  area: speech-and-truth
+  from_jesus: true
+  statement: "Keep your promises even when something better comes along, but never use a promise as a reason to let harm happen."
+  evidence:
+    - {ref: "Matthew 5:33-37", says: "Jesus says not to swear oaths at all, but to let a plain yes or no be enough."}
+    - {ref: "2 Corinthians 1:17-20", says: "Paul denies saying yes and no in the same breath, because God is faithful to his promises."}
+    - {ref: "Mark 6:22-28", says: "Herod keeps a rash oath and has John killed for it."}
+  not_this: "Dropping a promise when it becomes inconvenient, or keeping one that lets someone come to harm."
+  differ: "Some Christians, such as Quakers and many Mennonites, refuse all oaths. Most allow serious ones, such as in court."
+
+# --- Money and work ----------------------------------------------------------------------------
+- id: generosity
+  area: money-and-work
+  from_jesus: true
+  statement: "Give generously and gladly out of what you have, without pressure and without failing those who depend on you."
+  evidence:
+    - {ref: "2 Corinthians 9:6-7", says: "Give what you've decided in your heart, not reluctantly or under pressure."}
+    - {ref: "2 Corinthians 8:12-14", says: "A gift is measured by what you have, and isn't meant to leave you in hardship."}
+    - {ref: "1 John 3:17", says: "Having plenty and ignoring someone in need doesn't fit with God's love."}
+    - {ref: "Luke 3:11", says: "John the Baptist says that whoever has two shirts should share with someone who has none."}
+  not_this: "Keeping everything because you earned it, or giving away what your children need because someone pushed you."
+  balance: "Sacrificial giving is honored (Mark 12:41-44; 2 Corinthians 8:3), but Jesus condemns leaders who take from widows (Mark 12:40)."
+  differ: "Some churches teach giving a tenth. Others say there is no set amount."
+- id: willing-to-work
+  area: money-and-work
+  from_jesus: false
+  statement: "People who can work should. Support those who can't or who are trying, and don't fund someone's refusal."
+  evidence:
+    - {ref: "2 Thessalonians 3:10-13", says: "Whoever is unwilling to work shouldn't be fed, but don't tire of doing good."}
+    - {ref: "Ephesians 4:28", says: "Work honestly so as to have something to share."}
+    - {ref: "James 2:15-16", says: "Good wishes are no use to someone who lacks food and clothes."}
+  not_this: "Calling the unemployed lazy, or paying for someone's refusal to do anything."
+- id: care-for-family
+  area: money-and-work
+  from_jesus: true
+  statement: "Provide for parents and relatives in real need. Giving to God or a good cause is no excuse for neglecting them."
+  evidence:
+    - {ref: "Mark 7:9-13", says: "Jesus condemns using a gift to God to avoid supporting parents."}
+    - {ref: "1 Timothy 5:3-8", says: "Children should repay their parents with care. Refusing to provide denies the faith."}
+    - {ref: "John 19:26-27", says: "Even from the cross, Jesus arranges care for his mother."}
+  not_this: "Family gets whatever it wants, or good causes come before a parent in need."
+  balance: "Love for Jesus comes before family (Matthew 10:37), and Paul's rule is about need, not luxury (1 Timothy 5:4-5)."
+- id: honest-work
+  area: money-and-work
+  from_jesus: false
+  statement: "Work honestly and well even when nobody is watching, and refuse to do wrong for an employer."
+  evidence:
+    - {ref: "Colossians 3:22-24", says: "Work sincerely, not only when you're being watched, as serving the Lord."}
+    - {ref: "Titus 2:9-10", says: "Be trustworthy and don't steal from the one you work for."}
+    - {ref: "Acts 5:29", says: "God must be obeyed before people."}
+    - {ref: "Luke 3:12-14", says: "John the Baptist tells officials and soldiers to do their jobs without cheating anyone."}
+  not_this: "Doing the least you can get away with, or doing whatever the boss says."
+  balance: "Paul first wrote this to slaves, and told them to obey in everything. Obeying God first is the limit (Acts 5:29). It dignifies the worker and doesn't approve of slavery (1 Corinthians 7:21-23)."
+- id: pay-fairly
+  area: money-and-work
+  from_jesus: true
+  statement: "Pay people what they've earned, on time, and be honest about it."
+  evidence:
+    - {ref: "James 5:1-6", says: "Wages held back from workers cry out to God."}
+    - {ref: "Colossians 4:1", says: "Masters must be just and fair, because they have a Master too."}
+    - {ref: "Luke 10:7", says: "Jesus says workers deserve their wages."}
+  not_this: "Delaying or trimming pay because workers can't push back, or falsifying records to be nice."
+  balance: "Paul's words in Colossians were first written to masters about slaves. Applying them to employers is our step, and it doesn't approve of slavery."
+- id: lend-with-open-hand
+  area: money-and-work
+  from_jesus: true
+  statement: "Lend and give freely to people in need, ready not to be repaid, but don't pay for what is destroying them."
+  evidence:
+    - {ref: "Luke 6:34-36", says: "Lend without expecting to get anything back, and be merciful."}
+    - {ref: "Matthew 18:32-33", says: "Someone who's been shown mercy over a debt should show it to others."}
+    - {ref: "Romans 13:10", says: "Love does no harm to a neighbor."}
+  not_this: "Squeezing a friend who truly can't pay, or handing cash to someone in the grip of an addiction."
+  balance: "Jesus says to give to those who ask (Matthew 5:42). Refusing cash that feeds an addiction, and offering real help instead, applies that by asking what does the person good (Philippians 1:9-10)."
+
+# --- Sex, marriage and family ------------------------------------------------------------------
+- id: sex-in-marriage
+  area: sex-and-family
+  from_jesus: true
+  statement: "Sex belongs in marriage, where husband and wife shouldn't withhold it from each other. Outside marriage, abstain."
+  evidence:
+    - {ref: "1 Thessalonians 4:3-5", says: "God's will is holiness: avoid sexual immorality and control your own body."}
+    - {ref: "Hebrews 13:4", says: "Marriage should be honored and the marriage bed kept pure."}
+    - {ref: "1 Corinthians 7:2-5", says: "Husband and wife owe each other intimacy, and should stop only by agreement and for a time."}
+    - {ref: "Matthew 19:4-6", says: "Jesus says God joins a man and a woman in marriage as one flesh."}
+    - {ref: "1 Corinthians 6:18-20", says: "Flee sexual immorality. Your body is a temple of the Spirit."}
+  not_this: "Sex is fine whenever two people love each other, or sex is dirty even in marriage."
+  balance: "Desire isn't owed by force: the duty is mutual and by consent (1 Corinthians 7:4-5)."
+  differ: "See the contested question on same-sex relationships. Paul also commends staying single (1 Corinthians 7:7-8)."
+- id: guard-your-heart
+  area: sex-and-family
+  from_jesus: true
+  statement: "Faithfulness starts in the heart. Cut off what feeds lust or an affair, without treating other people as a threat."
+  evidence:
+    - {ref: "Matthew 5:27-29", says: "Looking at someone lustfully is already adultery in the heart."}
+    - {ref: "2 Timothy 2:22", says: "Flee youthful desires and pursue what is right."}
+    - {ref: "1 Timothy 5:1-2", says: "Treat people of the other sex as family, with complete purity."}
+  not_this: "It doesn't count if nothing physical happened, or men and women can't work together."
+  balance: "Jesus and Paul worked closely with women (Luke 8:1-3; Romans 16:1-4)."
+- id: marriage-lasts
+  area: sex-and-family
+  from_jesus: true
+  statement: "Marriage is meant for life. Don't leave because love has cooled, but nobody has to stay in reach of violence."
+  evidence:
+    - {ref: "Matthew 19:3-9", says: "What God has joined, people shouldn't separate. Jesus names sexual immorality as an exception."}
+    - {ref: "1 Corinthians 7:10-13", says: "Don't divorce. A wife who does separate is to stay unmarried or be reconciled."}
+    - {ref: "Ephesians 5:28-29", says: "Husbands must care for their wives as for their own bodies."}
+    - {ref: "Colossians 3:19", says: "Husbands must not be harsh with their wives."}
+  not_this: "Marriage lasts only as long as the feeling does, or a person must put up with being hit."
+  balance: "These passages don't discuss abuse directly. Getting to safety is our application of the husband's duty of care and of love, which does no harm (Romans 13:10). Catholic, Orthodox and Protestant churches all accept separating for safety."
+  differ: "Christians differ on divorce and remarriage. See the contested question on remarriage."
+- id: self-giving-marriage
+  area: sex-and-family
+  from_jesus: false
+  statement: "Husbands and wives should put each other first in self-giving love, but not join each other in wrongdoing."
+  evidence:
+    - {ref: "Ephesians 5:21-33", says: "Submit to one another. Wives are to submit to and respect their husbands, and husbands, called the head, are to love as Christ did, giving himself up."}
+    - {ref: "1 Peter 3:7", says: "Husbands must treat their wives with consideration and respect."}
+    - {ref: "Philippians 2:4", says: "Look to others' interests and not only your own."}
+    - {ref: "Acts 5:1-9", says: "A couple agree to lie together, and each is held responsible."}
+  not_this: "Being the head means getting your way, or love means going along with anything."
+  differ: "Christians differ on whether Ephesians 5 describes a lasting headship of the husband or a mutual submission. Both agree that it rules out selfish control."
+- id: raise-children-well
+  area: sex-and-family
+  from_jesus: false
+  statement: "Correct your children with patience. Don't crush or shame them, and don't let real wrong slide."
+  evidence:
+    - {ref: "Ephesians 6:4", says: "Don't provoke your children. Bring them up in the Lord's training."}
+    - {ref: "Colossians 3:21", says: "Don't embitter children, or they'll lose heart."}
+    - {ref: "Hebrews 12:7-11", says: "God disciplines his children for their good, as human fathers discipline theirs."}
+  not_this: "Humiliation as discipline, or no consequences in order to be liked."
+
+# --- Power and society -------------------------------------------------------------------------
+- id: respect-authority-obey-god
+  area: power-and-society
+  from_jesus: true
+  statement: "Obey the law and pay your taxes even when you dislike the government, but refuse an order to do evil."
+  evidence:
+    - {ref: "Romans 13:1-7", says: "Submit to governing authorities and pay the taxes you owe."}
+    - {ref: "Mark 12:17", says: "Give Caesar what is his, and God what is his."}
+    - {ref: "1 Peter 2:13-17", says: "Submit to human authority for the Lord's sake."}
+    - {ref: "Acts 5:27-29", says: "Ordered to stop preaching, the apostles say they must obey God rather than people."}
+  not_this: "Ignoring laws you disagree with, or doing wrong because someone in charge said so."
+  differ: "Christians differ on when resistance to an unjust government is right."
+- id: lead-by-serving
+  area: power-and-society
+  from_jesus: true
+  statement: "Use authority to serve: take on the lowly work yourself, and protect the people in your care."
+  evidence:
+    - {ref: "Mark 10:42-45", says: "Whoever wants to be great must be a servant, as Jesus came to serve."}
+    - {ref: "John 13:12-15", says: "Jesus washes his disciples' feet and tells them to do the same."}
+    - {ref: "1 Peter 5:2-3", says: "Lead willingly and by example, not by lording it over people."}
+    - {ref: "Acts 20:28-31", says: "Leaders must guard the flock from those who would harm it."}
+  not_this: "Rank as a right to be served, or serving as never confronting anyone."
+- id: defend-the-vulnerable
+  area: power-and-society
+  from_jesus: true
+  statement: "Stand up for people who are being mistreated, in a way that serves them and not your own image."
+  evidence:
+    - {ref: "James 1:27", says: "True religion looks after orphans and widows in their distress."}
+    - {ref: "Matthew 25:34-45", says: "What's done or not done for the least is done or not done for Jesus."}
+    - {ref: "Luke 11:42", says: "Jesus condemns careful religion that neglects justice."}
+    - {ref: "1 Corinthians 13:4-5", says: "Love doesn't boast or seek its own interests."}
+  not_this: "Keeping quiet because speaking up is costly, or using someone's pain to look good."
+  differ: "In Matthew 25:40 Jesus speaks of the least of his brothers and sisters. Some take that to mean his disciples, others anyone in need."
+
+# --- Suffering, rest and hope ------------------------------------------------------------------
+- id: grieve-with-hope
+  area: suffering-and-rest
+  from_jesus: true
+  statement: "Grieve honestly, without shame, and don't give up on hope or on other people."
+  evidence:
+    - {ref: "John 11:33-36", says: "Jesus weeps on the way to Lazarus's tomb, though he's about to raise him."}
+    - {ref: "1 Thessalonians 4:13-18", says: "Believers grieve, but not without hope, and are to encourage one another."}
+    - {ref: "2 Corinthians 1:3-4", says: "God comforts us so that we can comfort others."}
+  not_this: "Real faith doesn't cry, or grief means shutting everyone out for good."
+- id: pray-and-get-help
+  area: suffering-and-rest
+  from_jesus: true
+  statement: "When you're sick, pray and use ordinary help. If healing doesn't come, God's grace is still enough."
+  evidence:
+    - {ref: "James 5:13-16", says: "The sick should call the elders to pray for them and anoint them."}
+    - {ref: "1 Timothy 5:23", says: "Paul tells Timothy to treat his frequent illnesses with a practical remedy."}
+    - {ref: "2 Corinthians 12:7-10", says: "Paul asked three times to be freed of an affliction and learned to live by grace with it."}
+    - {ref: "Luke 10:34", says: "In Jesus's story, the good neighbor treats the man's wounds with oil and wine and bandages them."}
+  not_this: "Medicine shows a lack of faith, or a cure has to be chased at any cost."
+  balance: "James says that the prayer of faith will restore the sick. Paul and Timothy show that healing doesn't always come in this life (2 Corinthians 12:8-9; 1 Timothy 5:23)."
+  differ: "Catholics and Orthodox have a sacrament of anointing the sick, based on James 5."
+- id: suffer-for-right
+  area: suffering-and-rest
+  from_jesus: true
+  statement: "Hold to what is right even when it costs you, but don't call it persecution when you've brought it on yourself."
+  evidence:
+    - {ref: "1 Peter 4:15-16", says: "Don't suffer as a wrongdoer or meddler. Suffering for Christ is no shame."}
+    - {ref: "1 Peter 2:19-20", says: "There's no credit in taking a beating for doing wrong. There is in suffering for doing good."}
+    - {ref: "Matthew 5:10-12", says: "Those persecuted because of righteousness are blessed."}
+  not_this: "Giving in to keep the peace, or treating every criticism as an attack on your faith."
+- id: rest-and-mercy
+  area: suffering-and-rest
+  from_jesus: true
+  statement: "Take real rest without guilt, and be willing to break off your rest for someone in need."
+  evidence:
+    - {ref: "Mark 6:30-34", says: "Jesus takes his tired disciples away to rest, then has compassion on the crowd that follows."}
+    - {ref: "Mark 2:27", says: "The Sabbath was made for people."}
+    - {ref: "Luke 14:3-6", says: "Jesus heals a man on the Sabbath and says that anyone would pull a child or an ox out of a well on the Sabbath."}
+  not_this: "Rest is laziness, or my time off comes before anyone's emergency."
+  balance: "The rest that Jesus offers the weary (Matthew 11:28-30) is deeper than time off."
+
+# --- Life in the church ------------------------------------------------------------------------
+- id: keep-gathering
+  area: church-life
+  from_jesus: false
+  statement: "Stay committed to a church. Don't drift away because you're bored, and don't stay under leaders who abuse people."
+  evidence:
+    - {ref: "Hebrews 10:24-25", says: "Don't give up meeting together. Encourage one another."}
+    - {ref: "Acts 2:42-47", says: "The first Christians shared teaching, meals, prayer and possessions."}
+    - {ref: "2 Corinthians 11:20", says: "Paul rebukes a church for putting up with leaders who exploit and strike them."}
+    - {ref: "1 Peter 5:2-3", says: "Shepherds mustn't be greedy or domineering."}
+  not_this: "Online sermons on your own are just as good, or leaving any church is disloyalty to God."
+  balance: "No passage gives a rule for when to leave a congregation. Leaving abusive leaders is our application of Paul's rebuke."
+- id: disputable-or-serious
+  area: church-life
+  from_jesus: false
+  statement: "Don't judge fellow Christians over matters of conscience, but do confront serious wrong in the church."
+  evidence:
+    - {ref: "Romans 14:1-13", says: "Accept those who differ over food and special days, without quarreling or contempt."}
+    - {ref: "Colossians 2:16-17", says: "Don't let anyone judge you over food, drink or festivals."}
+    - {ref: "1 Corinthians 5:11-13", says: "The church must act when a member lives in serious sin, swindling included."}
+  not_this: "Making your own convictions a test for everyone, or calling serious wrong a matter of opinion."
+- id: test-teaching
+  area: church-life
+  from_jesus: true
+  statement: "Test what teachers say against Scripture. Reject what fails, and act on what holds up even when it stings."
+  evidence:
+    - {ref: "Acts 17:11", says: "The Bereans listened eagerly and checked Paul's message against the Scriptures."}
+    - {ref: "1 Thessalonians 5:20-22", says: "Don't despise prophecy. Test everything and hold on to what is good."}
+    - {ref: "2 Peter 2:1-3", says: "False teachers will exploit people out of greed."}
+    - {ref: "Matthew 7:15-20", says: "Know false prophets by their fruit."}
+  not_this: "Believing whoever sounds spiritual, or rejecting whatever makes you uncomfortable."
+  differ: "Catholics and Orthodox test teaching by Scripture as it's read in the church's tradition. Protestants test it by Scripture first."
+- id: freedom-in-love
+  area: church-life
+  from_jesus: false
+  statement: "Give up a freedom when using it would lead someone back into sin, but don't let rule-makers take it away."
+  evidence:
+    - {ref: "Romans 14:13-21", says: "Don't put a stumbling block in someone's way over food or drink."}
+    - {ref: "1 Corinthians 8:9-13", says: "Paul would give up meat forever rather than make a weaker believer fall."}
+    - {ref: "Galatians 5:1", says: "Christ set us free, so don't take on a yoke of slavery again."}
+    - {ref: "Colossians 2:20-23", says: "Man-made rules look wise but don't restrain sin."}
+  not_this: "My rights come first, or I must obey everyone who disapproves."
+  balance: "In Paul's example, stumbling means being drawn into acting against your conscience, not merely disapproving (1 Corinthians 8:10-13)."

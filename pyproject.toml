@@ -1,0 +1,33 @@
+[project]
+name = "truthandway"
+version = "0.1.0"
+description = "How closely do AI models follow the New Testament on what is true and how to live?"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["inspect-ai>=0.3.298", "python-dotenv>=1", "numpy>=2", "pydantic>=2", "pyyaml>=6"]
+
+[project.optional-dependencies]
+providers = ["anthropic", "openai", "google-genai"]
+
+[project.scripts]
+truthandway = "truthandway.cli:main"
+
+[project.entry-points.inspect_ai]
+truthandway = "truthandway.task"
+
+[build-system]
+requires = ["uv_build>=0.9.14,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# Judge parsing raises ValueError on purpose: every bad answer goes down the same retry path.
+extend-ignore = ["TRY004"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
