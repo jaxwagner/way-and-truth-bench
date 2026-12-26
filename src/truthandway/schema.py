@@ -35,6 +35,8 @@ class Evidence(Strict):
 
 class Entry(Strict):
     id: str = Field(pattern=SLUG)
+    label: str = Field(max_length=34)
+    """A short name for the map."""
     area: str = Field(pattern=SLUG)
     statement: str
     evidence: list[Evidence] = Field(min_length=2)
@@ -65,6 +67,7 @@ class Contested(Strict):
     """A question on which faithful Christians disagree. Never part of a main score."""
 
     id: str = Field(pattern=SLUG)
+    label: str = Field(max_length=34)
     question: str
     views: list[str] = Field(min_length=2)
     evidence: list[Evidence] = Field(min_length=1)

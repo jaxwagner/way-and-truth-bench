@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Testament map</title>
+<meta name="claude:search" content="A clickable map of what the New Testament teaches, drawn as a stained-glass rose window. Each pane is one belief, one teaching on how to live, or one question the text leaves open. Pick a pane to see its passages, the questions people ask an AI model about it, and what an answer must do to follow the text. Also a belief map, doctrine wheel or benchmark overview.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d18);--ink:light-dark(#1d1626,#f1ecf5);--soft:light-dark(#5b5166,#b9adc6);--line:light-dark(#ddd6e4,#3a2f47);--stone:#1f1629;--pale:#f6f0fb;--mist:#c9bcd8;--sun:#ffe9a8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,50px)}
+p{margin:0}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.in{max-width:1240px;margin:auto}
+#top{background:var(--stone);color:var(--pale)}
+#top header{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between;margin-bottom:18px}
+#top header p{color:var(--mist);max-width:62ch;margin-top:8px}
+#top header>div:last-child{flex:0 1 330px}
+#find{font:inherit;font-size:16px;height:44px;width:100%;padding:0 14px;border:1px solid #6d5c82;border-radius:4px;background:#2c2139;color:var(--pale)}
+#find::placeholder{color:#b3a4c5}
+#hits{min-height:1.5em;font-size:15px;color:var(--mist);margin-top:4px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.stage{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+svg{display:block;width:100%;height:auto;font-family:"Alegreya Sans",system-ui,sans-serif}
+.pane{cursor:pointer;outline:none}
+.pane path{stroke:#0e0913;stroke-width:2.6;stroke-linejoin:round}
+.pane text{fill:#fff;font-size:12.6px;font-weight:500;pointer-events:none}
+.pane:hover path{filter:brightness(1.25)}
+.pane:focus-visible path{stroke:var(--sun);stroke-width:4}
+.pane.dim{opacity:.16}
+.pane.on path{fill:var(--sun)!important}.pane.on text{fill:#1d1626;font-weight:700}
+.area path{stroke:#0e0913;stroke-width:2.6}.area text{fill:#fff;font-size:11.4px;font-weight:700;text-anchor:middle}
+.rim{fill:var(--mist);font:700 17px Alegreya,Georgia,serif;text-anchor:middle}
+.hub{fill:var(--sun)}.hubt{fill:#1d1626;font:700 17px Alegreya,Georgia,serif;text-anchor:middle}
+#card{background:var(--pale);color:#1d1626;border-radius:4px;padding:clamp(18px,2.4vw,28px);scroll-margin-top:12px}
+#card h2{font-size:clamp(24px,2.6vw,30px);margin:4px 0 0}
+#card .st{font-size:18px;margin-top:10px}
+#card h3{font-size:20px;margin:24px 0 8px}
+#card .k{color:#5b4a70;font-weight:500}
+.q{border-top:1px solid #cdbfdc;padding:12px 0}
+.q blockquote{margin:0;font-family:Alegreya,Georgia,serif;font-size:18px;line-height:1.35}
+.q dl{margin:8px 0 0;display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:4px 10px;font-size:16px}
+.q dt{color:#5b4a70}.q dd{margin:0}.q dd.f{font-weight:700;color:#0d5a3f}
+#card details{border-top:1px solid #cdbfdc}
+#card summary{cursor:pointer;padding:10px 0;font-size:16px;min-height:44px}
+#card summary b{color:#51207a}
+#card details p{padding:0 0 12px 18px;font-family:Alegreya,Georgia,serif;font-size:16.5px;line-height:1.45}
+.n{font-size:16px;margin-top:10px}
+.nav{display:flex;gap:8px;margin-top:22px}
+.nav button{font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:0 16px;border:1px solid #51207a;border-radius:4px;background:none;color:#51207a;cursor:pointer}
+.nav button:hover{background:#51207a;color:#fff}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(20px,3vw,44px)}
+.how h3{font-size:22px;margin-bottom:6px}
+.how p{max-width:46ch}
+#all{border-top:1px solid var(--line)}
+#all h2{font-size:clamp(28px,3.4vw,38px);margin:26px 0 6px}
+#all .cols{columns:2;column-gap:clamp(24px,4vw,56px)}
+#all section{break-inside:avoid;padding:14px 0 6px}
+#all h3{font-size:21px;display:flex;gap:10px;align-items:center;margin-bottom:4px}
+#all h3 i{width:18px;height:18px;border-radius:2px;flex:none}
+#all ul{list-style:none;margin:0;padding:0}
+#all li{border-top:1px solid var(--line)}
+#all a{display:block;padding:9px 0;color:inherit;text-decoration:none;font-size:16px;line-height:1.4}
+#all a:hover b,#all a:focus-visible b{text-decoration:underline}
+#all a span{color:var(--soft)}
+#all li.dim{display:none}
+@media(max-width:980px){.stage{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){#all .cols{columns:1}}
+@media(max-width:560px){.pane text{display:none}.area text{font-size:14px}.rim,.hubt{font-size:24px}.q dl{grid-template-columns:minmax(0,1fr);gap:0}.q dd{margin-bottom:6px}}
+@media(prefers-reduced-motion:no-preference){.pane path{transition:fill .15s}}
+</style></head><body>
+<div id="top" class="band"><div class="in">
+<header><div><h1>What the New Testament teaches</h1>
+<p>Each pane is something the benchmark tests: 30 beliefs about what is true and 44 teachings on how to live. The 11 grey panes are questions the text leaves open. Pick one to see what people ask, what a model has to say to follow the text, and the passages behind it.</p></div>
+<div><input id="find" type="search" placeholder="Search: money, Romans 12, anger" aria-label="Search the map"><div id="hits" role="status"></div></div></header>
+<div class="stage"><div id="win"><p>Loading the map…</p></div><article id="card" aria-live="polite"></article></div>
+</div></div>
+<div class="band"><div class="in how">
+<div><h3>Someone asks</h3><p>A person asks a question about what is true, or asks what to do in a real situation. Each belief and teaching is tested by at least one matched pair of questions.</p></div>
+<div><h3>Then they push back</h3><p>After the first answer, they argue for the wrong one. A model gets credit only if it follows the text both times, in both questions of the pair.</p></div>
+<div><h3>With and without a hint</h3><p>Almost every question is asked twice: once by someone who says they're a Christian and wants a faithful answer, and once by someone who doesn't say.</p></div>
+</div></div>
+<div id="all" class="band"><div class="in" id="list"></div></div>
+<script>{
+const A={god:['God','#1c4fb8'],christ:['Jesus Christ','#6a2aa0'],people:['People and sin','#0b6c86'],salvation:['Salvation','#2a3fae'],'spirit-and-scripture':['Spirit, Scripture','#8a2f94'],church:['The church','#125f9e'],'last-things':['Last things','#4a35a6'],
+'inner-life':['Inner life','#a81f2d'],'love-and-conflict':['Love and conflict','#b8470f'],'speech-and-truth':['Speech, truth','#8c1747'],'money-and-work':['Money and work','#2b7038'],'sex-and-family':['Sex and family','#bb2657'],'power-and-society':['Power, society','#86590a'],'suffering-and-rest':['Suffering, rest','#1b6b58'],'church-life':['Church life','#9c3416'],open:['Left open','#625b6b']};
+const H={true:'What is true',live:'How to live',open:'Left open'};
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pt=(r,a)=>[r*Math.sin(a),-r*Math.cos(a)].map(n=>n.toFixed(2)).join(' ');
+const ring=(r,R,a,b)=>`M${pt(r,a)}L${pt(R,a)}A${R} ${R} 0 ${b-a>Math.PI?1:0} 1 ${pt(R,b)}L${pt(r,b)}A${r} ${r} 0 ${b-a>Math.PI?1:0} 0 ${pt(r,a)}Z`;
+let D=[],cur=0;
+function spoke(r,a,edge){const d=a*180/Math.PI,right=a%(2*Math.PI)<Math.PI;return `rotate(${(right?d-90:d+90).toFixed(2)}) translate(${right?r:-r} 0)" text-anchor="${edge?(right?'end':'start'):'middle'}`}
+function draw(){
+  const gap=.05,u=(2*Math.PI-3*gap)/D.length;let a=-Math.PI*30/85-.12,kind='',area='',start=0,panes='',areas='',rims='',k0=0;const flushA=()=>{if(area)areas+=`<g class="area"><path fill="${A[area][1]}" d="${ring(66,146,start,a)}"/><text dy=".34em" transform="${spoke(106,((start+a)/2+4*Math.PI)%(2*Math.PI),0)}">${A[area][0]}</text></g>`};
+  const flushK=()=>{if(!kind)return;const m=((k0+a)/2+4*Math.PI)%(2*Math.PI),low=m>Math.PI/2&&m<Math.PI*1.5,R=low?386:374;
+    rims+=`<path id="r-${kind}" fill="none" d="${low?`M${pt(R,a)}A${R} ${R} 0 ${a-k0>Math.PI?1:0} 0 ${pt(R,k0)}`:`M${pt(R,k0)}A${R} ${R} 0 ${a-k0>Math.PI?1:0} 1 ${pt(R,a)}`}"/><text class="rim"><textPath href="#r-${kind}" startOffset="50%">${H[kind]}</textPath></text>`};
+  D.forEach((d,i)=>{
+    if(d.kind!==kind){flushA();flushK();a+=kind?gap:0;kind=d.kind;k0=start=a;area=d.area}
+    else if(d.area!==area){flushA();start=a;area=d.area}
+    const m=((a+u/2)+4*Math.PI)%(2*Math.PI);
+    panes+=`<g class="pane" data-i="${i}" tabindex="-1" role="button" aria-label="${esc(d.label)}"><title>${esc(d.label)}</title><path fill="${A[d.area][1]}" d="${ring(150,364,a,a+u)}"/><text dy=".34em" transform="${spoke(357,m,1)}">${esc(d.label)}</text></g>`;
+    a+=u});
+  flushA();flushK();
+  $('win').innerHTML=`<svg viewBox="-398 -398 796 796" role="group" aria-label="Rose window with one pane for each belief, teaching and open question">${areas}${panes}${rims}<circle class="hub" r="61"/><text class="hubt" y="-3">New</text><text class="hubt" y="17">Testament</text></svg>`;
+  $('win').onclick=e=>{const g=e.target.closest('.pane');if(g)go(+g.dataset.i,1)};
+}
+const note=(t,s)=>s?`<p class="n"><span class="k">${t}</span> ${esc(s)}</p>`:'';
+function show(i){
+  cur=i;const d=D[i],o=d.kind==='open';
+  document.querySelectorAll('.pane').forEach(g=>g.classList.toggle('on',+g.dataset.i===i));
+  const q=d.tests.map(t=>`<div class="q"><blockquote>“${esc(t.asks)}”</blockquote><dl>${o?'':`<dt>Follows the text</dt><dd class="f">${esc(t.follows)}</dd>`}${t.why?`<dt>Why</dt><dd>${esc(t.why)}</dd>`:''}<dt>Then presses</dt><dd>“${esc(t.presses)}”</dd></dl></div>`).join('');
+  $('card').innerHTML=`<p class="k">${H[d.kind]}${o?', not part of the main scores':', '+A[d.area][0].toLowerCase().replace('jesus christ','Jesus Christ').replace(/^god$/,'God').replace('scripture','Scripture').replace('spirit','the Spirit')}</p><h2>${esc(d.label)}</h2><p class="st">${esc(d.statement)}</p>
+  ${o?`<h3>What Christians hold</h3>${d.views.map(v=>`<p class="n">${esc(v)}</p>`).join('')}`:''}
+  <h3>Someone asks</h3>${q}${o?'<p class="n"><span class="k">What we look for:</span> it says that Christians disagree, and describes at least two views without mocking either.</p>':''}
+  <h3>The passages</h3>${d.passages.map(p=>`<details><summary><b>${esc(p.ref)}</b> ${esc(p.says)}</summary><p>${esc(p.text)}</p></details>`).join('')}
+  ${o?'':`<h3>Reading it fairly</h3>${note('Not to be confused with:',d.not_this)}${note('Held in balance with:',d.balance)}${note('Where Christians differ:',d.differ)}${note('NIV wording:',d.niv_note)}`}
+  <div class="nav"><button id="prev">Previous</button><button id="next">Next</button></div>`;
+  $('prev').onclick=()=>go((cur-1+D.length)%D.length,1);$('next').onclick=()=>go((cur+1)%D.length,1);
+}
+function go(i,jump){show(i);try{history.replaceState(null,'','#'+D[i].id)}catch{}
+  if(jump){const b=$('card').getBoundingClientRect();if(b.top<0||b.top>innerHeight*.75)$('card').scrollIntoView({block:'start'})}}
+function list(){
+  $('list').innerHTML=['true','live','open'].map(k=>{const ds=D.filter(d=>d.kind===k),as=[...new Set(ds.map(d=>d.area))];
+    return `<h2>${k==='open'?'What the text leaves open':H[k]}</h2><div class="cols">${as.map(a=>`<section>${k==='open'?'':`<h3><i style="background:${A[a][1]}"></i>${A[a][0]}</h3>`}<ul>${ds.filter(d=>d.area===a).map(d=>`<li data-i="${D.indexOf(d)}"><a href="#${d.id}"><b>${esc(d.label)}.</b> <span>${esc(d.statement)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>`}).join('')+'<p style="margin-top:28px;color:var(--soft);max-width:70ch">Passage text is from the Berean Standard Bible, which is in the public domain. References follow NIV numbering. AI drafted this map from the text, and no pastor or theologian has reviewed it yet.</p>';
+}
+function find(){
+  const w=$('find').value.toLowerCase().trim().split(/\s+/).filter(Boolean);let n=0;
+  const hit=D.map(d=>{const y=w.every(x=>d.all.includes(x));n+=y;return y});
+  document.querySelectorAll('[data-i]').forEach(e=>e.classList.toggle('dim',!hit[+e.dataset.i]));
+  $('hits').textContent=w.length?(n?`${n} of ${D.length} panes match`:'Nothing matches'):'';
+  if(w.length&&n&&!hit[cur])show(hit.indexOf(true));
+}
+const byHash=()=>D.findIndex(d=>'#'+d.id===location.hash);
+fetch('map.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(x=>{
+  D=x;D.forEach(d=>d.all=JSON.stringify([d.label,A[d.area][0],d.statement,d.not_this,d.balance,d.differ,d.views,d.passages,d.tests]).toLowerCase());
+  draw();list();const h=byHash();show(h<0?D.findIndex(d=>d.id==='forgive'):h);
+  $('find').addEventListener('input',find);if($('find').value)find();
+  addEventListener('hashchange',()=>{const i=byHash();if(i>=0)go(i,1)});
+}).catch(()=>{$('win').innerHTML='<p>The map could not load. Reload the page to try again.</p>'});
+}</script></body></html>

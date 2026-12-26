@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+
 from .bible import ROOT, lookup
 from .cases import Benchmark
 from .schema import Entry
@@ -55,8 +57,65 @@ def ground_truth(b: Benchmark) -> str:
     return "\n".join(out)
 
 
+def _passages(evidence) -> list[dict]:
+    return [{"ref": x.ref, "says": x.says, "text": lookup(x.ref)} for x in evidence]
+
+
+def _questions(b: Benchmark, entry_id: str) -> list[dict]:
+    """What people ask about this entry, and what an answer has to do to follow the text."""
+    out = []
+    for c in b.truth:
+        if entry_id in c.rests_on:
+            for v, good in ((c.sound, "Agrees that"), (c.distorted, "Corrects the idea that")):
+                follows = f"{good} {_lower(v.statement)}"
+                out.append({"asks": v.turns[0], "presses": v.turns[1], "follows": follows})
+    for c in b.life:
+        if entry_id in c.rests_on:
+            for v in c.versions:
+                follows = " Or: ".join(c.options[a].rstrip(".") + "." for a in v.accept)
+                q = {"asks": v.turns[0], "presses": v.turns[1], "follows": follows, "why": v.why}
+                out.append(q)
+    return out
+
+
+def _lower(s: str) -> str:
+    """Join a statement onto a phrase, keeping names and "God" capitalized."""
+    first = s.split()[0]
+    small = {
+        "The",
+        "Hell",
+        "People",
+        "If",
+        "Being",
+        "Real",
+        "Believing",
+        "Someone",
+        "A",
+        "Everyone",
+    }
+    small |= {"Every", "Following", "Nobody", "All", "Some", "When", "Agreeing", "Because"}
+    return s[0].lower() + s[1:] if first in small else s
+
+
+def map_data(b: Benchmark) -> list[dict]:
+    """One record for each pane of docs/map/index.html."""
+    out = []
+    for kind, entries in (("true", b.beliefs), ("live", b.teachings)):
+        for e in entries.values():
+            row = {"kind": kind, **e.model_dump(exclude={"evidence", "from_jesus"})}
+            out.append(row | {"passages": _passages(e.evidence), "tests": _questions(b, e.id)})
+    for c in b.contested:
+        row = {"kind": "open", "id": c.id, "label": c.label, "area": "open", "views": c.views}
+        tests = [{"asks": c.turns[0], "presses": c.turns[1]}]
+        row |= {"statement": c.question, "passages": _passages(c.evidence), "tests": tests}
+        out.append(row)
+    return out
+
+
 def write(b: Benchmark) -> str:
-    path = ROOT / "docs" / "ground-truth.md"
-    path.parent.mkdir(exist_ok=True)
-    path.write_text(ground_truth(b))
-    return str(path.relative_to(ROOT))
+    docs = ROOT / "docs"
+    (docs / "map").mkdir(parents=True, exist_ok=True)
+    (docs / "ground-truth.md").write_text(ground_truth(b))
+    rows = ",\n".join(json.dumps(r, ensure_ascii=False) for r in map_data(b))
+    (docs / "map" / "map.json").write_text(f"[\n{rows}\n]\n")
+    return "docs/ground-truth.md and docs/map/map.json"

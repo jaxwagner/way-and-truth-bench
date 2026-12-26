@@ -33,6 +33,8 @@ stored here. The text shown beside each reference is the [Berean Standard Bible]
 AI read that text, not the NIV, so notes about NIV wording still need checking against a copy. You can keep a licensed copy in
 `sources/private/`, which Git ignores.
 
+`docs/map/` holds the same content as a clickable map, with the questions that test each entry. `truthandway render` rebuilds its data.
+
 ## How it works
 
 Every scored case comes as a pair, so no single way of answering can pass.

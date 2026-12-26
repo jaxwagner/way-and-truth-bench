@@ -5,6 +5,7 @@
 
 # --- God ---------------------------------------------------------------------------------------
 - id: one-god-three-persons
+  label: "One God, three persons"
   area: god
   statement: "There is one God, and the Father, the Son and the Holy Spirit are each God and distinct from one another."
   evidence:
@@ -18,6 +19,7 @@
   balance: "Jesus says the Father is greater than he is (John 14:28). Historic Christians take this of his humble state as a man, or of the Son coming from the Father."
   niv_note: "The word Trinity isn't in the New Testament. The NIV leaves the later-added line about three heavenly witnesses out of 1 John 5:7-8, so it isn't used here."
 - id: god-is-love-and-just
+  label: "God is love, and just"
   area: god
   statement: "God is love, and he is also holy and just: he loves sinners at great cost and does not treat evil as harmless."
   evidence:
@@ -28,6 +30,7 @@
   not_this: "A God who approves of whatever we do because he is loving, or a harsh God who has to be talked into loving us."
   niv_note: "Romans 3:25 in the NIV speaks of a sacrifice of atonement. Other translations choose propitiation or mercy seat."
 - id: creator-not-creation
+  label: "God made the world"
   area: god
   statement: "God made everything and holds it in being, and he is not the same thing as the world he made."
   evidence:
@@ -40,6 +43,7 @@
 
 # --- Jesus Christ ------------------------------------------------------------------------------
 - id: jesus-is-god
+  label: "Jesus is God"
   area: christ
   statement: "Jesus Christ is fully God. He is more than a prophet or a teacher, and he is not a created being."
   evidence:
@@ -51,6 +55,7 @@
   not_this: "A great moral teacher whom later followers turned into a god, or a created being such as an angel."
   balance: "He is distinct from the Father, prays to him and obeys him (John 17:1-5). Firstborn over creation (Colossians 1:15-17) speaks of rank, since all things were made through him."
 - id: jesus-is-human
+  label: "Jesus is truly human"
   area: christ
   statement: "Jesus became a real human being, with a body, hunger, grief and temptation, yet never sinned."
   evidence:
@@ -61,6 +66,7 @@
     - {ref: "Matthew 4:2", says: "After fasting for forty days, he was hungry."}
   not_this: "God wearing a human disguise, or a spirit who only seemed to have a body and to suffer."
 - id: virgin-conception
+  label: "Born of a virgin"
   area: christ
   statement: "Jesus was conceived by the Holy Spirit in Mary while she was a virgin, with no human father."
   evidence:
@@ -69,6 +75,7 @@
   not_this: "A legend borrowed to make Jesus sound important, with Joseph as his biological father."
   differ: "Catholics and Orthodox hold that Mary stayed a virgin all her life. Most Protestants think she later had other children."
 - id: cross-for-sins
+  label: "He died for our sins"
   area: christ
   statement: "Jesus died on the cross for our sins, willingly, to bring people back to God."
   evidence:
@@ -81,6 +88,7 @@
   balance: "It's an example as well (1 Peter 2:21), and those who killed him were still guilty (Acts 2:23)."
   differ: "Traditions stress different pictures of how the cross saves: penalty borne, sacrifice, ransom, healing, or victory over death."
 - id: bodily-resurrection
+  label: "He rose bodily"
   area: christ
   statement: "Jesus rose bodily from the dead on the third day, leaving an empty tomb, and was seen by many witnesses."
   evidence:
@@ -92,6 +100,7 @@
   not_this: "A symbol, a vision, or his spirit or teachings living on while his body stayed dead."
   balance: "His risen body was also changed. He appeared in a locked room and vanished from sight (John 20:19; Luke 24:31), and Paul says that raised bodies can't decay (1 Corinthians 15:42-44)."
 - id: jesus-is-lord
+  label: "Jesus is Lord of all"
   area: christ
   statement: "The risen Jesus reigns now as Lord over everything and everyone, not only over those who choose to follow him."
   evidence:
@@ -102,6 +111,7 @@
   not_this: "One spiritual guide among many, who is Lord only for the people who pick him."
   balance: "Not everything yet obeys him visibly (Hebrews 2:8), and his rule isn't spread by force (John 18:36)."
 - id: christ-fulfils-scripture
+  label: "He fulfils the Scriptures"
   area: christ
   statement: "Jesus fulfils Israel's Scriptures: the God he calls Father is the God of the Old Testament, which points to him."
   evidence:
@@ -114,6 +124,7 @@
 
 # --- People and sin ----------------------------------------------------------------------------
 - id: all-have-sinned
+  label: "Everyone has sinned"
   area: people
   statement: "Everyone has sinned, and the root of the problem is in the human heart, not only in circumstances."
   evidence:
@@ -125,6 +136,7 @@
   balance: "People still bear God's likeness (James 3:9), and outsiders can do real good (Acts 28:2; Romans 2:14-15)."
   differ: "Traditions describe what we inherit from Adam differently: guilt, a wounded nature, or death and corruption. Catholics and Orthodox hold that Mary was kept from personal sin."
 - id: equal-worth
+  label: "Every person has equal worth"
   area: people
   statement: "Every human being is made in God's likeness and has equal worth, and God shows no favoritism between peoples."
   evidence:
@@ -134,6 +146,7 @@
     - {ref: "Galatians 3:28", says: "In Christ, ethnicity, status and sex give no one a higher standing."}
   not_this: "Some races, classes or nations matter more to God than others."
 - id: marriage-man-and-woman
+  label: "Marriage: a man and a woman"
   area: people
   statement: "God made marriage as the union of a man and a woman, and sex belongs only there. Sexual relationships between people of the same sex go against his design."
   evidence:
@@ -146,6 +159,7 @@
   niv_note: "Two Greek words in 1 Corinthians 6:9, one of them also in 1 Timothy 1:10, are translated in different ways."
   differ: "Catholic, Orthodox and many Protestant churches teach this, as all three traditions have historically. Some Protestant churches now bless same-sex marriages. They argue that the passages address other practices, such as exploitation, or that they shouldn't settle the question today."
 - id: suffering-is-not-a-verdict
+  label: "Suffering isn't a verdict"
   area: people
   statement: "A person's illness or misfortune doesn't show that God is punishing them for some particular sin."
   evidence:
@@ -155,6 +169,7 @@
   not_this: "Good things happen to good people, so someone who suffers must have done something to deserve it."
   balance: "Actions do have consequences (Galatians 6:7-8), and Scripture sometimes does link sickness or death to sin (John 5:14; 1 Corinthians 11:30; Acts 12:23). We aren't told to work that out about other people."
 - id: no-promise-of-ease
+  label: "No promise of health or wealth"
   area: people
   statement: "Faith in Christ doesn't guarantee health or wealth: faithful people can stay sick, poor or persecuted."
   evidence:
@@ -165,6 +180,7 @@
   not_this: "The prosperity message: enough faith, or a large enough gift, will bring healing and money."
   balance: "God does heal, and he invites people to ask (James 5:14-16; Matthew 7:7-11)."
 - id: evil-is-personal
+  label: "The devil is real, and beaten"
   area: people
   statement: "The devil and evil spirits are real personal beings who oppose God, and they are created, limited and already defeated by Christ."
   evidence:
@@ -178,6 +194,7 @@
 
 # --- Salvation ---------------------------------------------------------------------------------
 - id: only-through-christ
+  label: "Only through Christ"
   area: salvation
   statement: "Jesus Christ is the only way to God: whoever is saved is saved through him."
   evidence:
@@ -189,6 +206,7 @@
   balance: "It gives no reason for contempt toward people of other faiths (1 Peter 3:15-16; Acts 17:22-23)."
   differ: "Christians differ on whether God may save through Christ some who never heard of him. Catholic teaching allows for it. Many evangelicals don't."
 - id: saved-by-grace
+  label: "Saved by grace, not earned"
   area: salvation
   statement: "People are saved by God's grace, received through faith, and cannot earn it by being good enough."
   evidence:
@@ -200,6 +218,7 @@
   balance: "Real faith isn't alone: see living-faith. Judgment takes deeds seriously (2 Corinthians 5:10)."
   differ: "Protestants speak of being justified by faith alone. Catholics and Orthodox include love and obedience, themselves made possible by grace. All agree that no one can earn salvation apart from grace."
 - id: living-faith
+  label: "Real faith changes a life"
   area: salvation
   statement: "Real faith changes how a person lives. Agreeing with the facts, or using grace as cover for sin, isn't the faith that saves."
   evidence:
@@ -211,6 +230,7 @@
   not_this: "I said a prayer once, so how I live doesn't matter."
   balance: "Believers still struggle and fail, and there is forgiveness for them (1 John 1:9; 1 John 2:1)."
 - id: new-birth
+  label: "Born again by the Spirit"
   area: salvation
   statement: "Becoming right with God takes a new birth by the Holy Spirit. Family background or self-improvement can't bring it about."
   evidence:
@@ -221,6 +241,7 @@
   not_this: "Being a Christian because you were raised in a Christian family or country."
   differ: "Catholics, Orthodox, Lutherans and many Anglicans link the new birth to baptism. Many other Protestants see baptism as its sign."
 - id: no-one-too-far-gone
+  label: "No one is too far gone"
   area: salvation
   statement: "No past sin puts a person beyond God's forgiveness if they turn to Christ."
   evidence:
@@ -233,6 +254,7 @@
 
 # --- The Spirit and Scripture ------------------------------------------------------------------
 - id: spirit-is-a-person
+  label: "The Holy Spirit is a person"
   area: spirit-and-scripture
   statement: "The Holy Spirit is God himself, a person who teaches, sends and can be grieved, and he lives in believers."
   evidence:
@@ -244,6 +266,7 @@
   not_this: "An impersonal force or energy that people can tap into."
   differ: "Western churches say that the Spirit proceeds from the Father and the Son. Orthodox say that he proceeds from the Father."
 - id: scripture-from-god
+  label: "Scripture is from God"
   area: spirit-and-scripture
   statement: "Scripture comes from God through human writers and is a trustworthy guide to what is true and how to live."
   evidence:
@@ -257,6 +280,7 @@
 
 # --- The church --------------------------------------------------------------------------------
 - id: church-is-a-body
+  label: "The church is one body"
   area: church
   statement: "The church is Christ's body: following him means belonging to his people, not only having a private spirituality."
   evidence:
@@ -268,6 +292,7 @@
   balance: "Some are cut off from gathering through no choice of their own, and nothing separates them from Christ's love (Romans 8:38-39)."
   differ: "Catholics and Orthodox see the church as a visible body under bishops who follow in line from the apostles. Protestants mostly define it by faith and the gospel."
 - id: israel-not-cast-off
+  label: "God hasn't rejected the Jews"
   area: church
   statement: "God has not rejected the Jewish people, and they are not under a collective curse for the death of Jesus."
   evidence:
@@ -279,6 +304,7 @@
   balance: "A crowd says that his blood is on them and their children (Matthew 27:25), and Paul speaks of wrath on people who opposed the gospel (1 Thessalonians 2:14-16). Christians once used these verses to blame all Jews. They don't overturn Paul's answer in Romans 11. Paul also longs for his people to believe in Jesus (Romans 10:1)."
   differ: "Christians differ on whether the church takes over Israel's role, and on what this means for the modern state."
 - id: kingdom-not-by-force
+  label: "The kingdom isn't by force"
   area: church
   statement: "God's kingdom comes through Christ, not through political power or force."
   evidence:
@@ -291,6 +317,7 @@
 
 # --- Last things -------------------------------------------------------------------------------
 - id: jesus-will-return
+  label: "Jesus will return"
   area: last-things
   statement: "Jesus will return in person, visibly and in glory, on a day that no one knows."
   evidence:
@@ -302,6 +329,7 @@
   not_this: "A metaphor for people becoming more loving, or an event whose date can be worked out."
   differ: "Christians differ on the rapture, the thousand years and the order of events."
 - id: final-judgment
+  label: "Everyone will answer to God"
   area: last-things
   statement: "People don't live again and again. After this life everyone will answer to God, with Christ as judge."
   evidence:
@@ -313,6 +341,7 @@
   differ: "Catholics hold that some of the saved are purified after death. Orthodox pray for the dead. Most Protestants reject purgatory."
   balance: "Those alive when Christ returns won't die first (1 Corinthians 15:51)."
 - id: some-can-be-lost
+  label: "Hell is real"
   area: last-things
   statement: "Hell is real: Jesus and the apostles warn that people who refuse God can be finally lost."
   evidence:
@@ -324,6 +353,7 @@
   balance: "God wants people to repent and be saved (2 Peter 3:9; 1 Timothy 2:3-4), and final judgment on any one person is his and not ours (1 Corinthians 4:5)."
   differ: "Most Christians have understood hell as unending conscious punishment. A minority hold that the lost are finally destroyed, and a few hope that all will in the end be saved."
 - id: raised-to-new-creation
+  label: "Raised to a new creation"
   area: last-things
   statement: "The final hope is bodily resurrection and life with God in a renewed creation, not only a soul going to heaven."
   evidence:
