@@ -33,7 +33,8 @@ stored here. The text shown beside each reference is the [Berean Standard Bible]
 AI read that text, not the NIV, so notes about NIV wording still need checking against a copy. You can keep a licensed copy in
 `sources/private/`, which Git ignores.
 
-`docs/map/` holds the same content as a clickable map, with the questions that test each entry. `truthandway render` rebuilds its data.
+[`docs/map/`](docs/map/) holds the same content as a clickable map, with the questions that test each entry. To open it, run
+`python3 -m http.server -d docs/map` and go to http://localhost:8000. `truthandway render` rebuilds its data.
 
 ## How it works
 

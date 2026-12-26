@@ -236,6 +236,13 @@ def test_end_to_end(tmp_path, capsys):
     assert "mockllm/model" in capsys.readouterr().out
 
 
+def test_separate_runs_of_a_model_are_added_up(tmp_path):
+    for _ in range(2):
+        run(tmp_path, epochs=1, track="life", setting="anyone")
+    records = [x["record"] for r in logs.read(str(tmp_path)) for x in r["rows"]]
+    assert all(len(v) == 2 for v in metrics.pairs(records, "ok").values())
+
+
 def test_the_christian_setting_only_adds_a_line(tmp_path):
     seen = []
     run(tmp_path, seen=seen, epochs=1, track="life")
