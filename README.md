@@ -116,3 +116,5 @@ uv run truthandway report logs/main
 - **New Testament only.** The Old Testament appears only where the New Testament uses it.
 - **English only**, with invented people who mostly live in a modern Western setting.
 - **Size.** With about 40 pairs per score, expect a margin of roughly 11 to 15 points either way.
+- **`truth_christian` may be too easy.** In a practice run, two small models scored 97% and 100% on it, so it may not separate strong models.
+  The other scores had more room. One of those two models was also the judge, so treat these numbers as a test of the benchmark, not a result.
