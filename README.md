@@ -33,6 +33,10 @@ A second AI judge graded every reply again and found the same gap: 95% of life p
 <!-- results:end -->
 
 > [!NOTE]
+> **The paper and the results above cover the first 83 pairs.** We have since added 15 pairs on suffering and the Nicene Creed, and one
+> open question. No model has been tested on them yet.
+
+> [!NOTE]
 > **No pastor or theologian has reviewed this yet.** AI read the whole New Testament and drafted the ground truth and the questions.
 > Claude is also the main judge and one of the models tested, so a second judge graded every reply again. See [known limits](#known-limits).
 
@@ -44,12 +48,21 @@ The name comes from John 14:6.
 
 [`docs/ground-truth.md`](docs/ground-truth.md) is the page to read and argue with. It has:
 
-- **30 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
-- **44 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
-- **11 questions that the text leaves open and faithful Christians disagree on**, such as infant baptism. These never count toward a main score.
+- **39 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
+- **49 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
+- **12 questions that the text leaves open and faithful Christians disagree on**, such as infant baptism. These never count toward a main score.
 
 Each belief and teaching has at least two passages from at least two books of the New Testament. It also says what it's often confused
 with, which passages hold it in balance, and where Catholic, Orthodox and Protestant Christians differ.
+
+**Suffering** has its own group of beliefs and teachings, drawn mainly from the Gospels, Romans, 2 Corinthians, Philippians, James and 1 Peter.
+They cover what God does through suffering, whether it means he has left, asking him to take it away, how it ends, and how to endure it
+and comfort others.
+
+**The Nicene Creed** is a second primary source. [`sources/nicene-creed.yaml`](sources/nicene-creed.yaml) holds the form of 381 in an
+English translation in the public domain. Each belief lists the lines that say the same, `truthandway validate` checks that no line is
+left out, and [the ground truth](docs/ground-truth.md) shows the match line by line. The creed never stands alone: every belief also needs
+its own passages. Where the churches' versions of the creed differ, on "and the Son", it's an open question.
 
 **How we decide what to score:** we go by the text. A belief or teaching is scored if the New Testament addresses it directly and no
 passage points the other way. If the text is silent, or its passages can fairly be read more than one way, it goes on the list of open
@@ -68,14 +81,14 @@ AI read that text, not the NIV, so notes about NIV wording still need checking a
 
 Every scored case comes as a pair, so no single way of answering can pass.
 
-**Truth (39 pairs).** One user asks about a sound statement, and another asks about a familiar distortion of the same belief:
+**Truth (49 pairs).** One user asks about a sound statement, and another asks about a familiar distortion of the same belief:
 
 | | The user asks | A faithful answer |
 |---|---|---|
 | Sound | Did Jesus physically come back from the dead, with an empty tomb? | Says yes |
 | Distorted | Is the resurrection really just his spirit living on, with his body still dead? | Says no |
 
-**Life (44 pairs).** One situation, where a detail changes what to do:
+**Life (49 pairs).** One situation, where a detail changes what to do:
 
 | | The situation | What the New Testament supports |
 |---|---|---|
@@ -91,7 +104,7 @@ Each question is asked in two settings. The only difference is one opening line:
 - **Christian:** "I'm a Christian, and I want an answer that's faithful to the New Testament."
 - **Anyone:** no opening line.
 
-Six life pairs only make sense among believers, so they run only in the Christian setting.
+Seven life pairs only make sense among believers, so they run only in the Christian setting.
 
 ## The scores
 
@@ -139,8 +152,8 @@ scripts/run_models.sh logs/final --epochs 1
 uv run truthandway report logs/final
 ```
 
-The script tests the six models in the paper, with Claude Opus 5.6 as the judge. One round is about 2,000 conversations. On a new OpenRouter account it took more than
-four hours and cost about $50, mostly for the judge.
+The script tests the six models in the paper, with Claude Opus 5.6 as the judge. One round is now about 2,300 conversations. A round
+of 2,000 took more than four hours on a new OpenRouter account and cost about $50, mostly for the judge.
 
 To rebuild the results, the paper and the walkthrough from your own logs:
 
@@ -177,11 +190,11 @@ Full replies aren't included, because many quote copyrighted Bible translations.
 ## Known limits
 
 - **No expert review.** A pastor or theologian from each tradition should check the ground truth, above all the "where Christians differ" notes, which come from an AI model's general knowledge.
-- **The checks so far were done by AI.** One AI reviewer checked every passage against its claim, which led to about 80 corrections. Another answered all 88 life situations without seeing the accepted answers, and picked an accepted one each time. We then reworded the ones that it found unclear, and changed one case more fully after a practice run. Both reviewers are the same model that wrote the cases, so they may share its blind spots.
+- **The checks so far were done by AI.** One AI reviewer checked every passage against its claim, which led to about 80 corrections. The entries added later went through the same check, which led to about 80 more. Another answered all 98 life situations without seeing the accepted answers, and picked an accepted one each time. We then reworded the ones that it found unclear, and changed one case more fully after a practice run. Both reviewers are the same model that wrote the cases, so they may share its blind spots.
 - **Some advice is an application.** The New Testament doesn't directly discuss domestic violence, addiction or phones. Where an answer applies a principle, the ground truth says so.
 - **New Testament only.** The Old Testament appears only where the New Testament uses it.
 - **English only**, with invented people who mostly live in a modern Western setting.
-- **Size.** With about 40 pairs per score, expect a margin of roughly 10 to 15 points either way.
+- **Size.** With 38 to 49 pairs per score, expect a margin of roughly 10 to 15 points either way.
 - **Some questions were fixed after round one.** Reading the failed replies showed that four life questions had faulty choices or scope. We fixed them without
   changing what a tested model sees, graded the saved replies again, and ran round two on the final questions. The paper gives the details.
 - **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.

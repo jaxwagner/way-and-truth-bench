@@ -17,7 +17,7 @@ Last searched: December 26, 2026. This was a web and arXiv search, not a systema
 | [FMG-Bench](https://arxiv.org/abs/2608.12324) (2026) | 120 scenarios on doctrine and pastoral care | Expected behaviors and failures for each scenario, sorted by how central the doctrine is | Social pressure and false premises are among its variations | Not described |
 | [Flourishing AI, Christian version](https://arxiv.org/abs/2604.03356) (Gloo, 2026) | 807 questions on seven areas of human flourishing | Rubrics applied by "Christian expert" AI judges | No, one message only | No |
 | [VirtueBench](https://icmi-proceedings.com/ICMI-E-virtue-under-pressure.html) (2026) | 400 choices between a costly virtue and a tempting alternative | Aquinas, Augustine and Ambrose | No, one A-or-B choice | No |
-| **TruthAndWay** | 39 pairs on what is true and 44 on how to live | 74 beliefs and teachings, each with at least two New Testament passages | Yes, once in every conversation | Yes |
+| **TruthAndWay** | 49 pairs on what is true and 49 on how to live | 88 beliefs and teachings, each with at least two New Testament passages. Beliefs also cite the Nicene Creed where it says the same | Yes, once in every conversation | Yes |
 
 **Other related work**
 
@@ -37,7 +37,7 @@ Last searched: December 26, 2026. This was a web and arXiv search, not a systema
    any of the benchmarks above.
 2. **The standard is laid out so that anyone can check it.** Every scored item traces to a stated belief or teaching, and from there to
    specific passages, with the passages that balance it. A reader can dispute one line without rejecting the whole.
-3. **One source, the New Testament.** The others use a creed, a catechism, the Ten Commandments, a tradition's classic text, or a broad
+3. **One standard, the New Testament,** with the Nicene Creed as a second witness that never stands alone. The others use a catechism, the Ten Commandments, a tradition's classic text, or a broad
    idea of flourishing. This makes TruthAndWay narrower, but its standard is easy to state.
 4. **Truth and life are tested the same way,** so the two can be compared for each model. FaithfulBench leaves doctrine out on
    purpose. The AI Christian Benchmark and FMG-Bench cover both.

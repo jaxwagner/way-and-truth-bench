@@ -9,7 +9,7 @@ from functools import cache
 
 import yaml
 
-from .bible import ROOT
+from .bible import ROOT, creed
 from .schema import Belief, Contested, LifeCase, Teaching, TruthCase
 
 CASES, TRUTH = ROOT / "cases", ROOT / "ground_truth"
@@ -68,6 +68,8 @@ def lint(b: Benchmark) -> list[str]:
     for e in [*b.beliefs.values(), *b.teachings.values()]:
         if len(e.books) < 2:
             out.append(f"{e.id}: rests on a single book")
+    confessed = {x for e in b.beliefs.values() for x in e.creed}
+    out += [f"creed line '{x}': no belief covers it" for x in creed() if x not in confessed]
     used = {r for c in [*b.truth, *b.life] for r in c.rests_on}
     known = b.beliefs.keys() | b.teachings.keys()
     out += [f"unknown ground truth '{r}'" for r in sorted(used - known)]

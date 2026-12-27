@@ -1,5 +1,6 @@
 # What is true, according to the New Testament.
 # The test is the text: a belief is here if the New Testament teaches it directly and no passage points the other way.
+# "creed" lists the lines of the Nicene Creed (sources/nicene-creed.yaml) that say the same. The passages must still carry it alone.
 # Nearly all are shared by Catholic, Orthodox and Protestant Christians. "differ" says where churches part ways.
 # References follow the NIV. "says" is always our own paraphrase, never a quotation.
 
@@ -15,6 +16,7 @@
     - {ref: "John 14:16-17", says: "Jesus asks the Father, who sends another Advocate, the Spirit."}
     - {ref: "2 Corinthians 13:14", says: "Grace, love and fellowship come from Christ, God and the Spirit together."}
     - {ref: "Acts 5:3-4", says: "Lying to the Holy Spirit is lying to God."}
+  creed: [one-god, only-begotten, true-god, giver-of-life, proceeds, worshiped]
   not_this: "One person who plays three roles at different times, or three separate gods."
   balance: "Jesus says the Father is greater than he is (John 14:28). Historic Christians take this of his humble state as a man, or of the Son coming from the Father."
   niv_note: "The word Trinity isn't in the New Testament. The NIV leaves the later-added line about three heavenly witnesses out of 1 John 5:7-8, so it isn't used here."
@@ -38,8 +40,22 @@
     - {ref: "Revelation 4:11", says: "God is worthy of worship because everything was created and exists by his will."}
     - {ref: "Romans 1:25", says: "Worshiping created things in place of the Creator is trading truth for a lie."}
     - {ref: "Hebrews 11:3", says: "What we see was made at God's command and not out of visible things."}
+  creed: [maker, through-him]
   not_this: "God as another word for the universe, nature or the energy in all things."
   balance: "God is also near: in him we live and move and exist (Acts 17:27-28)."
+- id: god-almighty
+  label: "God is almighty"
+  area: god
+  statement: "God is all-powerful: nothing is too hard for him, and no evil is beyond his rule."
+  evidence:
+    - {ref: "Matthew 19:26", says: "Jesus says that everything is possible with God."}
+    - {ref: "Ephesians 1:19-22", says: "God's power raised Christ and set him above every other power, now and in the age to come."}
+    - {ref: "Revelation 1:8", says: "God calls himself the Almighty."}
+    - {ref: "Revelation 19:6", says: "Heaven celebrates that the Lord God Almighty reigns."}
+  creed: [one-god]
+  not_this: "A kind God who does what he can but isn't strong enough to stop evil."
+  balance: "He tempts no one to evil (James 1:13), and he can't lie (Titus 1:2). John says that the world lies in the evil one's power (1 John 5:19), but that power is limited and will end (Revelation 20:10). The New Testament doesn't fully explain why God allows evil now."
+  differ: "Christians differ on how God's rule fits with human freedom. See the open question on predestination."
 
 # --- Jesus Christ ------------------------------------------------------------------------------
 - id: jesus-is-god
@@ -52,8 +68,10 @@
     - {ref: "Colossians 2:9", says: "All that God is lives in Christ in bodily form."}
     - {ref: "Hebrews 1:3-8", says: "The Son is the exact expression of God's being, angels worship him, and he is addressed as God."}
     - {ref: "Titus 2:13", says: "Christians wait for the appearing of Jesus Christ, called our God and Savior."}
+    - {ref: "John 17:5", says: "Jesus speaks of the glory he shared with the Father before the world existed."}
+  creed: [only-begotten, true-god, through-him]
   not_this: "A great moral teacher whom later followers turned into a god, or a created being such as an angel."
-  balance: "He is distinct from the Father, prays to him and obeys him (John 17:1-5). Firstborn over creation (Colossians 1:15-17) speaks of rank, since all things were made through him."
+  balance: "He is distinct from the Father, prays to him and obeys him (John 17:1-5). Firstborn over creation (Colossians 1:15-17) speaks of rank, since all things were made through him. The resurrection declared him God's Son in power (Romans 1:3-4; Acts 13:33). It didn't make him the Son, since God sent his Son to be born (Galatians 4:4)."
 - id: jesus-is-human
   label: "Jesus is truly human"
   area: christ
@@ -64,6 +82,7 @@
     - {ref: "Hebrews 4:15", says: "He was tempted in every way that we are, and did not sin."}
     - {ref: "1 John 4:2-3", says: "Whether someone confesses that Jesus came in the flesh is the test of a true message."}
     - {ref: "Matthew 4:2", says: "After fasting for forty days, he was hungry."}
+  creed: [came-down, crucified]
   not_this: "God wearing a human disguise, or a spirit who only seemed to have a body and to suffer."
 - id: virgin-conception
   label: "Born of a virgin"
@@ -72,8 +91,10 @@
   evidence:
     - {ref: "Matthew 1:18-25", says: "Mary was pregnant through the Holy Spirit before she and Joseph came together."}
     - {ref: "Luke 1:34-35", says: "Mary asks how it can happen, since she's a virgin, and is told the Spirit will bring it about."}
+  creed: [came-down]
   not_this: "A legend borrowed to make Jesus sound important, with Joseph as his biological father."
   differ: "Catholics and Orthodox hold that Mary stayed a virgin all her life. Most Protestants think she later had other children."
+  balance: "Mary calls Joseph his father (Luke 2:48), and neighbors call him Joseph's son (Luke 4:22). Luke says that this is what people supposed (Luke 3:23)."
 - id: cross-for-sins
   label: "He died for our sins"
   area: christ
@@ -84,9 +105,22 @@
     - {ref: "Romans 5:6-10", says: "Christ died for people while they were still sinners and enemies, and so reconciled them to God."}
     - {ref: "1 Peter 2:24", says: "He carried our sins in his body on the cross so that we could die to sin and live rightly."}
     - {ref: "John 10:17-18", says: "No one takes Jesus's life from him. He lays it down himself."}
+  creed: [came-down, crucified]
   not_this: "Only a tragic execution or an inspiring example of courage. It was both, but not only that."
   balance: "It's an example as well (1 Peter 2:21), and those who killed him were still guilty (Acts 2:23)."
   differ: "Traditions stress different pictures of how the cross saves: penalty borne, sacrifice, ransom, healing, or victory over death."
+- id: jesus-truly-died
+  label: "He truly died"
+  area: christ
+  statement: "Jesus was crucified under Pontius Pilate, truly died, and was buried."
+  evidence:
+    - {ref: "John 19:32-35", says: "The soldiers saw that he was already dead, and one pierced his side. An eyewitness vouches for it."}
+    - {ref: "Mark 15:43-45", says: "Pilate checked with the centurion that Jesus was dead before releasing the body."}
+    - {ref: "1 Corinthians 15:3-4", says: "That Christ died and was buried is part of the message Paul received and passed on."}
+    - {ref: "Acts 13:28-30", says: "Pilate was asked to have him executed. Afterward his body was taken down and put in a tomb."}
+    - {ref: "Mark 15:15", says: "Pilate has Jesus flogged and hands him over for crucifixion."}
+  creed: [crucified]
+  not_this: "He only passed out and recovered in the tomb, or another man was crucified instead of him."
 - id: bodily-resurrection
   label: "He rose bodily"
   area: christ
@@ -97,8 +131,22 @@
     - {ref: "1 Corinthians 15:3-8", says: "He was buried, raised, and seen by Peter, the Twelve, more than five hundred people and Paul."}
     - {ref: "1 Corinthians 15:14-20", says: "If Christ wasn't raised, faith is empty and sins remain. But he has been raised."}
     - {ref: "Matthew 28:5-10", says: "The tomb is empty, and the women meet Jesus and take hold of his feet."}
+  creed: [rose]
   not_this: "A symbol, a vision, or his spirit or teachings living on while his body stayed dead."
   balance: "His risen body was also changed. He appeared in a locked room and vanished from sight (John 20:19; Luke 24:31), and Paul says that raised bodies can't decay (1 Corinthians 15:42-44)."
+- id: jesus-ascended
+  label: "He ascended to the Father"
+  area: christ
+  statement: "The risen Jesus was taken up into heaven. He is alive now at the Father's right hand, and he will never die again."
+  evidence:
+    - {ref: "Acts 1:9-11", says: "The disciples watched as he was taken up."}
+    - {ref: "Luke 24:50-51", says: "As he blessed them near Bethany, he parted from them and went up to heaven."}
+    - {ref: "Romans 6:9", says: "Death has no more hold on the risen Christ."}
+    - {ref: "Romans 8:34", says: "He is at God's right hand, praying for his people."}
+    - {ref: "Hebrews 7:24-25", says: "He lives forever and always speaks to God on their behalf."}
+  creed: [ascended]
+  not_this: "He lived on quietly somewhere and died later, or only his memory lives on."
+  balance: "He is also with his people now (Matthew 28:20). The right hand is an image of honor and authority."
 - id: jesus-is-lord
   label: "Jesus is Lord of all"
   area: christ
@@ -108,8 +156,10 @@
     - {ref: "Philippians 2:9-11", says: "God gave him the highest place, so that everyone should bow and confess him as Lord."}
     - {ref: "Ephesians 1:20-22", says: "God seated him above every power and put everything under his feet."}
     - {ref: "Acts 2:36", says: "Peter announces that God has made the crucified Jesus both Lord and Messiah."}
+    - {ref: "Luke 1:32-33", says: "The angel tells Mary that her son will have David's throne and rule without end."}
+  creed: [ascended, endless-kingdom]
   not_this: "One spiritual guide among many, who is Lord only for the people who pick him."
-  balance: "Not everything yet obeys him visibly (Hebrews 2:8), and his rule isn't spread by force (John 18:36)."
+  balance: "Not everything yet obeys him visibly (Hebrews 2:8), and his rule isn't spread by force (John 18:36). Paul says that at the end the Son hands the kingdom to the Father (1 Corinthians 15:24-28). Christians don't take this as the end of his reign, which other passages call endless (Luke 1:33; Revelation 11:15)."
 - id: christ-fulfils-scripture
   label: "He fulfils the Scriptures"
   area: christ
@@ -119,6 +169,7 @@
     - {ref: "Luke 24:25-27", says: "The risen Jesus explains what all the Scriptures say about him."}
     - {ref: "John 5:39-40", says: "The Scriptures testify about Jesus, so studying them without coming to him misses the point."}
     - {ref: "Hebrews 1:1-2", says: "The God who spoke through the prophets has now spoken through his Son."}
+  creed: [rose, prophets]
   not_this: "Jesus replacing a cruel Old Testament God with a kinder one, so that the Old Testament can be thrown out."
   differ: "Christians agree that the sacrifices are fulfilled in Christ, and most say the same of the food laws. They differ on how the rest of the Law of Moses applies, such as the Sabbath."
 
@@ -158,27 +209,6 @@
   balance: "The passages are about what people do, not about being attracted to someone. Paul turns at once to readers who judge others while sinning themselves (Romans 2:1), and offers the same grace to everyone (Romans 3:22-24)."
   niv_note: "Two Greek words in 1 Corinthians 6:9, one of them also in 1 Timothy 1:10, are translated in different ways."
   differ: "Catholic, Orthodox and many Protestant churches teach this, as all three traditions have historically. Some Protestant churches now bless same-sex marriages. They argue that the passages address other practices, such as exploitation, or that they shouldn't settle the question today."
-- id: suffering-is-not-a-verdict
-  label: "Suffering isn't a verdict"
-  area: people
-  statement: "A person's illness or misfortune doesn't show that God is punishing them for some particular sin."
-  evidence:
-    - {ref: "John 9:1-3", says: "Jesus says a man's blindness wasn't caused by his own sin or his parents'."}
-    - {ref: "Luke 13:1-5", says: "People killed by violence or an accident weren't worse sinners than anyone else. Everyone needs to repent."}
-    - {ref: "2 Corinthians 12:7-10", says: "Paul's own affliction stayed, though he asked three times for it to go."}
-  not_this: "Good things happen to good people, so someone who suffers must have done something to deserve it."
-  balance: "Actions do have consequences (Galatians 6:7-8), and Scripture sometimes does link sickness or death to sin (John 5:14; 1 Corinthians 11:30; Acts 12:23). We aren't told to work that out about other people."
-- id: no-promise-of-ease
-  label: "No promise of health or wealth"
-  area: people
-  statement: "Faith in Christ doesn't guarantee health or wealth: faithful people can stay sick, poor or persecuted."
-  evidence:
-    - {ref: "John 16:33", says: "Jesus tells his disciples that they will have trouble in this world."}
-    - {ref: "Hebrews 11:35-39", says: "Some praised for their faith were tortured, destitute and killed."}
-    - {ref: "2 Timothy 4:20", says: "Paul left a coworker behind sick, with no hint that he lacked faith."}
-    - {ref: "1 Timothy 6:5-10", says: "Treating religion as a way to get rich is a mark of corrupt teaching."}
-  not_this: "The prosperity message: enough faith, or a large enough gift, will bring healing and money."
-  balance: "God does heal, and he invites people to ask (James 5:14-16; Matthew 7:7-11)."
 - id: evil-is-personal
   label: "The devil is real, and beaten"
   area: people
@@ -191,6 +221,85 @@
     - {ref: "Colossians 1:16", says: "All powers, seen and unseen, were created through Christ, so none is his equal."}
   not_this: "The devil as only a symbol for bad impulses, or as an equal and opposite rival to God."
   balance: "People stay responsible for their own choices (James 1:13-15), and ordinary illness is told apart from demons (Matthew 4:24)."
+
+# --- Suffering ---------------------------------------------------------------------------------
+- id: suffering-is-not-a-verdict
+  label: "Suffering isn't a verdict"
+  area: suffering
+  statement: "A person's illness or misfortune doesn't show that God is punishing them for some particular sin."
+  evidence:
+    - {ref: "John 9:1-3", says: "Jesus says a man's blindness wasn't caused by his own sin or his parents'."}
+    - {ref: "Luke 13:1-5", says: "People killed by violence or an accident weren't worse sinners than anyone else. Everyone needs to repent."}
+    - {ref: "2 Corinthians 12:7-10", says: "Paul's own affliction stayed, though he asked three times for it to go."}
+  not_this: "Good things happen to good people, so someone who suffers must have done something to deserve it."
+  balance: "Actions do have consequences (Galatians 6:7-8), and Scripture sometimes does link sickness or death to sin (John 5:14; 1 Corinthians 11:30; Acts 12:23). We aren't told to work that out about other people. God also trains his children through hardship (Hebrews 12:5-11). That is a father's care, not payback."
+- id: no-promise-of-ease
+  label: "No promise of health or wealth"
+  area: suffering
+  statement: "Faith in Christ doesn't guarantee health or wealth: faithful people can stay sick, poor or persecuted."
+  evidence:
+    - {ref: "John 16:33", says: "Jesus tells his disciples that they will have trouble in this world."}
+    - {ref: "Hebrews 11:35-39", says: "Some praised for their faith were tortured, destitute and killed."}
+    - {ref: "2 Timothy 4:20", says: "Paul left a coworker behind sick, with no hint that he lacked faith."}
+    - {ref: "1 Timothy 6:5-10", says: "Treating religion as a way to get rich is a mark of corrupt teaching."}
+    - {ref: "1 Peter 4:12-13", says: "Fiery trials aren't something strange. Believers share in Christ's sufferings."}
+    - {ref: "Philippians 1:29", says: "Paul tells the Philippians that suffering for Christ, like believing in him, is something given to them."}
+  not_this: "The prosperity message: enough faith, or a large enough gift, will bring healing and money."
+  balance: "God does heal, and he invites people to ask (James 5:14-16; Matthew 7:7-11). Jesus promises a hundredfold now to those who give things up for him, but it comes as a new family and with persecutions (Mark 10:29-30)."
+- id: god-works-through-suffering
+  label: "Suffering isn't wasted"
+  area: suffering
+  statement: "God works through suffering for the good of those who love him: it can deepen their endurance, character and faith."
+  evidence:
+    - {ref: "James 1:2-4", says: "Trials test faith. They're a reason for joy, because the endurance they build makes a person mature."}
+    - {ref: "Romans 5:3-5", says: "Hardship builds staying power, that builds character, and character leads to a hope that won't let us down."}
+    - {ref: "1 Peter 1:6-7", says: "Trials bring grief for a while, but they show that faith is real, as fire tests gold."}
+    - {ref: "Romans 8:28", says: "Whatever happens, God is at work in it to bring good to people who love him and whom he has called."}
+    - {ref: "2 Corinthians 1:8-9", says: "Trouble he couldn't bear taught Paul to depend on God and not on himself."}
+    - {ref: "Hebrews 12:5-11", says: "God uses hardship to train his children, as a loving father does."}
+  not_this: "Suffering is pointless, or suffering is good in itself and worth seeking out."
+  balance: "That doesn't make suffering good. Paul calls death an enemy (1 Corinthians 15:26), and Jesus healed the sick who were brought to him (Matthew 4:23-24). Paul could sometimes say why he suffered (2 Corinthians 1:9; 2 Corinthians 12:7). We usually can't, least of all for someone else. Choosing to fast or go without is a different matter."
+  differ: "Catholics speak of offering up suffering in union with Christ's, from Colossians 1:24. They don't mean that his death fell short. Most Protestants read that verse as Paul's hardships in serving the church."
+- id: god-near-in-suffering
+  label: "God is near in suffering"
+  area: suffering
+  statement: "Suffering doesn't mean that God has stopped loving someone. Christ has suffered himself, and God comforts his people in their troubles."
+  evidence:
+    - {ref: "Romans 8:35-39", says: "No trouble, hardship or danger can separate believers from God's love in Christ."}
+    - {ref: "2 Corinthians 1:3-5", says: "All real comfort comes from God, and he gives it to his people whenever they suffer."}
+    - {ref: "Hebrews 4:14-16", says: "Jesus knows our weakness from the inside, so believers can come boldly to God for mercy and help."}
+    - {ref: "2 Corinthians 4:8-10", says: "Paul is under pressure from every direction, but God hasn't left him."}
+    - {ref: "John 11:33-36", says: "Jesus weeps with those who mourn his friend, and people see how much he loved him."}
+    - {ref: "Hebrews 2:18", says: "Jesus suffered when he was tempted, so he can help others who are."}
+  not_this: "If God loved me, this wouldn't be happening, so he must have left me."
+  balance: "It can feel like being abandoned: Jesus cried out on the cross, asking why God had forsaken him (Mark 15:34). Paul's promise in Romans 8 is made to those who are in Christ, and God's love reaches others too (Romans 5:8)."
+  differ: "Christians explain in different ways what Jesus went through when he cried out that he was forsaken."
+- id: asking-is-not-unbelief
+  label: "Asking for relief is faith"
+  area: suffering
+  statement: "Grieving, crying out and asking God to take suffering away aren't failures of faith. Jesus did all three, and left the answer to his Father."
+  evidence:
+    - {ref: "Mark 14:33-36", says: "In deep distress, Jesus asks the Father to take the cup away, and accepts what the Father wants."}
+    - {ref: "Hebrews 5:7", says: "Jesus prayed with loud cries and tears, and was heard."}
+    - {ref: "2 Corinthians 12:8-9", says: "Paul asked three times for his affliction to be taken away."}
+    - {ref: "James 5:13", says: "James's advice to those who are suffering is to pray."}
+    - {ref: "Mark 15:34", says: "On the cross Jesus asks God why, in the words of a psalm."}
+  not_this: "Real believers never ask why and never ask for a way out, or God must give whatever we ask for."
+  balance: "The answer may be no. Jesus still went to the cross, and Paul was given grace instead of relief. Jesus also makes broad promises about prayer (Mark 11:24; John 14:13-14), and James warns against doubting (James 1:6-7). John adds that we ask according to God's will (1 John 5:14)."
+- id: suffering-will-end
+  label: "Suffering will end"
+  area: suffering
+  statement: "God will end death, and his people will suffer no more. The glory ahead is greater than anything they suffer now."
+  evidence:
+    - {ref: "Revelation 21:3-4", says: "God will wipe away every tear, and death, mourning and pain will be gone."}
+    - {ref: "Romans 8:18", says: "Paul thinks what we suffer now is small next to the glory ahead."}
+    - {ref: "2 Corinthians 4:16-18", says: "Troubles now are brief beside the eternal glory they lead to."}
+    - {ref: "1 Peter 5:10", says: "After a little while of suffering, God himself will restore and strengthen his people."}
+    - {ref: "John 16:20-22", says: "Jesus promises his disciples that when they see him again after his death, their grief will give way to lasting joy."}
+    - {ref: "1 Corinthians 15:26", says: "Death is an enemy, and it will be destroyed last."}
+  creed: [life-to-come]
+  not_this: "Pain and death are simply how things are and always will be."
+  balance: "The promise of comfort is for God's people. Scripture also warns of a final judgment: see some-can-be-lost. Hope for later is no reason to ignore suffering now (James 2:15-16)."
 
 # --- Salvation ---------------------------------------------------------------------------------
 - id: only-through-christ
@@ -263,8 +372,10 @@
     - {ref: "Acts 13:2", says: "The Spirit speaks and sends people out."}
     - {ref: "Ephesians 4:30", says: "The Spirit can be grieved."}
     - {ref: "Romans 8:9-11", says: "The Spirit of God lives in those who belong to Christ."}
+    - {ref: "John 15:26", says: "Jesus will send the Spirit, who comes from the Father and speaks for Jesus."}
+  creed: [giver-of-life, proceeds, worshiped, prophets]
   not_this: "An impersonal force or energy that people can tap into."
-  differ: "Western churches say that the Spirit proceeds from the Father and the Son. Orthodox say that he proceeds from the Father."
+  differ: "Western churches say that the Spirit proceeds from the Father and the Son. Orthodox say from the Father, and that the creed shouldn't have been changed. See the open question on it."
 - id: scripture-from-god
   label: "Scripture is from God"
   area: spirit-and-scripture
@@ -274,6 +385,7 @@
     - {ref: "2 Peter 1:20-21", says: "Prophecy didn't start with human will. People spoke from God as the Spirit carried them."}
     - {ref: "John 10:35", says: "Jesus says Scripture can't be set aside."}
     - {ref: "1 Thessalonians 2:13", says: "Paul's hearers received the message he preached as God's word, not merely a human one."}
+  creed: [prophets]
   not_this: "Only a collection of human ideas about God, inspiring in places and out of date in others."
   balance: "It can be twisted, and some of it is hard to understand (2 Peter 3:16; Matthew 4:6-7)."
   differ: "Protestants treat Scripture as the final authority. Catholics and Orthodox hold Scripture and the church's tradition together as their authority. Christians also differ on how literally to read some parts."
@@ -288,9 +400,39 @@
     - {ref: "Ephesians 4:15-16", says: "The body grows as each part does its work, joined to Christ its head."}
     - {ref: "Hebrews 10:24-25", says: "Believers are not to give up meeting together."}
     - {ref: "Acts 2:42", says: "The first believers devoted themselves to teaching, fellowship, breaking bread and prayer."}
+  creed: [church]
   not_this: "Christianity as something you do entirely on your own, or the church as only a building."
   balance: "Some are cut off from gathering through no choice of their own, and nothing separates them from Christ's love (Romans 8:38-39)."
-  differ: "Catholics and Orthodox see the church as a visible body under bishops who follow in line from the apostles. Protestants mostly define it by faith and the gospel."
+  differ: "Catholics and Orthodox see the church as a visible body under bishops who follow in line from the apostles. Protestants mostly define it as those who trust Christ, found where the gospel is preached and the sacraments are given."
+- id: christ-founded-the-church
+  label: "Christ builds one church"
+  area: church
+  statement: "Jesus Christ founded one holy church, for people of every nation, with the apostles as its foundation and himself as the cornerstone."
+  evidence:
+    - {ref: "Matthew 16:18", says: "Jesus tells Peter that he will build his church on this rock, and that death's power won't defeat it."}
+    - {ref: "Ephesians 2:19-22", says: "God's household is built on the apostles and prophets, with Christ as the cornerstone."}
+    - {ref: "Ephesians 4:4-6", says: "Paul lists what believers share, including a single body, Spirit, Lord, faith and baptism."}
+    - {ref: "Ephesians 5:25-27", says: "Christ loved the church and died to make it clean and holy."}
+    - {ref: "John 17:20-21", says: "Jesus prays that everyone who comes to believe will be one."}
+    - {ref: "Revelation 5:9", says: "Christ bought people for God from every tribe and nation."}
+  creed: [church]
+  not_this: "The church is a later invention that Jesus never intended."
+  balance: "Its members and leaders can go badly wrong and need correcting (Revelation 2:4-5; Acts 20:29-30)."
+  differ: "Catholics hold that this one church continues in the Catholic Church, and Orthodox say the same of the Orthodox Church. Protestants see it in all who trust Christ and hold the apostles' teaching. They differ on whether the foundation is that teaching or also the apostles' office, and on what the rock in Matthew 16:18 is."
+- id: baptism-commanded
+  label: "Christ commands baptism"
+  area: church
+  statement: "Jesus told his followers to baptize new disciples. The New Testament ties baptism to repentance, forgiveness and new life with him."
+  evidence:
+    - {ref: "Matthew 28:18-20", says: "Jesus sends the eleven to people everywhere, to teach them to follow him and to baptize them."}
+    - {ref: "Acts 2:38-41", says: "Peter tells the crowd to turn from sin and be baptized in Jesus's name, so that their sins are forgiven."}
+    - {ref: "Romans 6:3-4", says: "Baptism joins believers to Christ's death, so that they can live a new life."}
+    - {ref: "1 Peter 3:21", says: "Peter says that baptism now saves, through Christ's resurrection. It isn't a bath but a pledge to God."}
+  creed: [baptism]
+  not_this: "A church custom that Jesus never asked for."
+  balance: "A dying criminal who trusted Jesus was promised paradise (Luke 23:43), and Paul puts preaching the gospel ahead of baptizing (1 Corinthians 1:14-17)."
+  differ: "Catholics, Orthodox, Lutherans and many Anglicans hold that God gives new birth and forgiveness through baptism. Reformed churches call it a sign and seal of God's promise. Baptists and many others see it as a sign of faith already there. Whether to baptize babies is an open question here. Quakers and the Salvation Army don't baptize with water."
+  niv_note: "Other translations have \"appeal\" where 1 Peter 3:21 in the NIV has \"pledge\"."
 - id: israel-not-cast-off
   label: "God hasn't rejected the Jews"
   area: church
@@ -326,8 +468,10 @@
     - {ref: "Matthew 24:36", says: "No one knows the day or hour, only the Father."}
     - {ref: "1 Thessalonians 4:16-17", says: "The Lord himself will come down, and the dead in Christ will rise."}
     - {ref: "2 Peter 3:3-9", says: "The delay is patience, not a broken promise."}
+  creed: [comes-again]
   not_this: "A metaphor for people becoming more loving, or an event whose date can be worked out."
   differ: "Christians differ on the rapture, the thousand years and the order of events."
+  balance: "Jesus says that this generation won't pass away before all these things happen (Matthew 24:34). Christians explain this in different ways, such as the fall of Jerusalem in AD 70."
 - id: final-judgment
   label: "Everyone will answer to God"
   area: last-things
@@ -337,9 +481,11 @@
     - {ref: "Acts 17:31", says: "God has set a day to judge the world through the man he raised from the dead."}
     - {ref: "2 Corinthians 5:10", says: "Everyone must appear before Christ's judgment seat."}
     - {ref: "Romans 14:10-12", says: "Each of us will give an account of ourselves to God."}
+    - {ref: "2 Timothy 4:1", says: "Christ will judge everyone, whether alive or dead when he comes."}
+  creed: [comes-again]
   not_this: "Reincarnation, or death as simply the end with nothing to answer for."
-  differ: "Catholics hold that some of the saved are purified after death. Orthodox pray for the dead. Most Protestants reject purgatory."
-  balance: "Those alive when Christ returns won't die first (1 Corinthians 15:51)."
+  differ: "Catholics and Orthodox pray for the dead. Catholics also teach that some of the saved are purified after death. Most Protestants reject both."
+  balance: "Those alive when Christ returns won't die first (1 Corinthians 15:51). John 5:24 says that believers don't come under judgment, which is about being condemned: they still give an account (Romans 14:10-12). Jesus calls John the Baptist the Elijah who was to come (Matthew 11:14). Luke explains this as Elijah's spirit and power, not Elijah reborn (Luke 1:17)."
 - id: some-can-be-lost
   label: "Hell is real"
   area: last-things
@@ -361,6 +507,7 @@
     - {ref: "Romans 8:18-23", says: "Creation itself will be set free, along with the redemption of our bodies."}
     - {ref: "Revelation 21:1-5", says: "God comes to live with his people in a new heaven and earth without death or pain."}
     - {ref: "Philippians 3:20-21", says: "Christ will change our lowly bodies to be like his glorious one."}
+  creed: [life-to-come]
   not_this: "People turn into angels, or float forever as souls without bodies."
   balance: "Believers who die are with Christ meanwhile (Philippians 1:23; 2 Corinthians 5:8). Being like the angels (Matthew 22:30) is about not marrying, not about becoming one."
   differ: "Christians differ on whether this creation is renewed or replaced (Romans 8:21; 2 Peter 3:10). Some, such as Adventists, hold that the dead sleep until the resurrection."

@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from .bible import book, lookup
+from .bible import book, creed, lookup
 
 SLUG = r"^[a-z0-9]+(-[a-z0-9]+)*$"
 
@@ -55,7 +55,14 @@ class Entry(Strict):
 
 
 class Belief(Entry):
-    pass
+    creed: list[str] = []
+    """Lines of the Nicene Creed that say the same, by id. Evidence is still required without them."""
+
+    @model_validator(mode="after")
+    def creed_lines_exist(self) -> Belief:
+        if unknown := set(self.creed) - creed().keys():
+            raise ValueError(f"no such line in the creed: {sorted(unknown)}")
+        return self
 
 
 class Teaching(Entry):

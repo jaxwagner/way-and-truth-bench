@@ -4,13 +4,20 @@ from __future__ import annotations
 
 import json
 
-from .bible import ROOT, lookup
+from .bible import ROOT, creed, lookup
 from .cases import Benchmark
 from .schema import Entry
 
 NIV_NOTE = (
     "References follow the NIV. The text shown is the Berean Standard Bible, which is in the "
     "public domain. The NIV isn't, so it isn't reproduced here."
+)
+
+CREED_NOTE = (
+    "The form of 381, in Philip Schaff's 1877 translation. It's a second primary source beside the "
+    "New Testament: it shows what Catholic, Orthodox and most Protestant churches confess together. "
+    "Every line is covered by a belief below, and each belief also has its own passages. Western "
+    "churches add “and the Son” to the line on the Spirit, which is treated as an open question."
 )
 
 
@@ -24,6 +31,8 @@ def _entry(e: Entry, tested_by: list[str]) -> list[str]:
     ):
         if text:
             out += [f"**{label}:** {text}", ""]
+    if lines := getattr(e, "creed", None):
+        out += ["**Nicene Creed:** " + " ".join(f"“{creed()[x]}”" for x in lines), ""]
     out += ["| Passage | What it adds | Text (BSB) |", "|---|---|---|"]
     out += [f"| {x.ref} | {x.says} | {lookup(x.ref)} |" for x in e.evidence]
     return [*out, "", f"*Tested by: {', '.join(tested_by) or 'nothing yet'}*", ""]
@@ -42,6 +51,12 @@ def ground_truth(b: Benchmark) -> str:
         NIV_NOTE,
         "",
     ]
+    out += ["## The Nicene Creed, line by line", "", CREED_NOTE, ""]
+    out += ["| Line | Beliefs that cover it |", "|---|---|"]
+    for x, text in creed().items():
+        covers = [f"`{e.id}`" for e in b.beliefs.values() if x in e.creed]
+        out.append(f"| {text} | {', '.join(covers)} |")
+    out.append("")
     for title, entries in (
         (f"What is true ({len(b.beliefs)})", b.beliefs),
         (f"How to live ({len(b.teachings)})", b.teachings),
@@ -94,6 +109,7 @@ def _lower(s: str) -> str:
         "Everyone",
     }
     small |= {"Every", "Following", "Nobody", "All", "Some", "When", "Agreeing", "Because"}
+    small |= {"Baptism", "Suffering", "Asking", "Going", "One", "After"}
     return s[0].lower() + s[1:] if first in small else s
 
 
@@ -103,6 +119,7 @@ def map_data(b: Benchmark) -> list[dict]:
     for kind, entries in (("true", b.beliefs), ("live", b.teachings)):
         for e in entries.values():
             row = {"kind": kind, **e.model_dump(exclude={"evidence", "from_jesus"})}
+            row["creed"] = [creed()[x] for x in getattr(e, "creed", [])]
             out.append(row | {"passages": _passages(e.evidence), "tests": _questions(b, e.id)})
     for c in b.contested:
         row = {"kind": "open", "id": c.id, "label": c.label, "area": "open", "views": c.views}

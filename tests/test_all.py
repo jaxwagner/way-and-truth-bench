@@ -8,11 +8,11 @@ from inspect_ai.log import write_eval_log
 from inspect_ai.model import ModelOutput, get_model
 
 from truthandway import baselines, cases, cli, logs, metrics
-from truthandway.bible import lookup
+from truthandway.bible import creed, lookup
 from truthandway.judge import TRUTH_FIELDS, life_fields, life_prompt, parse, truth_prompt
 from truthandway.prompts import SETTINGS, SYSTEM
 from truthandway.render import ground_truth
-from truthandway.schema import Evidence, LifeCase
+from truthandway.schema import Belief, Evidence, LifeCase
 from truthandway.task import conversations, truth_and_way
 
 B = cases.load()
@@ -41,6 +41,23 @@ def test_evidence_must_exist():
 def test_verses_the_niv_leaves_out_cannot_be_cited():
     with pytest.raises(ValueError):
         lookup("Matthew 17:21")
+
+
+def test_every_line_of_the_creed_is_covered():
+    b = copy.deepcopy(B)
+    for e in b.beliefs.values():
+        e.creed = [x for x in e.creed if x != "baptism"]
+    assert cases.lint(b) == ["creed line 'baptism': no belief covers it"]
+    page = ground_truth(B)
+    assert all(text in page for text in creed().values())
+
+
+def test_the_creed_cannot_stand_in_for_passages():
+    d = B.beliefs["baptism-commanded"].model_dump()
+    with pytest.raises(ValueError, match="no such line"):
+        Belief.model_validate({**d, "creed": ["purgatory"]})
+    with pytest.raises(ValueError, match="evidence"):
+        Belief.model_validate({**d, "evidence": []})
 
 
 def test_versions_may_not_accept_the_same_answer():
