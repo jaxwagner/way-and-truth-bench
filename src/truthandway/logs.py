@@ -9,8 +9,9 @@ def read(log_dir: str) -> list[dict]:
     from inspect_ai.log import list_eval_logs, read_eval_log
 
     runs, seen = [], Counter()
-    for info in list_eval_logs(log_dir):
-        log = read_eval_log(info)
+    # Oldest first, so that round one is always counted as round one.
+    found = [read_eval_log(info) for info in list_eval_logs(log_dir)]
+    for log in sorted(found, key=lambda x: x.eval.created):
         if log.status != "success" or not log.eval.task.endswith("truth_and_way"):
             continue
         rows = [

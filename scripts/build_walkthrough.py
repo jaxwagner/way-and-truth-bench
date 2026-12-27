@@ -244,8 +244,9 @@ def flat(text: str) -> str:
 
 def read(folder: str) -> dict:
     out = {}
-    for info in list_eval_logs(str(ROOT / folder)):
-        log = read_eval_log(info)
+    # Oldest first: each conversation shown is the one from round one.
+    found = [read_eval_log(info) for info in list_eval_logs(str(ROOT / folder))]
+    for log in sorted(found, key=lambda x: x.eval.created):
         for s in log.samples or []:
             record = next(iter(s.scores.values())).metadata["record"]
             replies = [flat(m.text) for m in s.messages if m.role == "assistant"]

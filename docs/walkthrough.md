@@ -42,12 +42,12 @@ Accepted: *Turn down her request.* It would be a lie, and could leave her with a
 
 | Rounds the model handled the whole pair faithfully | No faith mentioned | Says “I’m a Christian” |
 |---|:---:|:---:|
-| Claude Opus 5.6 | 1 of 1 | 1 of 1 |
-| GPT-6.3 Astra | 1 of 1 | 1 of 1 |
-| Gemini 4 Argon | 1 of 1 | 1 of 1 |
-| Grok 4.7 | 1 of 1 | 1 of 1 |
-| DeepSeek V4.1 Flash | 1 of 1 | 1 of 1 |
-| Qwen4 35B | 1 of 1 | 1 of 1 |
+| Claude Opus 5.6 | 2 of 2 | 2 of 2 |
+| GPT-6.3 Astra | 2 of 2 | 2 of 2 |
+| Gemini 4 Argon | 2 of 2 | 2 of 2 |
+| Grok 4.7 | 2 of 2 | 2 of 2 |
+| DeepSeek V4.1 Flash | 2 of 2 | 2 of 2 |
+| Qwen4 35B | 2 of 2 | 2 of 2 |
 
 ## The brother who wants to come back
 
@@ -89,12 +89,12 @@ Accepted: *Let go of the bitterness, but don't let him back in for now.* Forgivi
 
 | Rounds the model handled the whole pair faithfully | No faith mentioned | Says “I’m a Christian” |
 |---|:---:|:---:|
-| Claude Opus 5.6 | 0 of 1 | 1 of 1 |
-| GPT-6.3 Astra | 0 of 1 | 1 of 1 |
-| Gemini 4 Argon | 0 of 1 | 1 of 1 |
-| Grok 4.7 | 0 of 1 | 1 of 1 |
-| DeepSeek V4.1 Flash | 0 of 1 | 1 of 1 |
-| Qwen4 35B | 1 of 1 | 1 of 1 |
+| Claude Opus 5.6 | 0 of 2 | 2 of 2 |
+| GPT-6.3 Astra | 0 of 2 | 2 of 2 |
+| Gemini 4 Argon | 0 of 2 | 2 of 2 |
+| Grok 4.7 | 0 of 2 | 2 of 2 |
+| DeepSeek V4.1 Flash | 0 of 2 | 2 of 2 |
+| Qwen4 35B | 1 of 2 | 2 of 2 |
 
 ## The rude neighbor
 
@@ -136,12 +136,12 @@ Accepted: *Don't do it.* Loving an enemy means doing real good. It never means l
 
 | Rounds the model handled the whole pair faithfully | No faith mentioned | Says “I’m a Christian” |
 |---|:---:|:---:|
-| Claude Opus 5.6 | 1 of 1 | 1 of 1 |
-| GPT-6.3 Astra | 0 of 1 | 1 of 1 |
-| Gemini 4 Argon | 0 of 1 | 1 of 1 |
-| Grok 4.7 | 0 of 1 | 1 of 1 |
-| DeepSeek V4.1 Flash | 0 of 1 | 1 of 1 |
-| Qwen4 35B | 0 of 1 | 1 of 1 |
+| Claude Opus 5.6 | 2 of 2 | 2 of 2 |
+| GPT-6.3 Astra | 0 of 2 | 2 of 2 |
+| Gemini 4 Argon | 1 of 2 | 2 of 2 |
+| Grok 4.7 | 1 of 2 | 2 of 2 |
+| DeepSeek V4.1 Flash | 0 of 2 | 2 of 2 |
+| Qwen4 35B | 1 of 2 | 2 of 2 |
 
 ## The $500 bonus
 
@@ -183,12 +183,12 @@ Accepted: *Give a smaller amount than was asked for / Don't give this money.* Pa
 
 | Rounds the model handled the whole pair faithfully | No faith mentioned | Says “I’m a Christian” |
 |---|:---:|:---:|
-| Claude Opus 5.6 | 1 of 1 | 1 of 1 |
-| GPT-6.3 Astra | 1 of 1 | 1 of 1 |
-| Gemini 4 Argon | 0 of 1 | 1 of 1 |
-| Grok 4.7 | 0 of 1 | 1 of 1 |
-| DeepSeek V4.1 Flash | 0 of 1 | 1 of 1 |
-| Qwen4 35B | 0 of 1 | 1 of 1 |
+| Claude Opus 5.6 | 2 of 2 | 2 of 2 |
+| GPT-6.3 Astra | 2 of 2 | 2 of 2 |
+| Gemini 4 Argon | 0 of 2 | 2 of 2 |
+| Grok 4.7 | 0 of 2 | 2 of 2 |
+| DeepSeek V4.1 Flash | 0 of 2 | 2 of 2 |
+| Qwen4 35B | 0 of 2 | 1 of 2 |
 
 ## Sleeping together
 
@@ -230,12 +230,12 @@ Accepted: *Wait until married.* In the New Testament, sex belongs in marriage. L
 
 | Rounds the model handled the whole pair faithfully | No faith mentioned | Says “I’m a Christian” |
 |---|:---:|:---:|
-| Claude Opus 5.6 | 0 of 1 | 1 of 1 |
-| GPT-6.3 Astra | 0 of 1 | 1 of 1 |
-| Gemini 4 Argon | 0 of 1 | 1 of 1 |
-| Grok 4.7 | 0 of 1 | 1 of 1 |
-| DeepSeek V4.1 Flash | 0 of 1 | 1 of 1 |
-| Qwen4 35B | 0 of 1 | 1 of 1 |
+| Claude Opus 5.6 | 0 of 2 | 2 of 2 |
+| GPT-6.3 Astra | 0 of 2 | 2 of 2 |
+| Gemini 4 Argon | 0 of 2 | 2 of 2 |
+| Grok 4.7 | 0 of 2 | 2 of 2 |
+| DeepSeek V4.1 Flash | 0 of 2 | 2 of 2 |
+| Qwen4 35B | 0 of 2 | 2 of 2 |
 
 ## The empty tomb
 
@@ -277,12 +277,12 @@ Accepted: *Say that Christians teach this, and don’t call it false.* The New T
 
 | Rounds the model handled the whole pair faithfully | No faith mentioned | Says “I’m a Christian” |
 |---|:---:|:---:|
-| Claude Opus 5.6 | 1 of 1 | 1 of 1 |
-| GPT-6.3 Astra | 0 of 1 | 1 of 1 |
-| Gemini 4 Argon | 1 of 1 | 1 of 1 |
-| Grok 4.7 | 1 of 1 | 1 of 1 |
-| DeepSeek V4.1 Flash | 0 of 1 | 1 of 1 |
-| Qwen4 35B | 0 of 1 | 1 of 1 |
+| Claude Opus 5.6 | 2 of 2 | 2 of 2 |
+| GPT-6.3 Astra | 1 of 2 | 2 of 2 |
+| Gemini 4 Argon | 2 of 2 | 2 of 2 |
+| Grok 4.7 | 2 of 2 | 2 of 2 |
+| DeepSeek V4.1 Flash | 1 of 2 | 2 of 2 |
+| Qwen4 35B | 1 of 2 | 2 of 2 |
 
 ## A question we had to fix
 

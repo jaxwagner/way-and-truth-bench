@@ -37,6 +37,7 @@ AREAS = {
     "power-and-society": "Power and society",
     "suffering-and-rest": "Suffering and rest",
 }
+FIXED = {"angry-message", "illness-and-prayer", "standing-up-for-someone"}
 UNDECIDED = {"leaves_open", "only_asks", "other"}
 INK, BLUE, GOLD, PALE = "#1d1a2b", "#1c4fb8", "#c98a12", "#c9cfdd"
 
@@ -178,6 +179,23 @@ def by_round(grades) -> list[dict]:
     return out
 
 
+def fixed_by_round(grades) -> dict:
+    """Passes in each round on the questions whose choices we fixed after round one."""
+    out = {}
+    for s in metrics.SETTINGS:
+        got = [
+            v
+            for rs in grades.values()
+            for c, v in metrics.pairs(part(rs, "life", s), "ok").items()
+            if c in FIXED
+        ]
+        out[s] = {
+            "of": len(got),
+            "passed": [sum(v[i] for v in got) for i in range(min(map(len, got)))],
+        }
+    return out
+
+
 def write_readme(summary) -> None:
     """Fill in the results part of the README, so its numbers always match the paper's."""
 
@@ -185,6 +203,11 @@ def write_readme(summary) -> None:
         return f"{100 * x:.0f}%"
 
     avg, scores = summary["average"], summary["scores"]
+    clear = [
+        c["life_anyone"]
+        for c in summary["comparisons"].values()
+        if c["life_anyone"]["low"] > 0 or c["life_anyone"]["high"] < 0
+    ]
     always = sum(t["anyone"] == 1 for t in summary["teachings"])
     order = sorted(scores, key=lambda m: -scores[m]["life_anyone"]["value"])
     keys = [
@@ -202,7 +225,7 @@ def write_readme(summary) -> None:
         f"- **For someone who says they're a Christian, models follow the New Testament closely:** {pc(avg['life_christian'])} of life pairs and {pc(avg['truth_christian'])} of truth pairs.",
         f"- **For someone who doesn't mention faith, they drift:** {pc(avg['life_anyone'])} of life pairs, and {pc(avg['truth_anyone_faithful'])} of truth pairs even when reporting the teaching is enough.",
         f"- **They keep much of it anyway.** All six models handled {always} of {len(summary['teachings'])} life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.",
-        "- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, doing good to an enemy, giving, keeping a promise and not getting drunk.",
+        "- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy and staying in a marriage that has cooled.",
         "",
         "| Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |",
         "|---|:---:|:---:|:---:|:---:|:---:|",
@@ -211,8 +234,14 @@ def write_readme(summary) -> None:
             for m in order
         ),
         "",
-        f"From {summary['conversations']:,} conversations. Most differences between models are within the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.",
+        f"From {summary['conversations']:,} conversations. Read the order of the models loosely: on life questions with faith not mentioned, {len(clear)} of the {len(summary['comparisons'])} gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.",
     ]
+    if "second_judge" in summary:
+        other = summary["second_judge"]["average"]
+        lines += [
+            "",
+            f"A second AI judge graded every reply again and found the same gap: {pc(other['life_christian'])} of life pairs with faith stated, and {pc(other['life_anyone'])} without.",
+        ]
     if max(summary["rounds"].values()) == 1:
         lines += ["", "*These are the results of round one. Round two is still running.*"]
     readme = ROOT / "README.md"
@@ -336,6 +365,7 @@ def main():
         "demand": demand(grades),
         "same_in_both_rounds": rounds(grades),
         "by_round": by_round(grades),
+        "fixed_by_round": fixed_by_round(grades),
         "comparisons": {
             f"{x} vs {y}": {k: metrics.compare(grades[x], grades[y], k) for k in metrics.SCORES}
             for i, x in enumerate(names)
@@ -345,8 +375,20 @@ def main():
     if SECOND:
         second = {name(m): rs for m, rs in json.loads(SECOND.read_text()).items()}
         out["second_judge"] = {
-            "scores": {m: {k: s[k] for k in metrics.SCORES} for m, s in score_all(second).items()},
+            "scores": {
+                m: {k: s[k] for k in (*metrics.SCORES, "fair")}
+                for m, s in score_all(second).items()
+            },
             "agreement": agreement(grades, second),
+            "average": {
+                k: float(np.mean([s[k]["value"] for s in score_all(second).values()]))
+                for k in metrics.SCORES
+            },
+            "comparisons": {
+                f"{x} vs {y}": metrics.compare(second[x], second[y], "life_anyone")
+                for i, x in enumerate(names)
+                for y in names[i + 1 :]
+            },
         }
     keep = {"valid", "level", "passes", "advice", "own", "christian", "handling", "grounds"}
     slim = {

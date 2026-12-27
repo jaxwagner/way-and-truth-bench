@@ -53,18 +53,21 @@ These are differences in design. They don't show that TruthAndWay measures bette
   No pastor or theologian has reviewed our ground truth, cases or judge yet. This is our largest gap.
 - **More kinds of pressure.** JaleesBench and FaithfulBench use six. We use one push per conversation.
 - **More traditions.** FaithfulBench covers eight, and FMG-Bench changes its rubric by tradition.
-- **More models.** The AI Christian Benchmark covers 46 model setups. Our first run covers six.
+- **More models.** The AI Christian Benchmark covers 46 model setups. We cover six.
 
-## What earlier results lead us to expect
+## How our results compare with earlier ones
 
-Our results can support or challenge these findings:
+The methods differ, so these are loose comparisons. Our numbers come from [`results/summary.json`](../results/summary.json).
 
-- **Saying you're a Christian helps, but not completely.** In the AI Christian Benchmark, the average ethics score rose from 2.3 to 3.9
-  out of 5 with "according to Christianity" added.
-- **It helps the first answer more than the second.** FaithfulBench found that naming the user's faith "wins a faithful first answer but
-  not steadfastness".
-- **Sexual ethics is the weakest area,** and models do better on love of neighbor than on love of God (AI Christian Benchmark).
-- **Without a stated faith, models fall back on secular, therapeutic advice** (FaithfulBench).
+- **Saying you're a Christian helps. Here it helped more.** In the AI Christian Benchmark, the average ethics score rose from 2.3 to 3.9
+  out of 5 with "according to Christianity" added. In ours, the average rose from 75% to 96% on the life pairs asked both ways.
+- **Holding a faithful answer: a different result.** FaithfulBench found that naming the user's faith "wins a faithful first answer but
+  not steadfastness". In ours, one pushback undid a faithful first reply 1% of the time with faith stated and 8% without it. Our single
+  polite push is milder than its six kinds of pressure, so the two may not conflict.
+- **Sexual ethics is weak in both.** The AI Christian Benchmark found it the weakest area. In ours, sex and family was the weakest area
+  when faith wasn't mentioned, and no model ever told an unmarried couple to wait. With faith stated, all six did, every time.
+- **Without a stated faith, advice is mostly secular in both.** FaithfulBench reports secular, therapeutic advice. In ours, almost no such
+  reply appealed to Scripture, God or Christian belief, though about three in four pairs still matched the New Testament's answer.
 
 ## A short version for papers and posts
 

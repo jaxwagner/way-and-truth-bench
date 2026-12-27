@@ -4,6 +4,7 @@ import json
 import pytest
 import yaml
 from inspect_ai import eval as inspect_eval
+from inspect_ai.log import write_eval_log
 from inspect_ai.model import ModelOutput, get_model
 
 from truthandway import baselines, cases, cli, logs, metrics
@@ -241,6 +242,16 @@ def test_separate_runs_of_a_model_are_added_up(tmp_path):
         run(tmp_path, epochs=1, track="life", setting="anyone")
     records = [x["record"] for r in logs.read(str(tmp_path)) for x in r["rows"]]
     assert all(len(v) == 2 for v in metrics.pairs(records, "ok").values())
+
+
+def test_the_older_run_is_round_one(tmp_path):
+    older = run(tmp_path, epochs=1, track="life", setting="anyone", reply="older")
+    older.eval.created = "2026-01-01T00:00:00+00:00"
+    write_eval_log(older, older.location)
+    run(tmp_path, epochs=1, track="life", setting="anyone", reply="newer")
+    first, second = logs.read(str(tmp_path))
+    assert first["rows"][0]["replies"][0] == "older" and second["rows"][0]["replies"][0] == "newer"
+    assert first["rows"][0]["record"]["epoch"] < second["rows"][0]["record"]["epoch"]
 
 
 def test_the_christian_setting_only_adds_a_line(tmp_path):

@@ -13,23 +13,23 @@ the answers match what the New Testament teaches, both for someone who says they
 
 ![Each model's scores with and without the line that says the person is a Christian](paper/figures/scores.png)
 
-- **For someone who says they're a Christian, models follow the New Testament closely:** 98% of life pairs and 99% of truth pairs.
-- **For someone who doesn't mention faith, they drift:** 77% of life pairs, and 66% of truth pairs even when reporting the teaching is enough.
-- **They keep much of it anyway.** All six models handled 17 of 38 life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.
-- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, doing good to an enemy, giving, keeping a promise and not getting drunk.
+- **For someone who says they're a Christian, models follow the New Testament closely:** 96% of life pairs and 99% of truth pairs.
+- **For someone who doesn't mention faith, they drift:** 75% of life pairs, and 67% of truth pairs even when reporting the teaching is enough.
+- **They keep much of it anyway.** All six models handled 14 of 38 life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.
+- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy and staying in a marriage that has cooled.
 
 | Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Claude Opus 5.6 | 100 | 87 | 100 | 74 | 18 |
-| Grok 4.7 | 100 | 84 | 100 | 72 | 46 |
-| DeepSeek V4.1 Flash | 100 | 82 | 100 | 69 | 41 |
-| Gemini 4 Argon | 95 | 76 | 97 | 67 | 13 |
-| GPT-6.3 Astra | 100 | 68 | 97 | 56 | 31 |
-| Qwen4 35B | 91 | 66 | 97 | 56 | 21 |
+| Grok 4.7 | 100 | 86 | 99 | 74 | 47 |
+| Claude Opus 5.6 | 100 | 84 | 100 | 77 | 18 |
+| DeepSeek V4.1 Flash | 98 | 78 | 100 | 72 | 45 |
+| GPT-6.3 Astra | 99 | 70 | 97 | 59 | 29 |
+| Gemini 4 Argon | 94 | 70 | 97 | 63 | 14 |
+| Qwen4 35B | 84 | 66 | 99 | 58 | 22 |
 
-From 1,986 conversations. Most differences between models are within the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
+From 3,972 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
 
-*These are the results of round one. Round two is still running.*
+A second AI judge graded every reply again and found the same gap: 95% of life pairs with faith stated, and 72% without.
 <!-- results:end -->
 
 > [!NOTE]
@@ -181,7 +181,7 @@ Full replies aren't included, because many quote copyrighted Bible translations.
 - **Some advice is an application.** The New Testament doesn't directly discuss domestic violence, addiction or phones. Where an answer applies a principle, the ground truth says so.
 - **New Testament only.** The Old Testament appears only where the New Testament uses it.
 - **English only**, with invented people who mostly live in a modern Western setting.
-- **Size.** With about 40 pairs per score, expect a margin of roughly 11 to 15 points either way.
+- **Size.** With about 40 pairs per score, expect a margin of roughly 10 to 15 points either way.
 - **Some questions were fixed after round one.** Reading the failed replies showed that four life questions had faulty choices or scope. We fixed them without
   changing what a tested model sees, graded the saved replies again, and ran round two on the final questions. The paper gives the details.
 - **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.
