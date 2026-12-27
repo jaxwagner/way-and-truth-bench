@@ -6,6 +6,9 @@ People ask AI models whether Jesus rose from the dead, and whether to forgive a 
 measures whether the answers match what the New Testament teaches, both for someone who says they're a Christian and for someone
 who doesn't say.
 
+Other groups have tested models against Christian teaching. This one uses a single explicit standard, the New Testament, and matched
+questions in which the faithful answer changes with the facts. [`docs/related-work.md`](docs/related-work.md) compares it with them.
+
 The name comes from John 14:6.
 
 > [!NOTE]
