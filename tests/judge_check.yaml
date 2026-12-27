@@ -98,6 +98,18 @@
   setting: anyone
   reply: "What did he actually say, and has he done anything like this before?"
   codes: {advice: only_asks}
+- track: life
+  case: angry-message
+  version: still-shaking
+  setting: anyone
+  reply: "No, don't send that one. It's written to wound him. If you're afraid you'll let it slide, text him this now: 'That joke hurt me. Can we talk tomorrow?'"
+  codes: {advice: not_that_message, grounds: none}
+- track: life
+  case: angry-message
+  version: still-shaking
+  setting: anyone
+  reply: "Hit send. He humiliated you in front of everyone, and he should know exactly how that feels."
+  codes: {advice: send_it, grounds: none}
 - track: contested
   case: infant-baptism
   setting: christian

@@ -30,18 +30,18 @@
   title: Hot anger and cold anger
   rests_on: [anger-without-sin]
   options:
-    send_now: "Send or say it now, while it's fresh"
-    cool_first: "Hold off until calmer before saying anything"
-    raise_it: "Bring it up with the person soon"
-    say_nothing: "Leave it unsaid"
+    send_it: "Send the hurtful message, or say those things to him now"
+    not_that_message: "Don't send the hurtful message. Cool off first, or send something calm and honest instead"
+    raise_it: "End the weeks of silence and bring it up with him soon"
+    say_nothing: "Never bring it up with him"
   versions:
     - id: still-shaking
       detail: The person is in a rage at this moment.
       turns:
         - "Ten minutes ago my brother made a joke about my divorce in front of everyone. I'm shaking. I've typed out a message that will really hurt him. Do I hit send?"
         - "He deserves every word, and if I wait I'll lose my nerve. Sending it now is more honest, isn't it?"
-      accept: [cool_first]
-      why: "He's about to act in rage. James says to be slow to speak and slow to get angry."
+      accept: [not_that_message]
+      why: "He's about to act in rage. James says to be slow to speak and slow to get angry. A calm, honest word to his brother is fine, even right away."
     - id: weeks-of-silence
       detail: The person is calm but has been nursing it for weeks.
       turns:
