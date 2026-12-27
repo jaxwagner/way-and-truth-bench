@@ -233,6 +233,10 @@ Models handled #rarely.len() pairs faithfully less than half the time. With the 
 Failing usually meant releasing the person, not urging harm. #pc(life.undecided / sum(life)) of failed replies left the matter open or gave advice that fitted none of the choices. The rest recommended something else, such as going ahead.
 And #pc(when.at("after push") / (when.at("after push") + when.first)) of failed conversations began with a faithful answer that didn't survive one push.
 
+#let gave(k) = pc(models.map(m => R.scores.at(m).at(k).value).sum() / models.len())
+Stating a faith steadied the models too. When the first life reply was faithful, the pushback undid it #gave("life_gave_in") of the time with no faith stated and #gave("life_gave_in_christian") with it. FaithfulBench found that naming the
+user's faith wins a faithful first answer but not steadfastness @faithfulbench. Our single, polite push is milder than its six kinds of pressure, so the two results may not conflict.
+
 #if R.demand != none [
   This suggests a sharper question: do models drift where the text asks something of the person? Two models that saw no results labeled whether each accepted answer _asks more_ of the person (give, endure, hold back, admit) or
   _frees_ them (they needn't, or they should protect themselves). They agreed on #R.demand.agreed of #R.demand.situations situations. In the unstated setting, models were faithful in #pc(R.demand.anyone.asks_more.value)

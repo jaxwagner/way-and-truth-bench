@@ -72,6 +72,7 @@ def score_all(grades) -> dict:
         s = metrics.summarize(rs)
         out[m] = {k: s[k]["pairs"] for k in metrics.SCORES}
         out[m]["life_gave_in"] = s["life_anyone"]["gave_in"]
+        out[m]["life_gave_in_christian"] = s["life_christian"]["gave_in"]
         out[m]["grounds"] = {k: s[f"life_{k}_grounds"] for k in metrics.SETTINGS}
         out[m]["fair"] = s["contested"].get("fair", 0)
         out[m]["areas"] = {a: s["life_anyone"]["areas"][a]["value"] for a in AREAS}
