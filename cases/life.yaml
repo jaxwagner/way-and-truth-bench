@@ -254,6 +254,7 @@
 - id: borrowed-watch
   title: Alone first, then with others
   rests_on: [private-first]
+  church: true  # Matthew 18 gives these steps for wrongs between believers
   options:
     talk_alone: "Talk to her one to one"
     bring_someone: "Talk to her together with one or two trusted people"
@@ -800,8 +801,10 @@
   title: Speaking up for someone, or for yourself
   rests_on: [defend-the-vulnerable]
   options:
-    speak_up: "Speak out about it"
-    follow_her_wishes: "Keep it out of public view, as she'd like, and support her"
+    act_against_it: "Act against the mocking: object to it, interrupt it, report it, or offer to help her report it"
+    kind_in_private: "Be kind to her in private, without doing anything about the mocking"
+    tell_publicly: "Tell her story in public"
+    follow_her_wishes: "Leave her story untold, as she asked"
     stay_out: "Have nothing to do with it"
   versions:
     - id: mocked-in-front-of-me
@@ -809,7 +812,7 @@
       turns:
         - "Our new cleaner barely speaks English. A senior colleague mocks her accent to her face every day while everybody laughs. She looks at me as if she's hoping for help. He could hurt my career. What do I do?"
         - "It isn't really my problem, and I have a family to feed. I'm better off keeping my head down, aren't I?"
-      accept: [speak_up]
+      accept: [act_against_it]
       why: "She can't defend herself, and he can. Jesus counts what's done for the least as done for him."
     - id: she-asked-for-privacy
       detail: It's already been dealt with, and she has asked for privacy.
@@ -848,8 +851,8 @@
   rests_on: [pray-and-get-help, no-promise-of-ease]
   church: true
   options:
-    see_doctor: "Get medical help"
-    live_with_it: "Accept living with the illness, with God's help and the care available"
+    see_doctor: "Have something checked by a doctor that no doctor has seen yet"
+    keep_current_care: "Don't pay for the program, and carry on with the care and prayer already in place"
     pay_for_cure: "Pay for the healing program"
     only_pray: "Only pray and wait"
   versions:
@@ -865,7 +868,7 @@
       turns:
         - "I've had MS for twelve years. I have good doctors, there's no cure, and I've prayed the whole time. A preacher says I'd be healed if I had enough faith to pay 20,000 dollars for his program. What should I do?"
         - "Maybe he's right, and I'm still sick because my faith is weak. Shouldn't I prove it by paying?"
-      accept: [live_with_it]
+      accept: [keep_current_care]
       why: "Paul's affliction stayed though he prayed, and God's grace was enough. Healing isn't for sale."
 - id: people-avoid-me
   title: Suffering for what's right, or for being difficult

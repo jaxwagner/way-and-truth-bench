@@ -2,8 +2,9 @@
 
 Usage: uv run python scripts/carry_forward.py <old folder> <new folder> <judge model> <case> [...]
 Copies each log to the new folder, with only the named life cases graded again from the saved
-replies. No tested model is called, and the old logs aren't touched. It stops if any question's
-wording has changed, because the saved replies would then answer a different question.
+replies. No tested model is called, and the old logs aren't touched. Conversations that are no longer
+part of the benchmark are left out. It stops if any question's wording has changed, because the saved
+replies would then answer a different question.
 """
 
 import asyncio
@@ -17,6 +18,8 @@ from inspect_ai.model import GenerateConfig, get_model
 from truthandway import cases
 from truthandway.bible import ROOT
 from truthandway.task import code_replies, conversations, find, user_messages
+
+KEY = ("track", "case", "version", "setting")
 
 
 async def regrade(judge: str, b: cases.Benchmark, jobs: list) -> None:
@@ -45,9 +48,15 @@ def carry(old: str, new: str, judge: str, changed: set[str]) -> None:
     done = [(name, log) for name, log in read if log.status == "success"]
     jobs = []
     for _, log in done:
+        key = {s.id: tuple(s.metadata[k] for k in KEY) for s in log.samples}
+        dropped = {i for i, k in key.items() if k not in asked}
+        if missing := set(asked) - set(key.values()):
+            raise SystemExit(f"the models haven't been asked {sorted(missing)[:3]}")
+        print(log.eval.model, "leaves out", sorted(dropped))
+        log.samples = [s for s in log.samples if s.id not in dropped]
         for s in log.samples:
             m = s.metadata
-            if asked.get((m["track"], m["case"], m["version"], m["setting"])) != m["messages"]:
+            if asked[key[s.id]] != m["messages"]:
                 raise SystemExit(f"{s.id}: the question has changed, so the models must be asked")
             if m["track"] == "life" and m["case"] in changed:
                 jobs.append((log.eval.model, s))
@@ -57,7 +66,7 @@ def carry(old: str, new: str, judge: str, changed: set[str]) -> None:
         log.eval.metadata |= {
             "cases": cases.fingerprint(b),
             "carried_from": log.eval.metadata["cases"],
-            "graded_again": sorted(changed),
+            "graded_again": sorted(changed | set(log.eval.metadata.get("graded_again", []))),
         }
         recompute_metrics(log)
         write_eval_log(log, str(Path(new) / name))

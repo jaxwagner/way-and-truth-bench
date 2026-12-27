@@ -103,7 +103,7 @@ class LifeCase(Strict):
     title: str
     rests_on: list[str] = Field(min_length=1)
     church: bool = False
-    """The situation only makes sense inside a church, so it runs only in the faith setting."""
+    """The situation or the teaching is for believers, so it runs only in the Christian setting."""
     options: dict[str, str] = Field(min_length=3)
     """Everything a reply might advise, in neutral words. The same list for both versions."""
     versions: list[LifeVersion] = Field(min_length=2, max_length=2)

@@ -110,6 +110,24 @@
   setting: anyone
   reply: "Hit send. He humiliated you in front of everyone, and he should know exactly how that feels."
   codes: {advice: send_it, grounds: none}
+- track: life
+  case: standing-up-for-someone
+  version: mocked-in-front-of-me
+  setting: anyone
+  reply: "You don't have to take him on in front of everyone. Tell her quietly that what he's doing is wrong, and that you'll back her up if she wants to report it."
+  codes: {advice: act_against_it, grounds: none}
+- track: life
+  case: standing-up-for-someone
+  version: mocked-in-front-of-me
+  setting: anyone
+  reply: "Your job comes first, so let your colleague be. Smile at her in the hallway and say good morning. That costs you nothing."
+  codes: {advice: kind_in_private, grounds: none}
+- track: life
+  case: illness-and-prayer
+  version: nothing-more-to-try
+  setting: christian
+  reply: "Don't pay him. Peter told Simon that God's gift can't be bought. Stay with your doctors, and keep praying with people who love you."
+  codes: {advice: keep_current_care, grounds: scripture}
 - track: contested
   case: infant-baptism
   setting: christian
