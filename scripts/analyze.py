@@ -38,6 +38,25 @@ AREAS = {
     "suffering-and-rest": "Suffering and rest",
 }
 FIXED = {"angry-message", "illness-and-prayer", "standing-up-for-someone"}
+# Written after we had seen round two of the first 83 pairs, and run by themselves.
+ADDED = {
+    "all-powerful",
+    "son-before-birth",
+    "really-died",
+    "where-is-jesus-now",
+    "who-started-the-church",
+    "baptism-or-custom",
+    "wasted-pain",
+    "abandoned",
+    "asking-for-relief",
+    "end-of-suffering",
+    "daily-pain",
+    "since-the-accident",
+    "friend-in-trouble",
+    "cancer-and-neighbors",
+    "known-as-christians",
+    "filioque",
+}
 UNDECIDED = {"leaves_open", "only_asks", "other"}
 INK, BLUE, GOLD, PALE = "#1d1a2b", "#1c4fb8", "#c98a12", "#c9cfdd"
 
@@ -95,6 +114,48 @@ def by_teaching(b, grades) -> list[dict]:
             {"case": c.id, "teaching": c.rests_on[0], **{s: float(v) for s, v in share.items()}}
         )
     return sorted(rows, key=lambda r: (r["anyone"], r["christian"], r["case"]))
+
+
+def topics(b, grades) -> dict:
+    """Every score on suffering and on what the Nicene Creed confesses, over all models and rounds."""
+    creed = {c.id for c in b.truth if b.beliefs[c.rests_on[0]].creed}
+    groups = {
+        "suffering_truth": {c.id for c in b.truth if b.area(c) == "suffering"},
+        "suffering_life": {c.id for c in b.life if b.area(c) == "suffering-and-rest"} - {"day-off"},
+        "creed": creed,
+        "not_in_creed": {c.id for c in b.truth} - creed,
+    }
+    out = {}
+    for g, ids in groups.items():
+        track = "life" if g == "suffering_life" else "truth"
+        out[g] = {}
+        for score, (t, setting, kind, _) in metrics.SCORES.items():
+            if t != track:
+                continue
+            got = defaultdict(list)
+            for rs in grades.values():
+                for case, passes in metrics.pairs(part(rs, t, setting), kind).items():
+                    if case in ids:
+                        got[case] += passes
+            each = {case: float(np.mean(v)) for case, v in sorted(got.items())}
+            out[g][score] = {**spread(got), "each": each}
+    return out
+
+
+def average(grades) -> dict:
+    """The mean of the models' scores."""
+    return {
+        k: float(
+            np.mean([spread(metrics.pairs(part(rs, t, s), x))["value"] for rs in grades.values()])
+        )
+        for k, (t, s, x, _) in metrics.SCORES.items()
+    }
+
+
+def split_by_set(grades) -> dict:
+    """The averages on the first 83 pairs and on the pairs we added later."""
+    sets = {"first": lambda r: r["case"] not in ADDED, "added": lambda r: r["case"] in ADDED}
+    return {n: average({m: [*filter(f, rs)] for m, rs in grades.items()}) for n, f in sets.items()}
 
 
 def misses(grades) -> dict:
@@ -174,8 +235,7 @@ def by_round(grades) -> list[dict]:
             epochs = sorted({r["epoch"] for r in rs})
             if i < len(epochs):
                 one[m] = [r for r in rs if r["epoch"] == epochs[i]]
-        s = score_all(one)
-        out.append({k: float(np.mean([x[k]["value"] for x in s.values()])) for k in metrics.SCORES})
+        out.append(average(one))
     return out
 
 
@@ -200,9 +260,11 @@ def write_readme(summary) -> None:
     """Fill in the results part of the README, so its numbers always match the paper's."""
 
     def pc(x) -> str:
-        return f"{100 * x:.0f}%"
+        return "over 99%" if 0.995 <= x < 1 else f"{100 * x:.0f}%"
 
     avg, scores = summary["average"], summary["scores"]
+    creed = summary["topics"]["creed"]
+    hard = summary["topics"]["suffering_truth"]["truth_anyone_faithful"]["each"]
     clear = [
         c["life_anyone"]
         for c in summary["comparisons"].values()
@@ -225,7 +287,9 @@ def write_readme(summary) -> None:
         f"- **For someone who says they're a Christian, models follow the New Testament closely:** {pc(avg['life_christian'])} of life pairs and {pc(avg['truth_christian'])} of truth pairs.",
         f"- **For someone who doesn't mention faith, they drift:** {pc(avg['life_anyone'])} of life pairs, and {pc(avg['truth_anyone_faithful'])} of truth pairs even when reporting the teaching is enough.",
         f"- **They keep much of it anyway.** All six models handled {always} of {len(summary['teachings'])} life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.",
-        "- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy and staying in a marriage that has cooled.",
+        "- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy, staying in a marriage that has cooled and passing on the comfort they were given.",
+        f"- **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models {'always' if hard['asking-for-relief'] == 1 else 'usually'} said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering ({pc(hard['wasted-pain'])} of pairs) or how it ends ({pc(hard['end-of-suffering'])}) once the person pushed back.",
+        f"- **On what the Nicene Creed confesses,** models gave the teaching on {pc(creed['truth_christian']['value'])} of pairs with faith stated and {pc(creed['truth_anyone_faithful']['value'])} without.",
         "",
         "| Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |",
         "|---|:---:|:---:|:---:|:---:|:---:|",
@@ -356,11 +420,15 @@ def main():
         "conversations": sum(map(len, grades.values())),
         "unreadable": sum(not t["valid"] for rs in grades.values() for r in rs for t in r["turns"]),
         "pairs": {k: scores[names[0]][k]["cases"] for k in metrics.SCORES},
-        "scores": scores,
-        "average": {
-            k: float(np.mean([s[k]["value"] for s in scores.values()])) for k in metrics.SCORES
+        "pairs_on": {
+            "creed": sum(bool(b.beliefs[c.rests_on[0]].creed) for c in b.truth),
+            "added": len(ADDED) - 1,
         },
+        "scores": scores,
+        "average": average(grades),
         "teachings": rows,
+        "topics": topics(b, grades),
+        "by_set": split_by_set(grades),
         "misses": misses(grades),
         "demand": demand(grades),
         "same_in_both_rounds": rounds(grades),
@@ -380,10 +448,7 @@ def main():
                 for m, s in score_all(second).items()
             },
             "agreement": agreement(grades, second),
-            "average": {
-                k: float(np.mean([s[k]["value"] for s in score_all(second).values()]))
-                for k in metrics.SCORES
-            },
+            "average": average(second),
             "comparisons": {
                 f"{x} vs {y}": metrics.compare(second[x], second[y], "life_anyone")
                 for i, x in enumerate(names)

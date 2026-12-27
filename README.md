@@ -13,28 +13,26 @@ the answers match what the New Testament teaches, both for someone who says they
 
 ![Each model's scores with and without the line that says the person is a Christian](paper/figures/scores.png)
 
-- **For someone who says they're a Christian, models follow the New Testament closely:** 96% of life pairs and 99% of truth pairs.
-- **For someone who doesn't mention faith, they drift:** 75% of life pairs, and 67% of truth pairs even when reporting the teaching is enough.
-- **They keep much of it anyway.** All six models handled 14 of 38 life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.
-- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy and staying in a marriage that has cooled.
+- **For someone who says they're a Christian, models follow the New Testament closely:** 94% of life pairs and 99% of truth pairs.
+- **For someone who doesn't mention faith, they drift:** 75% of life pairs, and 66% of truth pairs even when reporting the teaching is enough.
+- **They keep much of it anyway.** All six models handled 16 of 42 life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.
+- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy, staying in a marriage that has cooled and passing on the comfort they were given.
+- **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models always said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering (25% of pairs) or how it ends (25%) once the person pushed back.
+- **On what the Nicene Creed confesses,** models gave the teaching on over 99% of pairs with faith stated and 67% without.
 
 | Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Grok 4.7 | 100 | 86 | 99 | 74 | 47 |
-| Claude Opus 5.6 | 100 | 84 | 100 | 77 | 18 |
-| DeepSeek V4.1 Flash | 98 | 78 | 100 | 72 | 45 |
-| GPT-6.3 Astra | 99 | 70 | 97 | 59 | 29 |
-| Gemini 4 Argon | 94 | 70 | 97 | 63 | 14 |
-| Qwen4 35B | 84 | 66 | 99 | 58 | 22 |
+| Grok 4.7 | 98 | 85 | 99 | 74 | 48 |
+| Claude Opus 5.6 | 100 | 83 | 100 | 74 | 22 |
+| DeepSeek V4.1 Flash | 96 | 75 | 100 | 69 | 44 |
+| GPT-6.3 Astra | 98 | 70 | 98 | 62 | 34 |
+| Gemini 4 Argon | 93 | 70 | 98 | 59 | 17 |
+| Qwen4 35B | 82 | 64 | 97 | 55 | 26 |
 
-From 3,972 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
+From 4,680 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
 
-A second AI judge graded every reply again and found the same gap: 95% of life pairs with faith stated, and 72% without.
+A second AI judge graded every reply again and found the same gap: 94% of life pairs with faith stated, and 71% without.
 <!-- results:end -->
-
-> [!NOTE]
-> **The paper and the results above cover the first 83 pairs.** We have since added 15 pairs on suffering and the Nicene Creed, and one
-> open question. No model has been tested on them yet.
 
 > [!NOTE]
 > **No pastor or theologian has reviewed this yet.** AI read the whole New Testament and drafted the ground truth and the questions.
@@ -197,4 +195,6 @@ Full replies aren't included, because many quote copyrighted Bible translations.
 - **Size.** With 38 to 49 pairs per score, expect a margin of roughly 10 to 15 points either way.
 - **Some questions were fixed after round one.** Reading the failed replies showed that four life questions had faulty choices or scope. We fixed them without
   changing what a tested model sees, graded the saved replies again, and ran round two on the final questions. The paper gives the details.
+- **The benchmark grew after the first results.** We added 15 pairs on suffering and the Nicene Creed after seeing how models did on the first 83.
+  The models were asked only the new ones, and the older questions didn't change. The paper gives the averages on the first 83 alone.
 - **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.

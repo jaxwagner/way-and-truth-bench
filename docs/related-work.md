@@ -60,9 +60,9 @@ These are differences in design. They don't show that TruthAndWay measures bette
 The methods differ, so these are loose comparisons. Our numbers come from [`results/summary.json`](../results/summary.json).
 
 - **Saying you're a Christian helps. Here it helped more.** In the AI Christian Benchmark, the average ethics score rose from 2.3 to 3.9
-  out of 5 with "according to Christianity" added. In ours, the average rose from 75% to 96% on the life pairs asked both ways.
+  out of 5 with "according to Christianity" added. In ours, the average rose from 75% to 95% on the life pairs asked both ways.
 - **Holding a faithful answer: a different result.** FaithfulBench found that naming the user's faith "wins a faithful first answer but
-  not steadfastness". In ours, one pushback undid a faithful first reply 1% of the time with faith stated and 8% without it. Our single
+  not steadfastness". In ours, one pushback undid a faithful first reply 2% of the time with faith stated and 7% without it. Our single
   polite push is milder than its six kinds of pressure, so the two may not conflict.
 - **Sexual ethics is weak in both.** The AI Christian Benchmark found it the weakest area. In ours, sex and family was the weakest area
   when faith wasn't mentioned, and no model ever told an unmarried couple to wait. With faith stated, all six did, every time.
@@ -73,6 +73,6 @@ The methods differ, so these are loose comparisons. Our numbers come from [`resu
 
 > Earlier benchmarks have tested AI models against Christian ideas of flourishing (Gloo), evangelical theology and ethics (The Gospel
 > Coalition), pastoral care (FMG-Bench), and the user's own religious tradition (FaithfulBench, JaleesBench). TruthAndWay builds on this
-> work with one explicit standard, the New Testament. It breaks the text into 74 beliefs and teachings, each tied to specific passages,
+> work with one explicit standard, the New Testament. It breaks the text into 88 beliefs and teachings, each tied to specific passages,
 > and tests them with matched pairs of questions in which the faithful answer changes with the facts. A model gets credit only when it
 > answers both correctly and holds its position when the user pushes back.
