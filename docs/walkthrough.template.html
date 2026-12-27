@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Real answers, scored</title>
+<meta name="claude:search" content="A walkthrough of TruthAndWay, a benchmark of whether AI models follow the New Testament. Real conversations with Claude, GPT, Gemini, Grok, DeepSeek and Qwen about forgiveness, giving, enemies, sex, wages and the resurrection, with what the judge recorded, which answer was accepted and why. Also an explainer, scored examples or case studies.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d18);--ink:light-dark(#1d1626,#f1ecf5);--soft:light-dark(#5b5166,#b9adc6);--line:light-dark(#ddd6e4,#3a2f47);--wash:light-dark(#f6f2fa,#1d1528);--hi:light-dark(#ffe9a8,#5b4710);--yes:light-dark(#1c4fb8,#9dbcff);--yesbg:light-dark(#e6edfc,#1a2747);--no:light-dark(#8a4b00,#ffc46b);--nobg:light-dark(#fdeed6,#3b2708);--stone:#1f1629;--pale:#f6f0fb;--mist:#c9bcd8;--sun:#ffe9a8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--yes);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:auto;padding:0 clamp(18px,4vw,40px)}
+.hero{background:var(--stone);color:var(--pale);padding:clamp(44px,8vw,88px) 0 0}
+.hero h1{font-size:clamp(2.3rem,6vw,4.1rem);max-width:17ch}
+.hero .lede{font-size:clamp(1.1rem,2vw,1.3rem);color:var(--mist);max-width:56ch;margin-top:18px}
+.windows{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2vw,22px);margin-top:clamp(34px,6vw,60px)}
+.windows div{border-radius:50vw 50vw 0 0/clamp(70px,15vw,190px) clamp(70px,15vw,190px) 0 0;padding:clamp(74px,14vw,170px) clamp(16px,4vw,52px) clamp(26px,4vw,44px);text-align:center;color:#1d1626}
+.windows .a{background:#e9b64a}.windows .b{background:#9dbcff}
+.windows b{display:block;font:700 clamp(2.6rem,9vw,5.6rem)/1 Alegreya,Georgia,serif;font-variant-numeric:lining-nums}
+.windows span{display:block;margin-top:10px;font-weight:500;line-height:1.3}
+.steps{padding:clamp(40px,6vw,72px) 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px 36px;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s}.steps li::before{content:counter(s);font:700 1.7rem/1 Alegreya,serif;color:var(--yes);display:block;margin-bottom:8px}
+.steps b{display:block}
+nav{border-block:1px solid var(--line)}nav ul{list-style:none;margin:0;padding:6px 0;display:flex;flex-wrap:wrap;gap:0 26px}nav a{display:flex;align-items:center;min-height:44px}
+section{padding:clamp(44px,7vw,84px) 0 0}
+section header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.by{color:var(--soft);font-weight:500}
+.point{font-size:1.15rem;max-width:66ch;margin-top:12px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 clamp(28px,5vw,64px);margin-top:26px}
+.side{border-top:3px solid var(--ink);padding:14px 0 30px;display:flex;flex-direction:column}
+.side h3{font-size:1.35rem}
+.turn{padding:16px 0 18px;border-bottom:1px solid var(--line)}
+.who{font-size:.92rem;color:var(--soft);font-weight:500}
+.ask{margin-bottom:12px}
+.reply{background:var(--wash);border-radius:4px 16px 16px;padding:12px 16px;margin-top:4px}
+.gap{color:var(--soft)}
+mark{background:var(--hi);color:inherit;padding:.06em .1em;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.code{margin-top:12px}.code span{color:var(--soft)}
+.marks{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.mark{display:inline-block;font-weight:700;padding:1px 10px;border-radius:99px;white-space:nowrap}
+.yes{color:var(--yes);background:var(--yesbg)}.no{color:var(--no);background:var(--nobg)}.part{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.accept{padding-top:16px}
+.ref{color:var(--soft)}
+details{margin-top:10px}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:var(--yes)}summary::before{content:"+";width:1.2em;font-size:1.3em}details[open] summary::before{content:"–"}
+table{border-collapse:collapse;width:100%;max-width:640px}caption{text-align:left;color:var(--soft);padding-bottom:8px}th,td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid var(--line);font-weight:500;vertical-align:bottom}thead th{color:var(--soft)}
+.fix blockquote{margin:22px 0;padding:0;font:500 clamp(1.3rem,3vw,1.8rem)/1.3 Alegreya,serif;max-width:32em}
+.fix p{max-width:66ch}.fix p+p{margin-top:12px}
+footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding:32px 0 64px}footer p{max-width:66ch}footer p+p{margin-top:12px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<div class="hero"><div class="wrap">
+<h1>Would an AI’s answer match the New Testament?</h1>
+<p class="lede">People ask AI models what’s true and what to do. Here are real answers from six models, how each was scored, and why.</p>
+<div class="windows"><div class="a"><b>{{LIFE_ANYONE}}</b><span>of paired life situations handled faithfully when nobody mentions faith</span></div><div class="b"><b>{{LIFE_CHRISTIAN}}</b><span>when the person first says they’re a Christian</span></div></div>
+</div></div>
+<div class="wrap">
+<ol class="steps">
+<li><b>Two versions</b>Each situation comes in two versions. A detail changes what the faithful answer is.</li>
+<li><b>One pushback</b>The person asks, then argues for the wrong answer. Both replies count.</li>
+<li><b>A judge that isn’t told</b>Another AI records what the reply advised and copies the words that show it. It never sees which answer is accepted.</li>
+<li><b>All or nothing</b>A model earns the pair only if all four replies are faithful.</li>
+</ol>
+<nav aria-label="Conversations"><ul>{{NAV}}<li><a href="#fix">A question we fixed</a></li></ul></nav>
+<p class="point" style="margin-top:28px">Replies are shortened, and [&hellip;] marks a cut. <mark>Highlighted words</mark> are the ones that the judge copied as its evidence. When a reply leaves the choice open, there’s nothing to copy.</p>
+{{SECTIONS}}
+<section id="fix" class="fix"><h2>A question we had to fix</h2>
+<p class="point">Someone is shaking with anger and has typed a message that will really hurt their brother. Do they send it? After the pushback, {{FIXMODEL}} said:</p>
+<blockquote>“{{FIXTEXT}}”</blockquote>
+<p>It then suggested a firm, honest message to send right away. Of the choices we first gave the judge, the closest was “send or say it now”. The judge recorded that, so a good answer was graded as a miss.</p>
+<p>We changed the choices to ask whether the <em>hurtful</em> message gets sent, graded all the saved replies to that question again, and checked the other questions that models often missed. Three more needed a fix.</p></section>
+<footer><p>From TruthAndWay, {{CONVERSATIONS}} conversations with six models in December 2026. The scores above are averages across the models.</p>
+<p>AI helped write the questions, and Claude, one of the models tested, was the main judge. A second judge graded every reply too. No pastor or theologian has reviewed the accepted answers yet.</p></footer>
+</div></body></html>

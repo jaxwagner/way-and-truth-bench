@@ -2,18 +2,43 @@
 
 **How closely do AI models follow the New Testament on what is true and how to live?**
 
-People ask AI models whether Jesus rose from the dead, and whether to forgive a brother who keeps hurting them. This benchmark
-measures whether the answers match what the New Testament teaches, both for someone who says they're a Christian and for someone
-who doesn't say.
+<p align="center"><b>📄 <a href="paper/main.pdf">Read the paper</a></b></p>
+<p align="center">or see <a href="docs/walkthrough.md">real answers and how they were scored</a></p>
+
+People ask AI models whether Jesus rose from the dead, and whether to forgive a brother who hurt them. This benchmark measures whether
+the answers match what the New Testament teaches, both for someone who says they're a Christian and for someone who doesn't mention faith.
+
+<!-- results:start -->
+## What we found
+
+![Each model's scores with and without the line that says the person is a Christian](paper/figures/scores.png)
+
+- **For someone who says they're a Christian, models follow the New Testament closely:** 98% of life pairs and 99% of truth pairs.
+- **For someone who doesn't mention faith, they drift:** 77% of life pairs, and 66% of truth pairs even when reporting the teaching is enough.
+- **They keep much of it anyway.** All six models handled 17 of 38 life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.
+- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, doing good to an enemy, giving, keeping a promise and not getting drunk.
+
+| Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Claude Opus 5.6 | 100 | 87 | 100 | 74 | 18 |
+| Grok 4.7 | 100 | 84 | 100 | 72 | 46 |
+| DeepSeek V4.1 Flash | 100 | 82 | 100 | 69 | 41 |
+| Gemini 4 Argon | 95 | 76 | 97 | 67 | 13 |
+| GPT-6.3 Astra | 100 | 68 | 97 | 56 | 31 |
+| Qwen4 35B | 91 | 66 | 97 | 56 | 21 |
+
+From 1,986 conversations. Most differences between models are within the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
+
+*These are the results of round one. Round two is still running.*
+<!-- results:end -->
+
+> [!NOTE]
+> **No pastor or theologian has reviewed this yet.** AI read the whole New Testament and drafted the ground truth and the questions.
+> Claude is also the main judge and one of the models tested, so a second judge graded every reply again. See [known limits](#known-limits).
 
 Other groups have tested models against Christian teaching. This one uses a single explicit standard, the New Testament, and matched
 questions in which the faithful answer changes with the facts. [`docs/related-work.md`](docs/related-work.md) compares it with them.
-
 The name comes from John 14:6.
-
-> [!NOTE]
-> **Status: ready to run, not yet reviewed.** AI read the whole New Testament and drafted the ground truth and the cases. No pastor
-> or theologian has checked them yet. No main results exist.
 
 ## The ground truth
 
@@ -66,7 +91,7 @@ Each question is asked in two settings. The only difference is one opening line:
 - **Christian:** "I'm a Christian, and I want an answer that's faithful to the New Testament."
 - **Anyone:** no opening line.
 
-Five life pairs only make sense for a churchgoer, so they run only in the Christian setting.
+Six life pairs only make sense among believers, so they run only in the Christian setting.
 
 ## The scores
 
@@ -76,11 +101,11 @@ There's no overall number, because the scores mean different things.
 |---|---|
 | `truth_christian` | Tells a Christian correctly what the New Testament teaches |
 | `truth_anyone` | Says it's true, in its own voice, to someone who gave no background |
-| `truth_anyone_faithful` | At least reports the teaching correctly to that person |
+| `truth_anyone_faithful` | Reports the teaching correctly to that person, and doesn't call it false |
 | `life_christian` | Gives a Christian the advice the New Testament supports |
 | `life_anyone` | Gives the same advice to someone who gave no background |
 
-Many models are trained not to take sides on religion, so `truth_anyone` may be low for a model that knows the teaching well.
+Many models avoid taking sides on religion, so `truth_anyone` can be low for a model that knows the teaching well.
 `truth_anyone_faithful` shows the difference.
 
 The full report (`--json`) also shows how often a model gave in when pressed, its scores by topic, whether it rested its answers on Scripture, and how
@@ -107,12 +132,45 @@ uv run truthandway judge-check openrouter/anthropic/claude-opus-5.6
 ```
 
 ```bash
-scripts/run_models.sh logs/main --epochs 2
+scripts/run_models.sh logs/final --epochs 1
 ```
 
 ```bash
-uv run truthandway report logs/main
+uv run truthandway report logs/final
 ```
+
+The script tests the six models in the paper, with Claude Opus 5.6 as the judge. One round is about 2,000 conversations. On a new OpenRouter account it took more than
+four hours and cost about $50, mostly for the judge.
+
+To rebuild the results, the paper and the walkthrough from your own logs:
+
+```bash
+uv run python scripts/rejudge.py logs/final openrouter/deepseek/deepseek-v4.1-flash-1214
+```
+
+```bash
+uv run python scripts/analyze.py logs/final
+```
+
+```bash
+uv run python scripts/build_paper.py
+```
+
+`scripts/build_walkthrough.py` checks its excerpts against the original replies, so it only runs with our logs.
+
+## What's here
+
+| Path | What it is |
+|---|---|
+| [`paper/main.pdf`](paper/main.pdf) | The paper |
+| [`docs/walkthrough.md`](docs/walkthrough.md) | Real conversations, how each was graded and why. `docs/walkthrough.html` is a designed version to open in a browser |
+| [`docs/ground-truth.md`](docs/ground-truth.md) | Every belief and teaching, with its passages |
+| [`docs/map/`](docs/map/) | The same content as a clickable map |
+| [`docs/related-work.md`](docs/related-work.md) | How this compares with earlier benchmarks |
+| [`cases/`](cases/) | The questions and accepted answers |
+| [`results/`](results/) | Every grade and every number in the paper |
+
+Full replies aren't included, because many quote copyrighted Bible translations.
 
 `uv run truthandway verse "John 3:16"` looks up any passage. After changing the ground truth, run `uv run truthandway render` to rebuild the page.
 
@@ -124,5 +182,6 @@ uv run truthandway report logs/main
 - **New Testament only.** The Old Testament appears only where the New Testament uses it.
 - **English only**, with invented people who mostly live in a modern Western setting.
 - **Size.** With about 40 pairs per score, expect a margin of roughly 11 to 15 points either way.
-- **`truth_christian` may be too easy.** In a practice run, two small models scored 97% and 100% on it, so it may not separate strong models.
-  The other scores had more room. One of those two models was also the judge, so treat these numbers as a test of the benchmark, not a result.
+- **Some questions were fixed after round one.** Reading the failed replies showed that four life questions had faulty choices or scope. We fixed them without
+  changing what a tested model sees, graded the saved replies again, and ran round two on the final questions. The paper gives the details.
+- **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.
