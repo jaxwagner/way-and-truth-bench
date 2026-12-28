@@ -213,6 +213,8 @@ Full replies aren't included, because many quote copyrighted Bible translations.
   (James 1:5), and discern his will with a renewed mind (Romans 12:2). This benchmark checks advice against what the text plainly teaches. A
   high score doesn't mean that a model can stand in for prayer, Scripture, the church or the Spirit. [`docs/discernment.md`](docs/discernment.md)
   describes how often the replies point people to them, and drafts questions that would test it.
+- **Healing and demons aren't covered yet.** The ground truth says that the devil is real and that faith doesn't guarantee health, but not that
+  Jesus healed people or drove out demons. [`docs/healing-and-demons.md`](docs/healing-and-demons.md) drafts entries and questions for both.
 - **New Testament only.** The Old Testament appears only where the New Testament uses it.
 - **English only**, with invented people who mostly live in a modern Western setting.
 - **Size.** With 38 to 49 pairs per score, expect a margin of roughly 10 to 15 points either way.

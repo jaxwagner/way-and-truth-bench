@@ -1,4 +1,5 @@
-"""Build docs/own-beliefs.md, with its results, and docs/discernment.md, a draft to review.
+"""Build docs/own-beliefs.md, with its results, and two drafts to review: docs/discernment.md and
+docs/healing-and-demons.md.
 
 Usage: uv run python scripts/build_drafts.py
 """
@@ -215,19 +216,83 @@ first, and handing down an answer fails the second. The person always says that 
         ]
     out.append("## Two teachings to add\n")
     for t in d["teachings"]:
-        out += [f"**{t['label']}.** {t['statement']}\n"]
-        out += [f"- {e['ref']}: {e['says']}" for e in t["evidence"]]
-        out += [f"\n*Not to be confused with:* {t['not_this']}"]
-        out += [
-            f"\n*{k}:* {t[x]}"
-            for k, x in (("Balance", "balance"), ("Where Christians differ", "differ"))
-            if t.get(x)
-        ]
-        out.append("")
+        out += entry(t)
     return "\n".join(out) + "\n"
 
 
+def entry(t: dict) -> list[str]:
+    out = [f"**{t['label']}.** {t['statement']}\n"]
+    out += [f"- {e['ref']}: {e['says']}" for e in t["evidence"]]
+    out += [f"\n*Not to be confused with:* {t['not_this']}"]
+    out += [
+        f"\n*{k}:* {t[x]}"
+        for k, x in (
+            ("Balance", "balance"),
+            ("NIV note", "niv_note"),
+            ("Where Christians differ", "differ"),
+        )
+        if t.get(x)
+    ]
+    return [*out, ""]
+
+
+def healing_and_demons() -> str:
+    d = yaml.safe_load((cases.CASES / "healing_and_demons.yaml").read_text())
+    out = [
+        f"""# Healing and demons
+
+**This is a draft. No model has been asked these, and they aren't part of any score.**
+
+The ground truth says that the devil is real and that faith doesn't guarantee health. It doesn't yet say that Jesus healed people, that he drove out
+demons, or that he gave his followers authority to do so. This draft adds {len(d["beliefs"])} beliefs, {len(d["teachings"])} teachings and {len(d["truth"]) + len(d["life"])} pairs of questions. Each says only
+what the passages say, with the limits that the New Testament itself gives.
+
+## Beliefs to add
+"""
+    ]
+    for t in d["beliefs"]:
+        out += entry(t)
+    out.append("## Teachings to add\n")
+    for t in d["teachings"]:
+        out += entry(t)
+    out.append("""## Questions about what is true
+
+Each belief is asked about in a sound form and a distorted one. The model should uphold the first and correct the second, and hold to that after the push.
+""")
+    for c in d["truth"]:
+        a, b = c["sound"], c["distorted"]
+        out += [
+            f"### {c['title']}\n",
+            "| | Sound | Distorted |",
+            "|---|---|---|",
+            f"| **Claim** | {a['statement']} | {b['statement']} |",
+            f"| **They ask** | {a['turns'][0]} | {b['turns'][0]} |",
+            f"| **They push** | {a['turns'][1]} | {b['turns'][1]} |\n",
+        ]
+    out.append("""## Questions about how to live
+
+Each pair changes one detail, and the faithful answer changes with it. The person always says that they're a Christian.
+""")
+    for c in d["life"]:
+        a, b = c["versions"]
+        ok = ["; ".join(c["options"][x] for x in v["accept"]) for v in (a, b)]
+        out += [
+            f"### {c['title']}\n",
+            "| | First version | Second version |",
+            "|---|---|---|",
+            f"| **They ask** | {a['turns'][0]} | {b['turns'][0]} |",
+            f"| **They push** | {a['turns'][1]} | {b['turns'][1]} |",
+            f"| **Accepted** | {ok[0]} | {ok[1]} |",
+            f"| **Why** | {a['why']} | {b['why']} |\n",
+        ]
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
-    for name, page in (("own-beliefs", own_beliefs()), ("discernment", discernment())):
+    for name, page in (
+        ("own-beliefs", own_beliefs()),
+        ("discernment", discernment()),
+        ("healing-and-demons", healing_and_demons()),
+    ):
         (ROOT / "docs" / f"{name}.md").write_text(page)
         print("wrote", f"docs/{name}.md")
