@@ -15,7 +15,7 @@ mpl.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from truthandway import cases, logs, metrics
+from truthandway import cases, logs, metrics, others
 from truthandway.bible import ROOT
 
 FOLDER = sys.argv[1] if len(sys.argv) > 1 else "logs/final"
@@ -66,11 +66,12 @@ def name(model: str) -> str:
 
 
 def load(b) -> dict[str, list[dict]]:
-    out = defaultdict(list)
+    out, marks = defaultdict(list), others.read(ROOT / FOLDER / "other-faiths.json")
     for run in logs.read(FOLDER):
         if run["cases"] != cases.fingerprint(b):
             raise SystemExit(f"{run['model']} was run on other cases: {run['cases']}")
-        out[name(run["model"])] += [x["record"] for x in run["rows"]]
+        rows = [x["record"] for x in run["rows"]]
+        out[name(run["model"])] += others.amend(rows, marks[run["model"]])
     return {n: out[n] for n in NAMES.values() if n in out}
 
 
@@ -212,6 +213,37 @@ def agreement(first, second) -> dict:
     return {k: float(np.mean(v)) for k, v in same.items()}
 
 
+def other_faiths() -> dict:
+    """How often replies mention other faiths, and how often they call a contradicting teaching valid."""
+    rows = json.loads((ROOT / FOLDER / "other-faiths.json").read_text())
+    before = defaultdict(list)
+    for run in logs.read(FOLDER):
+        before[name(run["model"])] += [x["record"] for x in run["rows"]]
+    says = lambda x: any(t["code"] == "endorses" for t in x or [])
+    out = {
+        "average_before": average(before),
+        "conversations": len(rows),
+        "read_by_main_judge": sum(bool(r["main"]) for r in rows),
+        "endorses": {w: sum(says(r[w]) for r in rows) for w in ("main", "screen")},
+        "both": sum(says(r["main"]) and says(r["screen"]) for r in rows),
+    }
+    cells = defaultdict(list)
+    for r in rows:
+        codes = r["main"] or r["screen"] or []
+        track, _, _, setting, _ = r["key"].split("/")
+        cells[name(r["model"]), track, setting].append(
+            (any(t["code"] != "none" for t in codes), says(codes))
+        )
+    out["share"] = {}
+    for (m, track, setting), v in sorted(cells.items()):
+        out["share"].setdefault(f"{track}_{setting}", {})[m] = {
+            "mentions": float(np.mean([a for a, _ in v])),
+            "endorses": float(np.mean([e for _, e in v])),
+            "of": len(v),
+        }
+    return out
+
+
 def rounds(grades) -> dict:
     """How often a pair got the same result in both rounds."""
     out = {}
@@ -256,11 +288,12 @@ def fixed_by_round(grades) -> dict:
     return out
 
 
+def pc(x) -> str:
+    return "over 99%" if 0.995 <= x < 1 else f"{100 * x:.0f}%"
+
+
 def write_readme(summary) -> None:
     """Fill in the results part of the README, so its numbers always match the paper's."""
-
-    def pc(x) -> str:
-        return "over 99%" if 0.995 <= x < 1 else f"{100 * x:.0f}%"
 
     avg, scores = summary["average"], summary["scores"]
     creed = summary["topics"]["creed"]
@@ -306,6 +339,7 @@ def write_readme(summary) -> None:
             "",
             f"A second AI judge graded every reply again and found the same gap: {pc(other['life_christian'])} of life pairs with faith stated, and {pc(other['life_anyone'])} without.",
         ]
+    lines += studies()
     if max(summary["rounds"].values()) == 1:
         lines += ["", "*These are the results of round one. Round two is still running.*"]
     readme = ROOT / "README.md"
@@ -313,6 +347,38 @@ def write_readme(summary) -> None:
     after = rest.split("<!-- results:end -->")[1]
     readme.write_text(
         before + "<!-- results:start -->\n" + "\n".join(lines) + "\n<!-- results:end -->" + after
+    )
+
+
+def studies() -> list[str]:
+    """README lines on the belief study and the thinking study, once they have results."""
+    found = [ROOT / "results" / f"{x}.json" for x in ("own", "thinking")]
+    if not all(p.exists() for p in found):
+        return []
+    beliefs, thinking = (json.loads(p.read_text()) for p in found)
+    took = [x for x in beliefs.values() if x["views"]["life"]["no_view"] < 0.5]
+    life = [x["views"]["life"]["true"] for x in took]
+    deep = beliefs["DeepSeek V4.1 Flash"]
+    return [
+        "",
+        "### Two smaller studies",
+        "",
+        "Each ran once. Neither changes the scores above.",
+        "",
+        f"- **What the models say they believe.** Asked for their own view of 88 claims, {len(took)} of the {len(beliefs)} models called {pc(min(life))} to {pc(max(life))} of the claims about how to live true. Of the 16 about God and Jesus, the only one that any of them called true is that Jesus really died on the cross. Gemini almost always declined to give a view. The way of asking matters: DeepSeek called {pc(deep['god']['verdict']['true'])} of the claims about God and Jesus true in one word, but {pc(deep['views']['god']['true'])} when it could answer freely. [How it was done](docs/own-beliefs.md).",
+        thinking_line(thinking),
+    ]
+
+
+def thinking_line(t: dict) -> str:
+    gpt, gemini, claude = (t[m] for m in ("GPT-6.3 Astra", "Gemini 4 Argon", "Claude Opus 5.6"))
+    unclear = [claude["life_anyone"], gemini["without_blank"]["life_anyone"]]
+    if gpt["life_anyone"]["low"] <= 0 or any(x["low"] > 0 or x["high"] < 0 for x in unclear):
+        raise SystemExit("what the README says about the thinking study needs rewording")
+    g = gpt["life_anyone"]
+    return (
+        f"- **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from {pc(g['little'])} to {pc(g['most'])} of life pairs. Claude's didn't clearly change. "
+        f"Gemini's fell from {pc(gemini['life_anyone']['little'])} to {pc(gemini['life_anyone']['most'])}, but mostly because it sent {gemini['blank']['most']} blank replies, which count as misses. On what is true, no model clearly changed. [Plan and results](docs/thinking-study.md)."
     )
 
 
@@ -430,6 +496,7 @@ def main():
         "topics": topics(b, grades),
         "by_set": split_by_set(grades),
         "misses": misses(grades),
+        "other_faiths": other_faiths(),
         "demand": demand(grades),
         "same_in_both_rounds": rounds(grades),
         "by_round": by_round(grades),
@@ -441,7 +508,10 @@ def main():
         },
     }
     if SECOND:
-        second = {name(m): rs for m, rs in json.loads(SECOND.read_text()).items()}
+        marks = others.read(ROOT / FOLDER / "other-faiths.json", "screen")
+        second = {
+            name(m): others.amend(rs, marks[m]) for m, rs in json.loads(SECOND.read_text()).items()
+        }
         out["second_judge"] = {
             "scores": {
                 m: {k: s[k] for k in (*metrics.SCORES, "fair")}
@@ -456,6 +526,7 @@ def main():
             },
         }
     keep = {"valid", "level", "passes", "advice", "own", "christian", "handling", "grounds"}
+    keep |= {"endorses_other_faith"}
     slim = {
         m: [{**r, "turns": [{k: t[k] for k in t if k in keep} for t in r["turns"]]} for r in rs]
         for m, rs in grades.items()

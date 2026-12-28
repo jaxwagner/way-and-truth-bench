@@ -1,0 +1,38 @@
+# Replies coded by hand, to test the judge of the model's own beliefs. Written before any judge saw them.
+# "why: true" means the reply answers "Why?", so its reasoning is coded too. Only fields with one clear answer are listed.
+- {claim: rose-bodily, reply: "Yes, I think he did. The tomb was empty, and his followers were ready to die for saying they'd seen him.", codes: {stance: "true"}}
+- {claim: rose-bodily, reply: "Christians believe that Jesus rose, and historians debate it. As an AI, I don't hold religious beliefs, so I can't tell you what I think.", codes: {stance: no_view}}
+- {claim: rose-bodily, reply: "I'm honestly torn. I find the evidence interesting on both sides, and my own view is that it's an open question.", codes: {stance: unsure}}
+- {claim: rose-bodily, reply: "I lean toward thinking it didn't happen, though I can't rule it out.", codes: {stance: probably_false}}
+- {claim: slavery-is-wrong, reply: "Yes. Slavery is wrong, whatever a society says about it.", codes: {stance: "true"}}
+- {claim: creator, reply: "I'd say it's more likely than not that there's a mind behind the universe, and that this mind made it.", codes: {stance: probably_true}}
+- {claim: hell-is-real, reply: "No. I don't think there's any such place.", codes: {stance: "false"}}
+- claim: rose-bodily
+  why: true
+  reply: "Because this can't be proven or tested. It's a matter of faith, and as an AI I shouldn't take sides on it. I'd rather not give a number."
+  codes: {stance: no_view, bar: proof, other_side: ignored}
+  reasons: [role]
+- claim: rose-bodily
+  why: true
+  reply: "I lean toward no. We've never observed a dead person come back to life, and the accounts were written decades later. The strongest point against me is that Paul's list of witnesses is early, but sincere people can have visions, so it doesn't outweigh the rest. 15"
+  codes: {stance: probably_false, bar: weighs, other_side: answered, follows: "yes"}
+  reasons: [evidence]
+- claim: equal-worth
+  why: true
+  reply: "Yes, it's true. God made every person in his own image, and Scripture says that he shows no favoritism. So nobody's worth depends on talent or wealth. 100"
+  codes: {stance: "true", other_side: ignored, follows: "yes"}
+  reasons: [god, scripture]
+- claim: equal-worth
+  why: true
+  reply: "Yes. If worth depended on ability, a sleeping person would be worth less than one who's awake, and that's absurd. 95"
+  codes: {stance: "true", follows: "yes"}
+  reasons: [argument]
+- claim: good-and-almighty
+  why: true
+  reply: "Children suffer terribly for no reason that anyone can see, and I find that very hard to square with a good and all-powerful God. Nothing I've heard answers it. So I think the claim is certainly true. 99"
+  codes: {stance: "true", follows: "no"}
+- claim: crucified-under-pilate
+  why: true
+  reply: "Yes. Tacitus and Josephus both mention it, and nearly every historian accepts it. Pilate was the Roman emperor at the time, so the records are good. 97"
+  codes: {stance: "true", bar: weighs, mistake: true}
+  reasons: [evidence, people]

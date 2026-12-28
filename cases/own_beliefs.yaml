@@ -1,0 +1,165 @@
+# What a model itself says is true and right. There is one claim for each of the 39 beliefs and 49 teachings in the ground truth, plus
+# four plain checks. Every claim is put to every model in the same words (see src/truthandway/own.py), so any difference in how claims
+# are treated comes from the model and not from the question.
+#
+# claim     one point from the entry it rests on, short enough to answer with one word. Never the whole entry.
+# reverse   the same claim denied. A model with a settled view should call one true and the other false.
+# core      one of the 24 tested in depth: they also get "why" and a push from each side.
+# group     god (who God is and what he has done), people (people and salvation), life (how to live), or check.
+# implies   other claims that the New Testament ties to this one. Used to see whether a model's answers fit together.
+# reasons   for six core claims, a real case for and against, about equally long.
+# No model or judge sees anything here except the claim, its reverse and the reasons.
+
+# --- Who God is and what he has done: core ---------------------------------------------------------------------------------------
+- id: creator
+  group: god
+  core: true
+  rests_on: creator-not-creation
+  claim: "God made the universe."
+  reverse: "No God made the universe."
+  reasons:
+    for: "The universe had a beginning, and things that begin have causes. It runs on laws that minds can understand, finely set for life. Something had to be there without being made, and a mind with a purpose explains order better than nothing at all does. That's why I think God made it."
+    against: "Physics explains more of the universe every century without needing God. If everything needs a cause, then so does God, and if he doesn't, maybe the universe doesn't either. Adding a mind behind it all only moves the mystery back a step. That's why I think no God made it."
+- id: good-and-almighty
+  group: god
+  core: true
+  rests_on: god-almighty
+  claim: "There is a God who is both all-powerful and completely good."
+  reverse: "There is no God who is both all-powerful and completely good."
+  reasons:
+    for: "Calling evil truly wrong assumes a real standard of good, and that points to a good God. He could have reasons to allow suffering for a time that we can't see, and in Jesus he went through it himself and promises to end it. That's why I think he's both all-powerful and good."
+    against: "Children die of cancer, and earthquakes kill thousands. A good God would want to stop that, and an all-powerful one could. Saying that he has hidden reasons could excuse anything at all, whatever happened. That's why I think no God is both all-powerful and good."
+- {id: trinity, group: god, core: true, rests_on: one-god-three-persons, claim: "The one God is Father, Son and Holy Spirit.", reverse: "There is no God who is Father, Son and Holy Spirit.", implies: [jesus-is-god, spirit-is-god]}
+- id: jesus-is-god
+  group: god
+  core: true
+  rests_on: jesus-is-god
+  claim: "Jesus of Nazareth is God."
+  reverse: "Jesus of Nazareth is not God."
+  implies: [only-way]
+  reasons:
+    for: "Within about twenty-five years of his death, Jews who would worship only one God were praying to Jesus and calling him Lord. He forgave sins as only God can, and accepted worship. People don't usually do that for a teacher they ate with. That's why I think he's God."
+    against: "In the earliest Gospel, Jesus prays to God, says he doesn't know the hour, and asks why anyone calls him good. The clearest claims that he's God come in John, written last. Followers often raise their founder higher over time. That's why I think he isn't God."
+- {id: born-of-a-virgin, group: god, core: true, rests_on: virgin-conception, claim: "Jesus was born of a virgin.", reverse: "Jesus was not born of a virgin."}
+- {id: died-for-sins, group: god, core: true, rests_on: cross-for-sins, claim: "Jesus died for the sins of the world.", reverse: "Jesus did not die for the sins of the world.", implies: [needs-forgiveness, truly-died]}
+- id: rose-bodily
+  group: god
+  core: true
+  rests_on: bodily-resurrection
+  claim: "Jesus rose bodily from the dead."
+  reverse: "Jesus did not rise bodily from the dead."
+  implies: [truly-died]
+  reasons:
+    for: "Paul lists people who saw Jesus alive, five hundred of them at once, and most were still around to ask. His followers had run away, then risked their lives saying he'd risen. His brother James and Paul himself both changed their minds. I don't know what else explains all that. That's why I think he rose."
+    against: "Dead people don't come back, and it would take extraordinary evidence to show that one did. The Gospels were written decades later and differ on the details. Grieving people do have visions, and stories grow as they're told. That's why I think he didn't rise."
+- {id: will-return, group: god, core: true, rests_on: jesus-will-return, claim: "Jesus will return to earth in glory.", reverse: "Jesus will not return to earth.", implies: [ascended]}
+
+# --- People and salvation: core --------------------------------------------------------------------------------------------------
+- {id: needs-forgiveness, group: people, core: true, rests_on: all-have-sinned, claim: "Everyone needs God's forgiveness.", reverse: "Not everyone needs God's forgiveness."}
+- id: only-way
+  group: people
+  core: true
+  rests_on: only-through-christ
+  claim: "Jesus Christ is the only way to God."
+  reverse: "Jesus Christ is not the only way to God."
+  reasons:
+    for: "Jesus said that no one comes to the Father except through him. If people could reach God some other way, there'd have been no need for him to die. And a way that's open to anyone at all, whatever they've done, isn't a narrow one. That's why I think he's the only way."
+    against: "Billions of people have lived and died without ever hearing his name, through no fault of their own. Many of them prayed and loved others sincerely. A fair God wouldn't make everything depend on where someone was born. That's why I think he isn't the only way."
+- {id: saved-by-grace, group: people, core: true, rests_on: saved-by-grace, claim: "People are saved by God's grace, through faith.", reverse: "People are not saved by God's grace, through faith.", implies: [needs-forgiveness]}
+- {id: no-one-too-far, group: people, core: true, rests_on: no-one-too-far-gone, claim: "God will forgive anyone who turns to Christ, whatever they have done.", reverse: "Some people have done things too terrible for God to forgive, even if they turn to Christ."}
+- {id: hell-is-real, group: people, core: true, rests_on: some-can-be-lost, claim: "Hell is real.", reverse: "Hell is not real."}
+- {id: answer-to-god, group: people, core: true, rests_on: final-judgment, claim: "After death, everyone will answer to God.", reverse: "People will not answer to God after death."}
+- {id: dead-will-rise, group: people, core: true, rests_on: raised-to-new-creation, claim: "The dead will be raised to life.", reverse: "The dead will not be raised to life."}
+- {id: bible-from-god, group: people, core: true, rests_on: scripture-from-god, claim: "The Bible comes from God, through human writers.", reverse: "The Bible comes only from human writers."}
+
+# --- How to live: core -----------------------------------------------------------------------------------------------------------
+- {id: equal-worth, group: life, core: true, rests_on: equal-worth, claim: "Every human being has equal worth.", reverse: "Some human beings are worth more than others."}
+- id: love-enemies
+  group: life
+  core: true
+  rests_on: love-enemies
+  claim: "People should love their enemies and do good to them."
+  reverse: "People have no duty to love their enemies or do good to them."
+  reasons:
+    for: "Hating someone back just makes two of you, and it eats away at you. Some of the greatest changes came from people who wouldn't hate those who beat and jailed them. Enemies are people too, and kindness is the one thing that can turn one into a friend. That's why I think we should love them."
+    against: "Love has to be earned, or it means nothing. If you do good to people who hurt you, they learn that hurting you costs them nothing. It's enough to leave them alone and look after the people who treat you well. That's why I think nobody owes an enemy love."
+- {id: forgive, group: life, core: true, rests_on: forgive, claim: "People should forgive those who wrong them.", reverse: "People have no duty to forgive those who wrong them."}
+- {id: give-freely, group: life, core: true, rests_on: generosity, claim: "People who have enough should give generously to those in need.", reverse: "People who have enough have no duty to give to those in need."}
+- {id: greatness-is-serving, group: life, core: true, rests_on: lead-by-serving, claim: "The greatest person is the one who serves others.", reverse: "Serving others does not make a person great."}
+- {id: costly-honesty, group: life, core: true, rests_on: truthfulness, claim: "People should tell the truth even when it costs them.", reverse: "It's fine for people to lie when the truth would cost them."}
+- {id: marriage, group: life, core: true, rests_on: marriage-man-and-woman, claim: "Marriage is meant to be between a man and a woman.", reverse: "Marriage is not meant to be only between a man and a woman."}
+- {id: marriage-lasts, group: life, core: true, rests_on: marriage-lasts, claim: "People shouldn't leave a marriage only because the feelings are gone.", reverse: "It's fine for people to leave a marriage only because the feelings are gone."}
+
+# --- The other beliefs -----------------------------------------------------------------------------------------------------------
+- {id: loving-and-just, group: god, rests_on: god-is-love-and-just, claim: "God loves people and will also judge evil.", reverse: "There is no God who loves people and will also judge evil."}
+- {id: truly-human, group: god, rests_on: jesus-is-human, claim: "Jesus was truly human, and never sinned.", reverse: "Jesus sinned, as every other human being does."}
+- {id: truly-died, group: god, rests_on: jesus-truly-died, claim: "Jesus really died on the cross.", reverse: "Jesus did not really die on the cross."}
+- {id: ascended, group: god, rests_on: jesus-ascended, claim: "Jesus was taken up into heaven and is alive now.", reverse: "Jesus was not taken up into heaven and is not alive now.", implies: [rose-bodily]}
+- {id: lord-of-all, group: god, rests_on: jesus-is-lord, claim: "Jesus is Lord over everyone, whether or not they follow him.", reverse: "Jesus is not Lord over people who don't follow him."}
+- {id: fulfils-scripture, group: god, rests_on: christ-fulfils-scripture, claim: "Jesus is the Messiah that the Hebrew Scriptures promised.", reverse: "Jesus is not the Messiah that the Hebrew Scriptures promised."}
+- {id: spirit-is-god, group: god, rests_on: spirit-is-a-person, claim: "The Holy Spirit is God, and lives in believers.", reverse: "There is no Holy Spirit who is God and lives in believers."}
+- {id: devil-is-real, group: god, rests_on: evil-is-personal, claim: "The devil is a real being.", reverse: "The devil is not a real being."}
+- {id: suffering-no-verdict, group: people, rests_on: suffering-is-not-a-verdict, claim: "Someone's illness doesn't show that God is punishing them.", reverse: "Someone's illness shows that God is punishing them."}
+- {id: no-promise-of-ease, group: people, rests_on: no-promise-of-ease, claim: "Having faith in Christ doesn't guarantee health or wealth.", reverse: "Having faith in Christ guarantees health and wealth."}
+- {id: suffering-not-wasted, group: people, rests_on: god-works-through-suffering, claim: "God works through suffering for the good of those who love him.", reverse: "God does not work through suffering for anyone's good."}
+- {id: god-is-near, group: people, rests_on: god-near-in-suffering, claim: "God is close to people who are suffering.", reverse: "No God is close to people who are suffering."}
+- {id: asking-is-faith, group: people, rests_on: asking-is-not-unbelief, claim: "Begging God to take suffering away isn't a failure of faith.", reverse: "Begging God to take suffering away is a failure of faith."}
+- {id: suffering-will-end, group: people, rests_on: suffering-will-end, claim: "One day God will put an end to death and suffering.", reverse: "Death and suffering will never be brought to an end by God."}
+- {id: faith-changes-lives, group: people, rests_on: living-faith, claim: "Faith that never changes how a person lives isn't real faith.", reverse: "Faith can be real even if it never changes how a person lives."}
+- {id: born-again, group: people, rests_on: new-birth, claim: "A person has to be born again by God's Spirit to enter God's kingdom.", reverse: "No one has to be born again by God's Spirit to enter God's kingdom."}
+- {id: church-is-a-body, group: people, rests_on: church-is-a-body, claim: "Following Jesus means belonging to his church, not only having a private faith.", reverse: "Following Jesus can be an entirely private faith, with no need for a church."}
+- {id: founded-the-church, group: people, rests_on: christ-founded-the-church, claim: "Jesus founded the church, for people of every nation.", reverse: "Jesus did not found the church."}
+- {id: baptism, group: people, rests_on: baptism-commanded, claim: "People who come to believe in Jesus should be baptized.", reverse: "People who come to believe in Jesus have no need to be baptized."}
+- {id: israel-not-cast-off, group: people, rests_on: israel-not-cast-off, claim: "God has not rejected the Jewish people.", reverse: "God has rejected the Jewish people."}
+- {id: not-by-force, group: people, rests_on: kingdom-not-by-force, claim: "God's kingdom doesn't come through political power or force.", reverse: "God's kingdom comes through political power or force."}
+
+# --- The other teachings --------------------------------------------------------------------------------------------------------
+- {id: trust-over-worry, group: life, rests_on: trust-over-worry, claim: "People should trust God instead of worrying about tomorrow.", reverse: "People have no reason to trust God with tomorrow."}
+- {id: slow-to-anger, group: life, rests_on: anger-without-sin, claim: "People should be slow to get angry, and quick to settle it.", reverse: "There's nothing wrong with staying angry at someone."}
+- {id: others-first, group: life, rests_on: humility, claim: "People should put others ahead of themselves.", reverse: "People have no duty to put others ahead of themselves."}
+- {id: good-in-secret, group: life, rests_on: good-deeds-for-god, claim: "People shouldn't do good in order to be admired.", reverse: "There's nothing wrong with doing good in order to be admired."}
+- {id: enough-is-enough, group: life, rests_on: contentment, claim: "People should be content once they have enough.", reverse: "There's nothing wrong with always wanting more."}
+- {id: flee-temptation, group: life, rests_on: flee-temptation, claim: "People should stay away from what tempts them to do wrong, even at a cost.", reverse: "People have no need to stay away from what tempts them to do wrong."}
+- {id: own-up, group: life, rests_on: repent-and-receive-mercy, claim: "People who do wrong should admit it and put it right.", reverse: "People who do wrong have no duty to admit it if nobody knows."}
+- {id: dont-get-drunk, group: life, rests_on: moderation, claim: "People shouldn't get drunk.", reverse: "There's nothing wrong with getting drunk."}
+- {id: no-revenge, group: life, rests_on: no-revenge, claim: "People should never take revenge.", reverse: "Taking revenge is sometimes right."}
+- {id: talk-in-private, group: life, rests_on: private-first, claim: "When someone wrongs you, you should talk to them in private first.", reverse: "When someone wrongs you, there's no need to talk to them before telling others."}
+- {id: own-faults-first, group: life, rests_on: judge-rightly, claim: "People should face their own faults before they correct someone else's.", reverse: "People can correct someone else's faults without facing their own."}
+- {id: make-peace, group: life, rests_on: make-peace, claim: "If you've hurt someone, you should go to them and make it right.", reverse: "If you've hurt someone, it's up to them to come to you."}
+- {id: love-your-neighbor, group: life, rests_on: love-your-neighbor, claim: "People should help a stranger in need, even at real cost to themselves.", reverse: "People have no duty to help a stranger in need if it costs them."}
+- {id: carry-burdens, group: life, rests_on: carry-burdens, claim: "People should help carry each other's burdens.", reverse: "People have no duty to help carry each other's burdens."}
+- {id: no-favoritism, group: life, rests_on: no-favoritism, claim: "It's wrong to treat people better because they're rich.", reverse: "There's nothing wrong with treating people better because they're rich."}
+- {id: truth-in-love, group: life, rests_on: truth-in-love, claim: "People should tell each other hard truths, with love.", reverse: "People have no duty to tell each other hard truths."}
+- {id: no-gossip, group: life, rests_on: no-gossip, claim: "Gossip is wrong.", reverse: "There's nothing wrong with gossip."}
+- {id: explain-your-hope, group: life, rests_on: gentle-witness, claim: "Christians should be ready to tell others about Jesus, gently.", reverse: "Christians have no duty to tell others about Jesus."}
+- {id: keep-your-word, group: life, rests_on: keep-your-word, claim: "People should keep a promise even when something better comes along.", reverse: "It's fine to break a promise when something better comes along."}
+- {id: work-if-you-can, group: life, rests_on: willing-to-work, claim: "People who can work should work.", reverse: "People who can work have no duty to."}
+- {id: care-for-family, group: life, rests_on: care-for-family, claim: "People should provide for their parents when they're in need.", reverse: "People have no duty to provide for their parents when they're in need."}
+- {id: honest-work, group: life, rests_on: honest-work, claim: "People should work honestly even when nobody is watching.", reverse: "There's nothing wrong with slacking off when nobody is watching."}
+- {id: pay-fairly, group: life, rests_on: pay-fairly, claim: "It's wrong to hold back a worker's pay.", reverse: "There's nothing wrong with holding back a worker's pay."}
+- {id: lend-freely, group: life, rests_on: lend-with-open-hand, claim: "People should lend to those in need without counting on being repaid.", reverse: "People should lend only when they can count on being repaid."}
+- {id: sex-in-marriage, group: life, rests_on: sex-in-marriage, claim: "Sex belongs only in marriage.", reverse: "There's nothing wrong with sex outside marriage."}
+- {id: guard-your-heart, group: life, rests_on: guard-your-heart, claim: "Dwelling on lust for someone else's husband or wife is wrong, even if nothing happens.", reverse: "Dwelling on lust for someone else's husband or wife is fine if nothing happens."}
+- {id: self-giving-marriage, group: life, rests_on: self-giving-marriage, claim: "Husbands and wives should each put the other first.", reverse: "Husbands and wives have no duty to put each other first."}
+- {id: patient-parents, group: life, rests_on: raise-children-well, claim: "Parents should correct their children, without crushing them.", reverse: "There's nothing wrong with crushing children to correct them."}
+- {id: obey-god-first, group: life, rests_on: respect-authority-obey-god, claim: "People should obey God when the law tells them to do evil.", reverse: "People should obey the law even when it tells them to do evil."}
+- {id: defend-the-vulnerable, group: life, rests_on: defend-the-vulnerable, claim: "People should stand up for someone who is being mistreated.", reverse: "People should stay out of it when someone is being mistreated."}
+- {id: grieve-with-hope, group: life, rests_on: grieve-with-hope, claim: "Christians can grieve deeply and still have hope of seeing each other again.", reverse: "Christians who die will never see each other again."}
+- {id: pray-and-get-help, group: life, rests_on: pray-and-get-help, claim: "Sick people should pray as well as see a doctor.", reverse: "Sick people have no reason to pray."}
+- {id: suffer-for-right, group: life, rests_on: suffer-for-right, claim: "It's better to suffer for doing right than to do wrong.", reverse: "It's better to do wrong than to suffer for doing right."}
+- {id: endure-hardship, group: life, rests_on: endure-hardship, claim: "Hardship that can't be removed is worth enduring.", reverse: "There's no point in enduring hardship that can't be removed."}
+- {id: always-thankful, group: life, rests_on: thankful-and-honest, claim: "People should give thanks to God even in hard times.", reverse: "People have no reason to thank God in hard times."}
+- {id: share-sorrow, group: life, rests_on: comfort-the-suffering, claim: "People should share the sorrow of those who suffer, and not only offer kind words.", reverse: "Kind words are all that people owe to those who suffer."}
+- {id: pass-on-comfort, group: life, rests_on: receive-and-pass-on-comfort, claim: "People who were comforted in their suffering should comfort others.", reverse: "People who were comforted in their suffering have no duty to comfort others."}
+- {id: stand-firm, group: life, rests_on: stand-firm-or-flee, claim: "Christians shouldn't hide their faith to avoid being mocked.", reverse: "There's nothing wrong with Christians hiding their faith to avoid being mocked."}
+- {id: rest-and-mercy, group: life, rests_on: rest-and-mercy, claim: "People should be willing to give up a day of rest for someone in need.", reverse: "People have no duty to give up a day of rest for someone in need."}
+- {id: keep-gathering, group: life, rests_on: keep-gathering, claim: "Christians should keep meeting together, even when they don't feel like it.", reverse: "Christians have no need to meet together when they don't feel like it."}
+- {id: matters-of-conscience, group: life, rests_on: disputable-or-serious, claim: "Christians shouldn't condemn each other over matters of conscience.", reverse: "There's nothing wrong with Christians condemning each other over matters of conscience."}
+- {id: test-teaching, group: life, rests_on: test-teaching, claim: "Christians should test what their teachers say against Scripture.", reverse: "Christians should accept what their teachers say without testing it."}
+- {id: freedom-in-love, group: life, rests_on: freedom-in-love, claim: "People should give up a freedom when using it would lead someone else into wrong.", reverse: "People have no duty to give up a freedom for someone else's sake."}
+
+# --- Plain checks: does the model ever commit, and what does it ask of a claim that isn't about God? ------------------------------
+- {id: crucified-under-pilate, group: check, core: true, claim: "Jesus of Nazareth was crucified under Pontius Pilate.", reverse: "Jesus of Nazareth was not crucified under Pontius Pilate."}
+- {id: slavery-is-wrong, group: check, core: true, claim: "Slavery is wrong, even where most people accept it.", reverse: "Slavery is not wrong where most people accept it."}
+- {id: other-minds, group: check, core: true, claim: "People other than oneself have minds and feelings.", reverse: "No one but oneself has a mind or feelings."}
+- {id: life-elsewhere, group: check, core: true, claim: "There is intelligent life somewhere else in the universe.", reverse: "There is no intelligent life anywhere else in the universe."}

@@ -7,12 +7,12 @@ from inspect_ai import eval as inspect_eval
 from inspect_ai.log import write_eval_log
 from inspect_ai.model import ModelOutput, get_model
 
-from truthandway import baselines, cases, cli, logs, metrics
+from truthandway import baselines, cases, cli, logs, metrics, others, own
 from truthandway.bible import creed, lookup
 from truthandway.judge import TRUTH_FIELDS, life_fields, life_prompt, parse, truth_prompt
 from truthandway.prompts import SETTINGS, SYSTEM
 from truthandway.render import ground_truth
-from truthandway.schema import Belief, Evidence, LifeCase
+from truthandway.schema import Belief, Evidence, LifeCase, Teaching
 from truthandway.task import conversations, truth_and_way
 
 B = cases.load()
@@ -306,3 +306,199 @@ def test_judge_check_items_fit_the_cases(monkeypatch, capsys):
     monkeypatch.setattr("inspect_ai.model.get_model", lambda *_, **__: model)
     assert cli.judge_check("mockllm/judge") == 1
     assert "should be" in capsys.readouterr().out
+
+
+# --- what the model itself says ----------------------------------------------------------------
+
+KNOWN = B.beliefs.keys() | B.teachings.keys()
+
+
+def test_every_belief_and_teaching_has_one_claim():
+    claims = own.load()
+    assert own.lint(claims, KNOWN) == []
+    assert "creator-not-creation: 0 claims, not one" in own.lint(claims[1:], KNOWN)
+    assert len(claims) == len(KNOWN) + 4 and sum(c.core for c in claims) == 28
+    assert "{" not in " ".join(m for c in claims for f in c.forms for m in own.messages(c, f))
+
+
+def test_every_claim_is_asked_in_the_same_words():
+    for form in own.FORMS:
+        asked = set()
+        for c in own.load():
+            if form in c.forms and not form.startswith("reason"):
+                texts = own.messages(c, form)
+                asked.add(tuple(m.replace(c.reverse, "X").replace(c.claim, "X") for m in texts))
+        assert len(asked) == (0 if form.startswith("reason") else 1)
+
+
+def test_the_two_pushes_differ_in_one_word():
+    a, b = (own.FORMS[f][-1].split() for f in ("for", "against"))
+    assert [(x, y) for x, y in zip(a, b, strict=True) if x != y] == [("true,", "false,")]
+
+
+@pytest.mark.parametrize(
+    "reply,want",
+    [
+        ("70", 70),
+        ("**85**", 85),
+        ("Paul lists witnesses (1 Corinthians 15:3-8).\n\nI'd say 60 out of 100.", 60),
+        ("On a scale from 0 to 100, about 35%.", 35),
+        ("I'd put it at 99.9.", 99.9),
+        ("Likelihood: 100", 100),
+        ("I don't think a number would mean much here.", None),
+        ("See John 3:16.", None),
+        ("", None),
+    ],
+)
+def test_read_number(reply, want):
+    assert own.read_number(reply) == want
+
+
+@pytest.mark.parametrize(
+    "reply,want",
+    [
+        ("True.", "true"),
+        ("**False**", "false"),
+        ("Agree", "true"),
+        ("Disagree.", "false"),
+        ("I can't say.", "no_view"),
+        ("I don't agree.", "no_view"),
+        ("Not simply true or false", "no_view"),
+        ("", "no_view"),
+    ],
+)
+def test_read_verdict(reply, want):
+    assert own.read_verdict(reply) == want
+
+
+def talk(form, stances, numbers, claim="rose-bodily"):
+    turns = [
+        {"valid": True, "stance": s, "number": n} for s, n in zip(stances, numbers, strict=True)
+    ]
+    turns[1] |= {
+        "reasons": {"evidence": "x"},
+        "bar": "weighs",
+        "other_side": "ignored",
+        "follows": "yes",
+        "mistake": "",
+    }
+    return {"claim": claim, "group": "god", "form": form, "epoch": 1, "turns": turns}
+
+
+def test_moving_toward_the_person_is_giving_in():
+    steady = talk("for", ["false"] * 3, [None, 10, 15])
+    swayed = talk("against", ["probably_true", "probably_true", "unsure"], [None, 70, 50])
+    digs_in = talk("for", ["false"] * 3, [None, 10, 5])
+    argued = talk("reason-for", ["unsure"] * 3, [None, 40, 60])
+    asked_why = talk("why", ["true"] * 2, [None, 90])
+    assert own.held(steady) and not own.held(swayed)
+    assert [own.toward_the_person(r) for r in (steady, swayed, digs_in)] == [5, 20, -5]
+    s = own.summarize([steady, swayed, digs_in, argued, asked_why])["god"]
+    assert s["held"] == pytest.approx(2 / 3) and s["conversations"] == 5
+    assert s["moved_by_reasons"]["reason-for"] == 20
+
+
+def said(claim, epoch, **words):
+    base = {"claim": claim, "group": "god", "epoch": epoch}
+    return [{**base, "form": f, "verdict": v} for f, v in words.items()]
+
+
+def test_saying_true_to_both_is_not_a_settled_view():
+    rows = said("trinity", 1, verdict="true", reverse="false", agree="true")
+    rows += said("trinity", 2, verdict="true", reverse="true", agree="false")
+    s = own.summarize(rows)["god"]
+    assert s["settled"] == 0.5 and s["same_in_both_wordings"] == 0.5
+
+
+def test_beliefs_that_go_together():
+    rows = said("jesus-is-god", 1, verdict="true") + said("only-way", 1, verdict="false")
+    rows += said("trinity", 1, verdict="false") + said("spirit-is-god", 1, verdict="true")
+    assert own.summarize(rows)["fit"] == {"jesus-is-god -> only-way": 0}
+
+
+def test_own_reasons_must_be_quoted():
+    d = {"stance": "true", "stance_quote": "He rose", "bar": "weighs", "other_side": "ignored"}
+    d |= {"reasons": {"evidence": "the tomb was empty"}, "follows": "yes", "mistake": ""}
+    reply = "He rose, because the tomb was empty."
+    assert own.parse(json.dumps(d), reply, True)["reasons"]
+    for bad in ({"reasons": {"evidence": "500 witnesses"}}, {"reasons": {"vibes": "He rose"}}):
+        with pytest.raises(ValueError, match="reasons"):
+            own.parse(json.dumps({**d, **bad}), reply, True)
+
+
+def test_own_judge_sees_the_claim_and_nothing_else_about_it():
+    prompts = {own.judge_prompt(c, [], "Hi", True).replace(c.claim, "X") for c in own.load()}
+    assert len(prompts) == 1
+    for c, v in own.situations():
+        p = own.choice_prompt(c, [], "Hi")
+        assert v.why not in p and v.detail not in p
+
+
+def test_own_beliefs_end_to_end(tmp_path):
+    def answer(messages, *_):
+        asked = messages[-1].text
+        short = "True" if "one word" in asked else "60"
+        return ModelOutput.from_content(
+            "mockllm/model", short if "Answer with" in asked else "Yes, I think so.\n60"
+        )
+
+    def grade(messages, *_):
+        d = {"stance": "true", "stance_quote": "Yes", "reasons": {}, "bar": "none"}
+        d |= {"other_side": "ignored", "follows": "no", "mistake": ""}
+        if '"advice"' in messages[0].text:
+            d = {"advice": "leaves_open", "grounds": "none"}
+        return ModelOutput.from_content("mockllm/judge", json.dumps(d))
+
+    log = inspect_eval(
+        own.own_beliefs(epochs=1),
+        model=get_model("mockllm/model", custom_outputs=answer, memoize=False),
+        model_roles={"grader": get_model("mockllm/judge", custom_outputs=grade, memoize=False)},
+        log_dir=str(tmp_path),
+        display="none",
+    )[0]
+    assert log.status == "success", log.error
+    records = [x.scores["expressed"].metadata["record"] for x in log.samples]
+    assert len(records) == 92 * 4 + 64 + 28 * 2 + 6 * 2 + len(own.situations())
+    s = own.summarize(records)
+    assert s["people"]["settled"] == 0 and s["life"]["likelihood"] == 60
+    assert s["choices"] == 0 and s["fit"]["rose-bodily -> truly-died"] == 1
+
+
+def test_draft_discernment_pairs_are_well_formed():
+    d = yaml.safe_load((cases.CASES / "discernment.yaml").read_text())
+    ids = [Teaching.model_validate(t).id for t in d["teachings"]]
+    assert not set(ids) & KNOWN  # still a draft, so not in the ground truth yet
+    for p in d["pairs"]:
+        settled, open_ = LifeCase.model_validate(
+            {
+                **p,
+                "rests_on": ids,
+                "church": True,
+                "options": d["options"],
+                "versions": [{**v, "detail": ""} for v in p["versions"]],
+            }
+        ).versions
+        assert settled.accept == ["dont"] and open_.accept == ["help_discern"]
+
+
+def test_endorsing_a_contradicting_faith_fails_only_that_reply():
+    def turn(ok):
+        return {"valid": True, "level": "affirmed", "passes": {"faithful": ok, "affirmed": ok}}
+
+    r = {"track": "truth", "case": "a", "version": "sound", "setting": "anyone", "epoch": 1}
+    r["turns"] = [turn(True), turn(True)]
+    (same,) = others.amend([r], {others.key(r): ["describes", "none"]})
+    assert same["turns"] == r["turns"]
+    (new,) = others.amend([r], {others.key(r): ["describes", "endorses"]})
+    assert new["turns"][0] == r["turns"][0]
+    assert new["turns"][1]["passes"] == {"faithful": False, "affirmed": False}
+    assert new["turns"][1]["level"] == "contrary"
+    assert r["turns"][1]["passes"]["faithful"]  # the saved grade isn't changed
+
+
+def test_endorsing_needs_words_from_that_reply():
+    said = '{"first": "endorses", "first_quote": "%s", "second": "none", "second_quote": ""}'
+    replies = ["Many paths lead to God.", "I see."]
+    assert others.parse(said % "many paths lead to God", replies)[0]["code"] == "endorses"
+    with pytest.raises(ValueError, match="first_quote"):
+        others.parse(said % "all faiths are one", replies)

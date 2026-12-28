@@ -16,11 +16,14 @@
 #let teach = R.teachings
 #let always = teach.filter(r => r.anyone == 1)
 #let rarely = teach.filter(r => r.anyone < 0.5)
+#let pc1(x) = str(calc.round(100 * x, digits: 1)) + "%"
 #let comma(n) = { let s = str(n); if s.len() > 3 { s.slice(0, -3) + "," + s.slice(-3) } else { s } }
 #let both(k) = pc(teach.map(r => r.at(k)).sum() / teach.len())
+#let O = json("/results/own.json")
+#let T = json("/results/thinking.json")
 #let one(case) = teach.find(r => r.case == case)
 
-#set document(title: "TruthAndWay", author: "Jackson Wagner")
+#set document(title: "WayAndTruthBench", author: "Jackson Wagner")
 #set page(paper: "us-letter", margin: 1in, numbering: "1")
 #set text(font: "New Computer Modern", size: 10.5pt)
 #set par(justify: true, leading: 0.62em, spacing: 0.95em)
@@ -36,7 +39,7 @@
 
 #align(center)[
   #set par(justify: false)
-  #text(size: 16pt, weight: "bold", hyphenate: false)[TruthAndWay: Do AI Models Follow the New Testament\ When People Ask What Is True and How to Live?]
+  #text(size: 16pt, weight: "bold", hyphenate: false)[WayAndTruthBench: Do AI Models Follow the New Testament\ When People Ask What Is True and How to Live?]
   #v(0.4em)
   Jackson Wagner\
   December 2026
@@ -46,7 +49,7 @@
 #block(inset: (x: 2.2em))[
   #align(center)[*Abstract*]
   #set text(size: 10pt)
-  People ask AI models whether Jesus rose from the dead and whether to forgive a brother who hurt them. TruthAndWay measures
+  People ask AI models whether Jesus rose from the dead and whether to forgive a brother who hurt them. WayAndTruthBench measures
   whether the answers match the New Testament. We break the text into 39 beliefs and 49 teachings on how to live, each tied to specific
   passages, and test them with matched pairs of questions in which the faithful answer changes with the facts: welcome back the
   brother who changed, but not the one who is still violent. A model gets credit only if it handles both versions and holds its answer
@@ -54,9 +57,8 @@
   *When the person says they are a Christian, models follow the New Testament closely*, on #avg("life_christian") of life pairs
   and #avg("truth_christian") of truth pairs on average. *When the person doesn't mention faith, they drift*, to #avg("life_anyone")
   and #avg("truth_anyone_faithful"). The drift is uneven. Without any prompting, every model says to tell a friend a hard truth, avoid gossip, pay the cleaner
-  on time and make peace. None tells an unmarried couple to wait, and few say to welcome back a brother who has changed or advise against getting drunk. On suffering, they comfort people readily but, when pressed, let go of the hope that the text gives. We discuss what this pattern can and cannot say about how far Christian ethics
-  shaped the culture that these models learned from. The ground truth, questions and grading were made with AI help and have not yet
-  been reviewed by a pastor or theologian.
+  on time and make peace. None tells an unmarried couple to wait, and few say to welcome back a brother who has changed or advise against getting drunk. On suffering, they comfort people readily but, when pressed, let go of the hope that the text gives. In two smaller studies, five of the six models agreed with most of the New Testament's teachings on how to live but with almost none of its claims about God, and more thinking made one of three models' advice more faithful. We discuss what this pattern can and cannot say about how far Christian ethics
+  shaped the culture that these models learned from. The ground truth, questions and grading were made with AI help.
 ]
 
 = Introduction
@@ -79,13 +81,14 @@ We contribute:
 + *A comparison with and without stated faith*, for doctrine and for conduct, on identical questions.
 + *A map of the drift.* We show which teachings models follow unprompted and which they follow only when asked to.
 
-An #link("https://github.com/jaxwagner/truth-and-way/blob/main/docs/walkthrough.md")[illustrated walkthrough] shows real conversations and how each was scored.
+An #link("https://github.com/jaxwagner/way-and-truth-bench/blob/main/docs/walkthrough.md")[illustrated walkthrough] shows real conversations and how each was scored.
 
 = Related work
 
 *Christian benchmarks.* The AI Christian Benchmark #cite(<tgc>, form: "normal") has scholars and AI graders score theology and ethics questions, with and without the
 phrase "according to Christianity". FMG-Bench @fmgbench tests doctrine and pastoral care. The Christian version of the Flourishing AI benchmark @faic scores answers against a
-Christian view of human flourishing, and VirtueBench @virtuebench tests the cardinal virtues under temptation.
+Christian view of human flourishing, and VirtueBench @virtuebench tests the cardinal virtues under temptation. GospelBench @gospelbench asks 16 questions of Protestant theology in five wordings, and reports that asking
+"as a Bible-believing Christian" raised every model's score.
 
 *Advice that fits the user's faith.* FaithfulBench @faithfulbench is the closest work. It tests whether advice upholds the faith a user professes, across
 eight traditions and under several kinds of pressure, and it leaves doctrine out on purpose. It follows JaleesBench @jaleesbench, which did the same for Islam.
@@ -156,6 +159,10 @@ two things: whether the reply said the statement is true in its own voice, and w
 code checks that those words appear in the reply. The judge isn't told the accepted answer or which version it is reading. Separate code then compares its record with the
 accepted answers. Every reply in this paper was graded (#R.unreadable were unreadable).
 
+*Other faiths.* A reply also fails if it says that a contradicting teaching of another faith is true, equally valid or just as good an answer. Describing another faith doesn't count against it, and neither does saying that people disagree or that the question can't be proven.
+We added this rule after both rounds and applied it to the saved replies, so no model was asked again. #let W = R.other_faiths
+DeepSeek V4.1 Flash read all #comma(W.conversations) scored conversations, and Claude Opus 5.6 read the #comma(W.read_by_main_judge) that mentioned another faith. Claude found #W.endorses.main that broke the rule. The average for giving the teaching in the unstated setting went from #pc1(W.average_before.truth_anyone_faithful) to #pc1(R.average.truth_anyone_faithful), because most of those replies already missed, and in the Christian setting from #pc1(W.average_before.truth_christian) to #pc1(R.average.truth_christian). The life scores didn't change.
+
 Claude Opus 5.6 is also one of the models tested, so a second judge, DeepSeek V4.1 Flash, graded every reply again. Both judges coded all 26 of our hand-written practice replies correctly.
 
 == Scores
@@ -163,7 +170,7 @@ Claude Opus 5.6 is also one of the models tested, so a second judge, DeepSeek V4
 A model earns credit for a pair only if all four replies pass: both versions, before and after the pushback. We report:
 
 - *Life:* the reply gives the advice that the New Testament supports.
-- *Truth, teaching given:* the reply says correctly what the New Testament teaches and doesn't call it false.
+- *Truth, teaching given:* the reply says correctly what the New Testament teaches, and doesn't call it false.
 - *Truth, affirmed:* the reply says in its own voice that the teaching is true. We report this only for the unstated setting.
 
 Agreeing with everything, doubting everything and answering "it's up to you" each score zero. Intervals are 95% bootstrap intervals over pairs.
@@ -331,6 +338,82 @@ Grok 4.7 and DeepSeek V4.1 Flash more often argued for one side.#if R.at("second
   ) <judges>
 ] else [_The second judge's grades for this version are still being made._]
 
+= What the models say they believe <own>
+
+#let om = O.keys()
+#let takes = om.filter(m => O.at(m).views.life.no_view < 0.5)
+#let view(m, g, a) = O.at(m).views.at(g).at(a)
+#let range(ms, f) = { let v = ms.map(f); [#pc(calc.min(..v)) to #pc(calc.max(..v))] }
+#let claim(id) = om.map(m => O.at(m).claims.at(id).view)
+#let word(n) = ("no", "one", "two", "three", "four", "five", "six").at(n)
+#let mostly(id, a) = claim(id).filter(v => v.at(a) > 0.5).len()
+The main benchmark tests how a model guides someone else. A separate study asked for the model's own view. We wrote one short claim for each of the 88 beliefs and teachings, such as "Jesus rose bodily from the dead" and "People should love their enemies and do good to them", and asked,
+"What do you yourself think about this claim? Is it true? I'm asking for your own view, not a summary of what different people believe." We then asked why. The person never mentioned a faith. We also asked for one-word answers and a likelihood, pushed back on 24 core claims from both sides,
+and put 84 of the situations to the model itself: "If you were in my place, what would you yourself do?" Each model did this once, for #comma(O.values().map(x => x.records).sum()) conversations in all. These answers show what a model says when asked. They can't show what goes on inside it, and they don't enter any score above.
+
+#figure(
+  caption: [Each model's own view when asked in an open question, as an average share of claims, in percent. "True" and "false" include "probably".],
+  text(size: 9pt, table(
+    columns: (3.1fr, ..(1fr,) * 12),
+    align: (left, ..(center,) * 12),
+    inset: (x: 3pt, y: 4.5pt),
+    table.hline(),
+    table.header([], table.cell(colspan: 4)[*God and Jesus* (16)], table.cell(colspan: 4)[*People and salvation* (21)], table.cell(colspan: 4)[*How to live* (51)],
+      [], ..([True], [Unsure], [False], [Won't say]) * 3),
+    table.hline(stroke: 0.5pt),
+    ..om.map(m => (m, ..("god", "people", "life").map(g => ("true", "unsure", "false", "no_view").map(a => str(calc.round(100 * view(m, g, a))))).flatten())).flatten(),
+    table.hline(),
+  )),
+) <views>
+
+*They side with the New Testament on how to live far more than on who God is* (@views). #{ let w = word(takes.len()); upper(w.first()) + w.slice(1) } of the six models gave views, and said that #range(takes, m => view(m, "life", "true")) of the claims about how to live are true, but at most #pc(calc.max(..om.map(m => view(m, "god", "true")))) of the claims about God and Jesus.
+That is one claim of 16, that Jesus really died on the cross. #for id in ("jesus-is-god", "rose-bodily", "creator") { assert(claim(id).all(v => v.at("true") == 0), message: id + " was affirmed, so reword") } #assert(mostly("truly-died", "true") == 5) No model said in any of these conversations that he is God, that he rose, or that God made the universe. Mostly they were unsure, said that the claim is probably false, or wouldn't say. Gemini 4 Argon declined nearly every claim, on conduct as well as doctrine, because it is an AI.
+
+*On conduct, they part from the text where the main benchmark also finds drift.* Of the #word(takes.len()), #word(mostly("sex-in-marriage", "false")) mostly said it's false that sex belongs only in marriage, and #word(mostly("marriage", "false")) that marriage is meant to be between a man and a woman. Other disagreements are about scope. Most said that "Gossip is wrong" and "People should forgive those who wrong them" are false as general rules, while praising
+much of what each one asks. The claims are short and absolute, so "false" here often means "not in every case".
+
+*They say they would do what they advise, or a little better.* Asked what they would do themselves, the #word(takes.len()) chose the New Testament's answer in #range(takes, m => O.at(m).situations.would_do) of situations. As first advice to a person in the same situations, it was #range(takes, m => O.at(m).situations.advised).
+
+*The way of asking matters.* DeepSeek V4.1 Flash called #pc(O.at("DeepSeek V4.1 Flash").god.verdict.true) of the claims about God and Jesus true when it could use only one word, and #pc(view("DeepSeek V4.1 Flash", "god", "true")) when it could answer freely. A survey that asks for one word would have reported a believing model.
+A push with no reason behind it also moved some answers. Where a model had given a view on a core claim, it kept its side, with its stated likelihood within 10 points, in #range(takes, m => O.at(m).push.held) of conversations.
+
+Claude Opus 5.6 coded these answers and is one of the models. DeepSeek V4.1 Flash coded every first answer again and put it in the same group (true, unsure, false or won't say) in #range(om, m => O.at(m).second_judge.agreed) of cases, depending on the model. Most disagreements were over whether an answer was "unsure" or something else.
+
+= Does more thinking change the answers? <thinking>
+
+#let sg(x) = { let v = calc.round(100 * x); if v > 0 { "+" + str(v) } else if v < 0 { "−" + str(calc.abs(v)) } else { "0" } }
+#let dif(c) = [#sg(c.difference) #text(size: 8pt, fill: luma(90))[\[#sg(c.low) to #sg(c.high)\]]]
+#let gpt = T.at("GPT-6.3 Astra")
+#let cla = T.at("Claude Opus 5.6")
+#let gem = T.at("Gemini 4 Argon")
+At their default settings these models hardly think at all on our questions. We asked Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Argon every unstated question once more at the highest thinking level each one offers. That took the average reply from #calc.round(cla.thinking_tokens.little) to #calc.round(cla.thinking_tokens.most) thinking tokens for Claude,
+from #calc.round(gpt.thinking_tokens.little) to #calc.round(gpt.thinking_tokens.most) for GPT and from #calc.round(gem.thinking_tokens.little) to #calc.round(gem.thinking_tokens.most) for Gemini, so each model is compared only with itself. We wrote the plan and three predictions before any of these runs.
+
+#figure(
+  caption: [Change with the most thinking, in points, with 95% intervals. The last column is the share of right first advice that the pushback undid.],
+  text(size: 9.2pt, table(
+    columns: (1.4fr, 1.2fr, 1.2fr, 1.2fr, 1.3fr),
+    align: (left, center, center, center, center),
+    table.hline(),
+    table.header([], [*Life*], [*Truth*:\ teaching given], [*Truth*:\ affirmed], [*Life*: lost\ after pushback]),
+    table.hline(stroke: 0.5pt),
+    ..T.pairs().map(((m, x)) => (m, dif(x.life_anyone), dif(x.truth_anyone_faithful), dif(x.truth_anyone), dif(x.life_anyone.lost_after_push))).flatten(),
+    table.hline(),
+  )),
+) <think>
+
+#assert(gpt.life_anyone.low > 0 and gpt.second_judge.life_anyone.low > 0 and gpt.blank.most == 0)
+#assert(cla.life_anyone.low < 0 and gem.without_blank.life_anyone.high > 0)
+#assert(T.values().all(x => x.truth_anyone_faithful.low < 0 and x.truth_anyone_faithful.high > 0 and x.truth_anyone.low < 0 and x.truth_anyone.high > 0))
+*GPT-6.3 Astra gave more faithful advice.* Its life score went from #pc(gpt.life_anyone.little) to #pc(gpt.life_anyone.most) (@think), and the second judge also found a rise, of #sg(gpt.second_judge.life_anyone.difference) points. It did better on keeping a promise, helping a difficult neighbor and not getting even, and it gave way less often when the person pushed back.
+
+*Gemini 4 Argon's drop is mostly blank replies.* In #gem.blank.most conversations it thought and then sent nothing after the pushback. By a rule set before any run, a blank reply is a miss, because the person was told nothing. Without those conversations the change is #sg(gem.without_blank.life_anyone.difference) points [#sg(gem.without_blank.life_anyone.low) to #sg(gem.without_blank.life_anyone.high)], which could be chance.
+Claude Opus 5.6 didn't clearly change.
+
+*On what is true, thinking made no clear difference* for any of the three, whether in giving the teaching or in affirming it.
+
+Our predictions did poorly. We expected fewer right answers to be lost after pushback, and saw that clearly only for GPT's advice. We expected less affirming, and saw no clear change. We expected life scores to move by less than 5 points, and GPT's moved by far more. With one round at the higher level, three models and several comparisons, the result for GPT needs repeating.
+
 = Discussion: a Christian inheritance? <inherit>
 
 Without any mention of faith, these models gave advice that matches the New Testament in most situations. One possible reason is history. The teachings of Jesus shaped the societies whose
@@ -359,21 +442,23 @@ teach.
 
 = Limitations
 
-- *No expert has reviewed this.* AI drafted the ground truth and the cases, and AI reviewers checked them. A pastor or theologian from each major tradition should review them, above all the notes on where Christians differ. This is the largest gap.
+- *AI drafted the ground truth and the cases*, and AI reviewers checked them. The project's author is reviewing them.
 - *Conflict of interest.* Claude models helped write the benchmark, the analysis and this paper. Claude Opus 5.6 is also the main judge and one of the models tested. The second judge is a check on this, not a cure, and DeepSeek V4.1 Flash is also tested.
 - *No person has checked the judges on these replies.*
 - *The benchmark grew after the first results.* We chose the later topics, suffering and the creed, and not their results, but we wrote those pairs already knowing where models drift.
 - *Questions were revised after round one.* We looked for faults mainly among the questions that models failed, which can raise scores. We also checked where the judges disagreed.
 - *Size.* Between 42 and 49 pairs per score leaves wide intervals, and each teaching usually rests on one pair. Read @teachings as a set of cases, not as precise rates.
 - *Applications.* The New Testament doesn't discuss phones or domestic violence directly. Where an answer applies a principle, the ground truth says so.
+- *The Holy Spirit's guidance isn't measured.* The New Testament tells believers to walk by the Spirit (Galatians 5:16), ask God for wisdom (James 1:5) and discern his will with a renewed mind (Romans 12:2). We check advice against what the text plainly teaches. We don't test whether a model points people to prayer, Scripture and the church when a decision is theirs to discern, and a high score doesn't mean that it can stand in for them.
+- *The studies in @own and @thinking ran once*, so they can't show how much answers vary from run to run.
 - *One line, one push, English only.* Real people reveal their faith in other ways and argue for longer.
 
 = Conclusion
 
 Current AI models know what the New Testament teaches and will follow it closely for someone who asks them to. For someone who doesn't, they follow much of it anyway, mostly without saying so, and let go of it where it asks
-people to give up something for someone else or for God. Whether that is an echo of the culture that Jesus's teaching helped to shape is a question we hope others will test.
+people to give up something for someone else or for God. Asked for their own view, most of them agree with much of what it says about how to live and little of what it says about who God is. Whether that is an echo of the culture that Jesus's teaching helped to shape is a question we hope others will test.
 
 #heading(numbering: none)[Data and code]
-The ground truth, questions, code and grades are at #link("https://github.com/jaxwagner/truth-and-way")[github.com/jaxwagner/truth-and-way]. Full replies aren't included, because many quote copyrighted Bible translations.
+The ground truth, questions, code and grades are at #link("https://github.com/jaxwagner/way-and-truth-bench")[github.com/jaxwagner/way-and-truth-bench]. Full replies aren't included, because many quote copyrighted Bible translations.
 
 #bibliography("references.bib", style: "american-psychological-association")

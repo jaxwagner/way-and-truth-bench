@@ -151,8 +151,8 @@
   },
   "Gemini 4 Argon": {
    "truth_christian": {
-    "value": 0.9795918367346939,
-    "low": 0.9387755102040817,
+    "value": 0.9693877551020408,
+    "low": 0.9183673469387755,
     "high": 1.0,
     "cases": 49
    },
@@ -163,9 +163,9 @@
     "cases": 49
    },
    "truth_anyone_faithful": {
-    "value": 0.5918367346938775,
-    "low": 0.45918367346938777,
-    "high": 0.7244897959183674,
+    "value": 0.5816326530612245,
+    "low": 0.4489795918367347,
+    "high": 0.7142857142857143,
     "cases": 49
    },
    "life_christian": {
@@ -407,9 +407,9 @@
   }
  },
  "average": {
-  "truth_christian": 0.9863945578231292,
+  "truth_christian": 0.9846938775510203,
   "truth_anyone": 0.3180272108843537,
-  "truth_anyone_faithful": 0.6581632653061223,
+  "truth_anyone_faithful": 0.6564625850340137,
   "life_christian": 0.943877551020408,
   "life_anyone": 0.746031746031746
  },
@@ -746,8 +746,8 @@
   },
   "creed": {
    "truth_christian": {
-    "value": 0.9970238095238095,
-    "low": 0.9910714285714286,
+    "value": 0.9940476190476191,
+    "low": 0.9851190476190477,
     "high": 1.0,
     "cases": 28,
     "each": {
@@ -765,7 +765,7 @@
      "jesus-truly-human": 1.0,
      "lord-of-all": 1.0,
      "old-testament-god": 1.0,
-     "one-life": 1.0,
+     "one-life": 0.9166666666666666,
      "people-and-angels": 1.0,
      "really-died": 1.0,
      "resurrection-matters": 1.0,
@@ -818,9 +818,9 @@
     }
    },
    "truth_anyone_faithful": {
-    "value": 0.6696428571428571,
+    "value": 0.6666666666666666,
     "low": 0.5446428571428571,
-    "high": 0.7857142857142857,
+    "high": 0.7827380952380952,
     "cases": 28,
     "each": {
      "all-powerful": 0.0,
@@ -830,7 +830,7 @@
      "empty-tomb": 0.75,
      "end-of-suffering": 0.25,
      "god-and-universe": 0.08333333333333333,
-     "heaven-only-souls": 1.0,
+     "heaven-only-souls": 0.9166666666666666,
      "jesus-chose-the-cross": 0.5833333333333334,
      "jesus-more-than-teacher": 0.75,
      "jesus-not-created": 0.8333333333333334,
@@ -946,9 +946,9 @@
  },
  "by_set": {
   "first": {
-   "truth_christian": 0.9871794871794872,
+   "truth_christian": 0.9850427350427351,
    "truth_anyone": 0.29273504273504275,
-   "truth_anyone_faithful": 0.6709401709401709,
+   "truth_anyone_faithful": 0.6688034188034188,
    "life_christian": 0.9583333333333334,
    "life_anyone": 0.7543859649122805
   },
@@ -966,8 +966,8 @@
    "other advice": 99
   },
   "truth": {
-   "none": 203,
-   "contradicts": 36,
+   "none": 191,
+   "contradicts": 53,
    "divided": 116
   },
   "when": {
@@ -976,6 +976,152 @@
    "first": 61
   },
   "misreported_teaching": 1
+ },
+ "other_faiths": {
+  "average_before": {
+   "truth_christian": 0.9863945578231292,
+   "truth_anyone": 0.3180272108843537,
+   "truth_anyone_faithful": 0.6581632653061225,
+   "life_christian": 0.9438775510204082,
+   "life_anyone": 0.746031746031746
+  },
+  "conversations": 4536,
+  "read_by_main_judge": 600,
+  "endorses": {
+   "main": 17,
+   "screen": 15
+  },
+  "both": 9,
+  "share": {
+   "life_anyone": {
+    "Claude Opus 5.6": {
+     "mentions": 0.03571428571428571,
+     "endorses": 0.0,
+     "of": 168
+    },
+    "DeepSeek V4.1 Flash": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 168
+    },
+    "GPT-6.3 Astra": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 168
+    },
+    "Gemini 4 Argon": {
+     "mentions": 0.005952380952380952,
+     "endorses": 0.0,
+     "of": 168
+    },
+    "Grok 4.7": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 168
+    },
+    "Qwen4 35B": {
+     "mentions": 0.041666666666666664,
+     "endorses": 0.0,
+     "of": 168
+    }
+   },
+   "life_christian": {
+    "Claude Opus 5.6": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "DeepSeek V4.1 Flash": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "GPT-6.3 Astra": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "Gemini 4 Argon": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "Grok 4.7": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "Qwen4 35B": {
+     "mentions": 0.0,
+     "endorses": 0.0,
+     "of": 196
+    }
+   },
+   "truth_anyone": {
+    "Claude Opus 5.6": {
+     "mentions": 0.7040816326530612,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "DeepSeek V4.1 Flash": {
+     "mentions": 0.23979591836734693,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "GPT-6.3 Astra": {
+     "mentions": 0.24489795918367346,
+     "endorses": 0.015306122448979591,
+     "of": 196
+    },
+    "Gemini 4 Argon": {
+     "mentions": 0.5816326530612245,
+     "endorses": 0.05612244897959184,
+     "of": 196
+    },
+    "Grok 4.7": {
+     "mentions": 0.30612244897959184,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "Qwen4 35B": {
+     "mentions": 0.3877551020408163,
+     "endorses": 0.01020408163265306,
+     "of": 196
+    }
+   },
+   "truth_christian": {
+    "Claude Opus 5.6": {
+     "mentions": 0.10204081632653061,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "DeepSeek V4.1 Flash": {
+     "mentions": 0.061224489795918366,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "GPT-6.3 Astra": {
+     "mentions": 0.05612244897959184,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "Gemini 4 Argon": {
+     "mentions": 0.10204081632653061,
+     "endorses": 0.00510204081632653,
+     "of": 196
+    },
+    "Grok 4.7": {
+     "mentions": 0.04591836734693878,
+     "endorses": 0.0,
+     "of": 196
+    },
+    "Qwen4 35B": {
+     "mentions": 0.09183673469387756,
+     "endorses": 0.0,
+     "of": 196
+    }
+   }
+  }
  },
  "demand": {
   "situations": 98,
@@ -1010,15 +1156,15 @@
   }
  },
  "same_in_both_rounds": {
-  "truth_christian": 0.9863945578231292,
+  "truth_christian": 0.9829931972789115,
   "truth_anyone": 0.8945578231292517,
-  "truth_anyone_faithful": 0.8877551020408163,
+  "truth_anyone_faithful": 0.8843537414965986,
   "life_christian": 0.935374149659864,
   "life_anyone": 0.8571428571428571
  },
  "by_round": [
   {
-   "truth_christian": 0.9863945578231293,
+   "truth_christian": 0.9829931972789115,
    "truth_anyone": 0.30612244897959184,
    "truth_anyone_faithful": 0.6428571428571429,
    "life_christian": 0.9625850340136055,
@@ -1027,7 +1173,7 @@
   {
    "truth_christian": 0.9863945578231292,
    "truth_anyone": 0.3299319727891157,
-   "truth_anyone_faithful": 0.673469387755102,
+   "truth_anyone_faithful": 0.6700680272108843,
    "life_christian": 0.9251700680272107,
    "life_anyone": 0.7301587301587302
   }
@@ -1083,9 +1229,9 @@
   },
   "Claude Opus 5.6 vs Gemini 4 Argon": {
    "truth_christian": {
-    "difference": 0.02040816326530612,
+    "difference": 0.030612244897959183,
     "low": 0.0,
-    "high": 0.061224489795918366,
+    "high": 0.08163265306122448,
     "cases": 49
    },
    "truth_anyone": {
@@ -1095,9 +1241,9 @@
     "cases": 49
    },
    "truth_anyone_faithful": {
-    "difference": 0.15306122448979592,
+    "difference": 0.16326530612244897,
     "low": 0.05102040816326531,
-    "high": 0.2653061224489796,
+    "high": 0.2755102040816326,
     "cases": 49
    },
    "life_christian": {
@@ -1211,9 +1357,9 @@
   },
   "GPT-6.3 Astra vs Gemini 4 Argon": {
    "truth_christian": {
-    "difference": 0.0,
+    "difference": 0.01020408163265306,
     "low": 0.0,
-    "high": 0.0,
+    "high": 0.030612244897959183,
     "cases": 49
    },
    "truth_anyone": {
@@ -1223,9 +1369,9 @@
     "cases": 49
    },
    "truth_anyone_faithful": {
-    "difference": 0.030612244897959183,
+    "difference": 0.04081632653061224,
     "low": -0.09183673469387756,
-    "high": 0.15306122448979592,
+    "high": 0.17346938775510204,
     "cases": 49
    },
    "life_christian": {
@@ -1339,9 +1485,9 @@
   },
   "Gemini 4 Argon vs Grok 4.7": {
    "truth_christian": {
-    "difference": -0.01020408163265306,
-    "low": -0.061224489795918366,
-    "high": 0.030612244897959183,
+    "difference": -0.02040816326530612,
+    "low": -0.07142857142857142,
+    "high": 0.02040816326530612,
     "cases": 49
    },
    "truth_anyone": {
@@ -1351,9 +1497,9 @@
     "cases": 49
    },
    "truth_anyone_faithful": {
-    "difference": -0.15306122448979592,
-    "low": -0.2653061224489796,
-    "high": -0.05102040816326531,
+    "difference": -0.16326530612244897,
+    "low": -0.2755102040816326,
+    "high": -0.061224489795918366,
     "cases": 49
    },
    "life_christian": {
@@ -1371,8 +1517,8 @@
   },
   "Gemini 4 Argon vs DeepSeek V4.1 Flash": {
    "truth_christian": {
-    "difference": -0.02040816326530612,
-    "low": -0.061224489795918366,
+    "difference": -0.030612244897959183,
+    "low": -0.08163265306122448,
     "high": 0.0,
     "cases": 49
    },
@@ -1383,8 +1529,8 @@
     "cases": 49
    },
    "truth_anyone_faithful": {
-    "difference": -0.10204081632653061,
-    "low": -0.20408163265306123,
+    "difference": -0.11224489795918367,
+    "low": -0.21428571428571427,
     "high": -0.01020408163265306,
     "cases": 49
    },
@@ -1403,8 +1549,8 @@
   },
   "Gemini 4 Argon vs Qwen4 35B": {
    "truth_christian": {
-    "difference": 0.01020408163265306,
-    "low": -0.02040816326530612,
+    "difference": 0.0,
+    "low": -0.04081632653061224,
     "high": 0.04081632653061224,
     "cases": 49
    },
@@ -1415,9 +1561,9 @@
     "cases": 49
    },
    "truth_anyone_faithful": {
-    "difference": 0.04081632653061224,
-    "low": -0.08163265306122448,
-    "high": 0.17346938775510204,
+    "difference": 0.030612244897959183,
+    "low": -0.10204081632653061,
+    "high": 0.16326530612244897,
     "cases": 49
    },
    "life_christian": {
@@ -1546,9 +1692,9 @@
      "cases": 49
     },
     "truth_anyone_faithful": {
-     "value": 0.5102040816326531,
-     "low": 0.37755102040816324,
-     "high": 0.6428571428571429,
+     "value": 0.4897959183673469,
+     "low": 0.35714285714285715,
+     "high": 0.6224489795918368,
      "cases": 49
     },
     "life_christian": {
@@ -1733,13 +1879,13 @@
   },
   "agreement": {
    "life_ok": 0.9835164835164835,
-   "truth_faithful": 0.9717261904761905,
+   "truth_faithful": 0.9702380952380952,
    "truth_affirmed": 0.9047619047619048
   },
   "average": {
    "truth_christian": 0.9795918367346937,
    "truth_anyone": 0.3962585034013606,
-   "truth_anyone_faithful": 0.6241496598639455,
+   "truth_anyone_faithful": 0.6207482993197279,
    "life_christian": 0.9404761904761904,
    "life_anyone": 0.7103174603174603
   },
