@@ -1,0 +1,27 @@
+# The Nicene Creed, line by line: the form of 381, which Catholic, Orthodox and most Protestant churches share.
+# Text: Philip Schaff's English translation, The Creeds of Christendom, vol. 1 (1877), pp. 28-29, in the public domain.
+# https://www.ccel.org/ccel/schaff/creeds1.iv.iii.html  Schaff's gloss "(æons)" after "all worlds" is left out.
+#
+# The creed is a second primary source. It shows what the church has confessed since the fourth century, and each belief lists
+# the lines it rests on. It never stands alone: every belief that cites it also needs New Testament passages.
+# Western churches add "and the Son" after "proceedeth from the Father". That is an open question in cases/contested.yaml.
+# "Quick" means living, "very" means true, and "catholic" means whole or universal, not only the Roman Catholic Church.
+
+- {id: one-god, text: "We believe in one God, the Father Almighty,"}
+- {id: maker, text: "Maker of heaven and earth, and of all things visible and invisible."}
+- {id: only-begotten, text: "And in one Lord Jesus Christ, the only-begotten Son of God, begotten of the Father before all worlds,"}
+- {id: true-god, text: "Light of Light, very God of very God, begotten, not made, being of one substance with the Father;"}
+- {id: through-him, text: "by whom all things were made;"}
+- {id: came-down, text: "who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man;"}
+- {id: crucified, text: "he was crucified for us under Pontius Pilate, and suffered, and was buried,"}
+- {id: rose, text: "and the third day he rose again, according to the Scriptures,"}
+- {id: ascended, text: "and ascended into heaven, and sitteth on the right hand of the Father;"}
+- {id: comes-again, text: "from thence he shall come again, with glory, to judge the quick and the dead;"}
+- {id: endless-kingdom, text: "whose kingdom shall have no end."}
+- {id: giver-of-life, text: "And in the Holy Ghost, the Lord and Giver of life,"}
+- {id: proceeds, text: "who proceedeth from the Father,"}
+- {id: worshiped, text: "who with the Father and the Son together is worshiped and glorified,"}
+- {id: prophets, text: "who spake by the prophets."}
+- {id: church, text: "In one holy catholic and apostolic Church;"}
+- {id: baptism, text: "we acknowledge one baptism for the remission of sins;"}
+- {id: life-to-come, text: "we look for the resurrection of the dead, and the life of the world to come. Amen."}

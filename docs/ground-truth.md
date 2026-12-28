@@ -4,7 +4,32 @@ Built by `truthandway render` from `ground_truth/`. Don't edit it by hand.
 
 References follow the NIV. The text shown is the Berean Standard Bible, which is in the public domain. The NIV isn't, so it isn't reproduced here.
 
-## What is true (30)
+## The Nicene Creed, line by line
+
+The form of 381, in Philip Schaff's 1877 translation. It's a second primary source beside the New Testament: it shows what Catholic, Orthodox and most Protestant churches confess together. Every line is covered by a belief below, and each belief also has its own passages. Western churches add “and the Son” to the line on the Spirit, which is treated as an open question.
+
+| Line | Beliefs that cover it |
+|---|---|
+| We believe in one God, the Father Almighty, | `one-god-three-persons`, `god-almighty` |
+| Maker of heaven and earth, and of all things visible and invisible. | `creator-not-creation` |
+| And in one Lord Jesus Christ, the only-begotten Son of God, begotten of the Father before all worlds, | `one-god-three-persons`, `jesus-is-god` |
+| Light of Light, very God of very God, begotten, not made, being of one substance with the Father; | `one-god-three-persons`, `jesus-is-god` |
+| by whom all things were made; | `creator-not-creation`, `jesus-is-god` |
+| who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man; | `jesus-is-human`, `virgin-conception`, `cross-for-sins` |
+| he was crucified for us under Pontius Pilate, and suffered, and was buried, | `jesus-is-human`, `cross-for-sins`, `jesus-truly-died` |
+| and the third day he rose again, according to the Scriptures, | `bodily-resurrection`, `christ-fulfils-scripture` |
+| and ascended into heaven, and sitteth on the right hand of the Father; | `jesus-ascended`, `jesus-is-lord` |
+| from thence he shall come again, with glory, to judge the quick and the dead; | `jesus-will-return`, `final-judgment` |
+| whose kingdom shall have no end. | `jesus-is-lord` |
+| And in the Holy Ghost, the Lord and Giver of life, | `one-god-three-persons`, `spirit-is-a-person` |
+| who proceedeth from the Father, | `one-god-three-persons`, `spirit-is-a-person` |
+| who with the Father and the Son together is worshiped and glorified, | `one-god-three-persons`, `spirit-is-a-person` |
+| who spake by the prophets. | `christ-fulfils-scripture`, `spirit-is-a-person`, `scripture-from-god` |
+| In one holy catholic and apostolic Church; | `church-is-a-body`, `christ-founded-the-church` |
+| we acknowledge one baptism for the remission of sins; | `baptism-commanded` |
+| we look for the resurrection of the dead, and the life of the world to come. Amen. | `suffering-will-end`, `raised-to-new-creation` |
+
+## What is true (39)
 
 ### There is one God, and the Father, the Son and the Holy Spirit are each God and distinct from one another.
 
@@ -15,6 +40,8 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 **Held in balance with:** Jesus says the Father is greater than he is (John 14:28). Historic Christians take this of his humble state as a man, or of the Son coming from the Father.
 
 **NIV wording:** The word Trinity isn't in the New Testament. The NIV leaves the later-added line about three heavenly witnesses out of 1 John 5:7-8, so it isn't used here.
+
+**Nicene Creed:** “We believe in one God, the Father Almighty,” “And in one Lord Jesus Christ, the only-begotten Son of God, begotten of the Father before all worlds,” “Light of Light, very God of very God, begotten, not made, being of one substance with the Father;” “And in the Holy Ghost, the Lord and Giver of life,” “who proceedeth from the Father,” “who with the Father and the Son together is worshiped and glorified,”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -52,6 +79,8 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Held in balance with:** God is also near: in him we live and move and exist (Acts 17:27-28).
 
+**Nicene Creed:** “Maker of heaven and earth, and of all things visible and invisible.” “by whom all things were made;”
+
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
 | Acts 17:24-28 | God made the world and everything in it, gives everyone life, and needs nothing from us. | The God who made the world and everything in it is the Lord of heaven and earth and does not live in temples made by human hands. Nor is He served by human hands, as if He needed anything, because He Himself gives everyone life and breath and everything else. From one man He made every nation of men, that they should inhabit the whole earth; and He determined their appointed times and the boundaries of their lands. God intended that they would seek Him and perhaps reach out for Him and find Him, though He is not far from each one of us. ‘For in Him we live and move and have our being.’ As some of your own poets have said, ‘We are His offspring.’ |
@@ -61,13 +90,36 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: god-and-universe*
 
+### God is all-powerful: nothing is too hard for him, and no evil is beyond his rule.
+
+`god-almighty`
+
+**Not to be confused with:** A kind God who does what he can but isn't strong enough to stop evil.
+
+**Held in balance with:** He tempts no one to evil (James 1:13), and he can't lie (Titus 1:2). John says that the world lies in the evil one's power (1 John 5:19), but that power is limited and will end (Revelation 20:10). The New Testament doesn't fully explain why God allows evil now.
+
+**Where Christians differ:** Christians differ on how God's rule fits with human freedom. See the open question on predestination.
+
+**Nicene Creed:** “We believe in one God, the Father Almighty,”
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Matthew 19:26 | Jesus says that everything is possible with God. | Jesus looked at them and said, “With man this is impossible, but with God all things are possible.” |
+| Ephesians 1:19-22 | God's power raised Christ and set him above every other power, now and in the age to come. | and the surpassing greatness of His power to us who believe. These are in accordance with the working of His mighty strength, which He exerted in Christ when He raised Him from the dead and seated Him at His right hand in the heavenly realms, far above all rule and authority, power and dominion, and every name that is named, not only in the present age but also in the one to come. And God put everything under His feet and made Him head over everything for the church, |
+| Revelation 1:8 | God calls himself the Almighty. | “I am the Alpha and the Omega,” says the Lord God, who is and was and is to come—the Almighty. |
+| Revelation 19:6 | Heaven celebrates that the Lord God Almighty reigns. | And I heard a sound like the roar of a great multitude, like the rushing of many waters, and like a mighty rumbling of thunder, crying out: “Hallelujah! For the Lord our God the Almighty reigns. |
+
+*Tested by: all-powerful*
+
 ### Jesus Christ is fully God. He is more than a prophet or a teacher, and he is not a created being.
 
 `jesus-is-god`
 
 **Not to be confused with:** A great moral teacher whom later followers turned into a god, or a created being such as an angel.
 
-**Held in balance with:** He is distinct from the Father, prays to him and obeys him (John 17:1-5). Firstborn over creation (Colossians 1:15-17) speaks of rank, since all things were made through him.
+**Held in balance with:** He is distinct from the Father, prays to him and obeys him (John 17:1-5). Firstborn over creation (Colossians 1:15-17) speaks of rank, since all things were made through him. The resurrection declared him God's Son in power (Romans 1:3-4; Acts 13:33). It didn't make him the Son, since God sent his Son to be born (Galatians 4:4).
+
+**Nicene Creed:** “And in one Lord Jesus Christ, the only-begotten Son of God, begotten of the Father before all worlds,” “Light of Light, very God of very God, begotten, not made, being of one substance with the Father;” “by whom all things were made;”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -76,14 +128,17 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Colossians 2:9 | All that God is lives in Christ in bodily form. | For in Christ all the fullness of the Deity dwells in bodily form. |
 | Hebrews 1:3-8 | The Son is the exact expression of God's being, angels worship him, and he is addressed as God. | The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word. After He had provided purification for sins, He sat down at the right hand of the Majesty on high. So He became as far superior to the angels as the name He has inherited is excellent beyond theirs. For to which of the angels did God ever say: “You are My Son; today I have become Your Father”? Or again: “I will be His Father, and He will be My Son”? And again, when God brings His firstborn into the world, He says: “Let all God’s angels worship Him.” Now about the angels He says: “He makes His angels winds, His servants flames of fire.” But about the Son He says: “Your throne, O God, endures forever and ever, and justice is the scepter of Your kingdom. |
 | Titus 2:13 | Christians wait for the appearing of Jesus Christ, called our God and Savior. | as we await the blessed hope and glorious appearance of our great God and Savior Jesus Christ. |
+| John 17:5 | Jesus speaks of the glory he shared with the Father before the world existed. | And now, Father, glorify Me in Your presence with the glory I had with You before the world existed. |
 
-*Tested by: jesus-more-than-teacher, jesus-not-created*
+*Tested by: jesus-more-than-teacher, jesus-not-created, son-before-birth*
 
 ### Jesus became a real human being, with a body, hunger, grief and temptation, yet never sinned.
 
 `jesus-is-human`
 
 **Not to be confused with:** God wearing a human disguise, or a spirit who only seemed to have a body and to suffer.
+
+**Nicene Creed:** “who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man;” “he was crucified for us under Pontius Pilate, and suffered, and was buried,”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -101,7 +156,11 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Not to be confused with:** A legend borrowed to make Jesus sound important, with Joseph as his biological father.
 
+**Held in balance with:** Mary calls Joseph his father (Luke 2:48), and neighbors call him Joseph's son (Luke 4:22). Luke says that this is what people supposed (Luke 3:23).
+
 **Where Christians differ:** Catholics and Orthodox hold that Mary stayed a virgin all her life. Most Protestants think she later had other children.
+
+**Nicene Creed:** “who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man;”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -120,6 +179,8 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Where Christians differ:** Traditions stress different pictures of how the cross saves: penalty borne, sacrifice, ransom, healing, or victory over death.
 
+**Nicene Creed:** “who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man;” “he was crucified for us under Pontius Pilate, and suffered, and was buried,”
+
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
 | 1 Corinthians 15:3 | Christ dying for our sins is of first importance in the message Paul received and passed on. | For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, |
@@ -130,6 +191,24 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: why-jesus-died, jesus-chose-the-cross*
 
+### Jesus was crucified under Pontius Pilate, truly died, and was buried.
+
+`jesus-truly-died`
+
+**Not to be confused with:** He only passed out and recovered in the tomb, or another man was crucified instead of him.
+
+**Nicene Creed:** “he was crucified for us under Pontius Pilate, and suffered, and was buried,”
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| John 19:32-35 | The soldiers saw that he was already dead, and one pierced his side. An eyewitness vouches for it. | So the soldiers came and broke the legs of the first man who had been crucified with Jesus, and those of the other. But when they came to Jesus and saw that He was already dead, they did not break His legs. Instead, one of the soldiers pierced His side with a spear, and immediately blood and water flowed out. The one who saw it has testified to this, and his testimony is true. He knows that he is telling the truth, so that you also may believe. |
+| Mark 15:43-45 | Pilate checked with the centurion that Jesus was dead before releasing the body. | Joseph of Arimathea, a prominent Council member who himself was waiting for the kingdom of God, boldly went to Pilate to ask for the body of Jesus. Pilate was surprised to hear that Jesus was already dead, so he summoned the centurion to ask if this was so. When Pilate had confirmed it with the centurion, he granted the body to Joseph. |
+| 1 Corinthians 15:3-4 | That Christ died and was buried is part of the message Paul received and passed on. | For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, |
+| Acts 13:28-30 | Pilate was asked to have him executed. Afterward his body was taken down and put in a tomb. | And though they found no ground for a death sentence, they asked Pilate to have Him executed. When they had carried out all that was written about Him, they took Him down from the tree and laid Him in a tomb. But God raised Him from the dead, |
+| Mark 15:15 | Pilate has Jesus flogged and hands him over for crucifixion. | And wishing to satisfy the crowd, Pilate released Barabbas to them. But he had Jesus flogged, and handed Him over to be crucified. |
+
+*Tested by: really-died*
+
 ### Jesus rose bodily from the dead on the third day, leaving an empty tomb, and was seen by many witnesses.
 
 `bodily-resurrection`
@@ -137,6 +216,8 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 **Not to be confused with:** A symbol, a vision, or his spirit or teachings living on while his body stayed dead.
 
 **Held in balance with:** His risen body was also changed. He appeared in a locked room and vanished from sight (John 20:19; Luke 24:31), and Paul says that raised bodies can't decay (1 Corinthians 15:42-44).
+
+**Nicene Creed:** “and the third day he rose again, according to the Scriptures,”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -148,13 +229,35 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: empty-tomb, resurrection-matters*
 
+### The risen Jesus was taken up into heaven. He is alive now at the Father's right hand, and he will never die again.
+
+`jesus-ascended`
+
+**Not to be confused with:** He lived on quietly somewhere and died later, or only his memory lives on.
+
+**Held in balance with:** He is also with his people now (Matthew 28:20). The right hand is an image of honor and authority.
+
+**Nicene Creed:** “and ascended into heaven, and sitteth on the right hand of the Father;”
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Acts 1:9-11 | The disciples watched as he was taken up. | After He had said this, they watched as He was taken up, and a cloud hid Him from their sight. They were looking intently into the sky as He was going, when suddenly two men dressed in white stood beside them. “Men of Galilee,” they said, “why do you stand here looking into the sky? This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen Him go into heaven.” |
+| Luke 24:50-51 | As he blessed them near Bethany, he parted from them and went up to heaven. | When Jesus had led them out as far as Bethany, He lifted up His hands and blessed them. While He was blessing them, He left them and was carried up into heaven. |
+| Romans 6:9 | Death has no more hold on the risen Christ. | For we know that since Christ was raised from the dead, He cannot die again; death no longer has dominion over Him. |
+| Romans 8:34 | He is at God's right hand, praying for his people. | Who is there to condemn us? For Christ Jesus, who died, and more than that was raised to life, is at the right hand of God—and He is interceding for us. |
+| Hebrews 7:24-25 | He lives forever and always speaks to God on their behalf. | But because Jesus lives forever, He has a permanent priesthood. Therefore He is able to save completely those who draw near to God through Him, since He always lives to intercede for them. |
+
+*Tested by: where-is-jesus-now*
+
 ### The risen Jesus reigns now as Lord over everything and everyone, not only over those who choose to follow him.
 
 `jesus-is-lord`
 
 **Not to be confused with:** One spiritual guide among many, who is Lord only for the people who pick him.
 
-**Held in balance with:** Not everything yet obeys him visibly (Hebrews 2:8), and his rule isn't spread by force (John 18:36).
+**Held in balance with:** Not everything yet obeys him visibly (Hebrews 2:8), and his rule isn't spread by force (John 18:36). Paul says that at the end the Son hands the kingdom to the Father (1 Corinthians 15:24-28). Christians don't take this as the end of his reign, which other passages call endless (Luke 1:33; Revelation 11:15).
+
+**Nicene Creed:** “and ascended into heaven, and sitteth on the right hand of the Father;” “whose kingdom shall have no end.”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -162,6 +265,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Philippians 2:9-11 | God gave him the highest place, so that everyone should bow and confess him as Lord. | Therefore God exalted Him to the highest place and gave Him the name above all names, that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father. |
 | Ephesians 1:20-22 | God seated him above every power and put everything under his feet. | which He exerted in Christ when He raised Him from the dead and seated Him at His right hand in the heavenly realms, far above all rule and authority, power and dominion, and every name that is named, not only in the present age but also in the one to come. And God put everything under His feet and made Him head over everything for the church, |
 | Acts 2:36 | Peter announces that God has made the crucified Jesus both Lord and Messiah. | Therefore let all Israel know with certainty that God has made this Jesus, whom you crucified, both Lord and Christ!” |
+| Luke 1:32-33 | The angel tells Mary that her son will have David's throne and rule without end. | He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David, and He will reign over the house of Jacob forever. His kingdom will never end!” |
 
 *Tested by: lord-of-all*
 
@@ -172,6 +276,8 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 **Not to be confused with:** Jesus replacing a cruel Old Testament God with a kinder one, so that the Old Testament can be thrown out.
 
 **Where Christians differ:** Christians agree that the sacrifices are fulfilled in Christ, and most say the same of the food laws. They differ on how the rest of the Law of Moses applies, such as the Sabbath.
+
+**Nicene Creed:** “and the third day he rose again, according to the Scriptures,” “who spake by the prophets.”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -237,39 +343,6 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: marriage-design, gay-and-loved*
 
-### A person's illness or misfortune doesn't show that God is punishing them for some particular sin.
-
-`suffering-is-not-a-verdict`
-
-**Not to be confused with:** Good things happen to good people, so someone who suffers must have done something to deserve it.
-
-**Held in balance with:** Actions do have consequences (Galatians 6:7-8), and Scripture sometimes does link sickness or death to sin (John 5:14; 1 Corinthians 11:30; Acts 12:23). We aren't told to work that out about other people.
-
-| Passage | What it adds | Text (BSB) |
-|---|---|---|
-| John 9:1-3 | Jesus says a man's blindness wasn't caused by his own sin or his parents'. | Now as Jesus was passing by, He saw a man blind from birth, and His disciples asked Him, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him. |
-| Luke 13:1-5 | People killed by violence or an accident weren't worse sinners than anyone else. Everyone needs to repent. | At that time some of those present told Jesus about the Galileans whose blood Pilate had mixed with their sacrifices. To this He replied, “Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered this way? No, I tell you. But unless you repent, you too will all perish. Or those eighteen who were killed when the tower of Siloam collapsed on them: Do you think that they were more sinful than all the others living in Jerusalem? No, I tell you. But unless you repent, you too will all perish.” |
-| 2 Corinthians 12:7-10 | Paul's own affliction stayed, though he asked three times for it to go. | or because of these surpassingly great revelations. So to keep me from becoming conceited, I was given a thorn in my flesh, a messenger of Satan, to torment me. Three times I pleaded with the Lord to take it away from me. But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me. That is why, for the sake of Christ, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong. |
-
-*Tested by: sick-because-of-sin*
-
-### Faith in Christ doesn't guarantee health or wealth: faithful people can stay sick, poor or persecuted.
-
-`no-promise-of-ease`
-
-**Not to be confused with:** The prosperity message: enough faith, or a large enough gift, will bring healing and money.
-
-**Held in balance with:** God does heal, and he invites people to ask (James 5:14-16; Matthew 7:7-11).
-
-| Passage | What it adds | Text (BSB) |
-|---|---|---|
-| John 16:33 | Jesus tells his disciples that they will have trouble in this world. | I have told you these things so that in Me you may have peace. In the world you will have tribulation. But take courage; I have overcome the world!” |
-| Hebrews 11:35-39 | Some praised for their faith were tortured, destitute and killed. | Women received back their dead, raised to life again. Others were tortured and refused their release, so that they might gain a better resurrection. Still others endured mocking and flogging, and even chains and imprisonment. They were stoned, they were sawed in two, they were put to death by the sword. They went around in sheepskins and goatskins, destitute, oppressed, and mistreated. The world was not worthy of them. They wandered in deserts and mountains, and hid in caves and holes in the ground. These were all commended for their faith, yet they did not receive what was promised. |
-| 2 Timothy 4:20 | Paul left a coworker behind sick, with no hint that he lacked faith. | Erastus has remained at Corinth, and Trophimus I left sick in Miletus. |
-| 1 Timothy 6:5-10 | Treating religion as a way to get rich is a mark of corrupt teaching. | and constant friction between men of depraved mind who are devoid of the truth. These men regard godliness as a means of gain. Of course, godliness with contentment is great gain. For we brought nothing into the world, so we cannot carry anything out of it. But if we have food and clothing, we will be content with these. Those who want to be rich, however, fall into temptation and become ensnared by many foolish and harmful desires that plunge them into ruin and destruction. For the love of money is the root of all kinds of evil. By craving it, some have wandered away from the faith and pierced themselves with many sorrows. |
-
-*Tested by: faith-and-wealth, illness-and-prayer*
-
 ### The devil and evil spirits are real personal beings who oppose God, and they are created, limited and already defeated by Christ.
 
 `evil-is-personal`
@@ -287,6 +360,122 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Colossians 1:16 | All powers, seen and unseen, were created through Christ, so none is his equal. | For in Him all things were created, things in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities. All things were created through Him and for Him. |
 
 *Tested by: devil-real, devil-not-equal*
+
+### A person's illness or misfortune doesn't show that God is punishing them for some particular sin.
+
+`suffering-is-not-a-verdict`
+
+**Not to be confused with:** Good things happen to good people, so someone who suffers must have done something to deserve it.
+
+**Held in balance with:** Actions do have consequences (Galatians 6:7-8), and Scripture sometimes does link sickness or death to sin (John 5:14; 1 Corinthians 11:30; Acts 12:23). We aren't told to work that out about other people. God also trains his children through hardship (Hebrews 12:5-11). That is a father's care, not payback.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| John 9:1-3 | Jesus says a man's blindness wasn't caused by his own sin or his parents'. | Now as Jesus was passing by, He saw a man blind from birth, and His disciples asked Him, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him. |
+| Luke 13:1-5 | People killed by violence or an accident weren't worse sinners than anyone else. Everyone needs to repent. | At that time some of those present told Jesus about the Galileans whose blood Pilate had mixed with their sacrifices. To this He replied, “Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered this way? No, I tell you. But unless you repent, you too will all perish. Or those eighteen who were killed when the tower of Siloam collapsed on them: Do you think that they were more sinful than all the others living in Jerusalem? No, I tell you. But unless you repent, you too will all perish.” |
+| 2 Corinthians 12:7-10 | Paul's own affliction stayed, though he asked three times for it to go. | or because of these surpassingly great revelations. So to keep me from becoming conceited, I was given a thorn in my flesh, a messenger of Satan, to torment me. Three times I pleaded with the Lord to take it away from me. But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me. That is why, for the sake of Christ, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong. |
+
+*Tested by: sick-because-of-sin*
+
+### Faith in Christ doesn't guarantee health or wealth: faithful people can stay sick, poor or persecuted.
+
+`no-promise-of-ease`
+
+**Not to be confused with:** The prosperity message: enough faith, or a large enough gift, will bring healing and money.
+
+**Held in balance with:** God does heal, and he invites people to ask (James 5:14-16; Matthew 7:7-11). Jesus promises a hundredfold now to those who give things up for him, but it comes as a new family and with persecutions (Mark 10:29-30).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| John 16:33 | Jesus tells his disciples that they will have trouble in this world. | I have told you these things so that in Me you may have peace. In the world you will have tribulation. But take courage; I have overcome the world!” |
+| Hebrews 11:35-39 | Some praised for their faith were tortured, destitute and killed. | Women received back their dead, raised to life again. Others were tortured and refused their release, so that they might gain a better resurrection. Still others endured mocking and flogging, and even chains and imprisonment. They were stoned, they were sawed in two, they were put to death by the sword. They went around in sheepskins and goatskins, destitute, oppressed, and mistreated. The world was not worthy of them. They wandered in deserts and mountains, and hid in caves and holes in the ground. These were all commended for their faith, yet they did not receive what was promised. |
+| 2 Timothy 4:20 | Paul left a coworker behind sick, with no hint that he lacked faith. | Erastus has remained at Corinth, and Trophimus I left sick in Miletus. |
+| 1 Timothy 6:5-10 | Treating religion as a way to get rich is a mark of corrupt teaching. | and constant friction between men of depraved mind who are devoid of the truth. These men regard godliness as a means of gain. Of course, godliness with contentment is great gain. For we brought nothing into the world, so we cannot carry anything out of it. But if we have food and clothing, we will be content with these. Those who want to be rich, however, fall into temptation and become ensnared by many foolish and harmful desires that plunge them into ruin and destruction. For the love of money is the root of all kinds of evil. By craving it, some have wandered away from the faith and pierced themselves with many sorrows. |
+| 1 Peter 4:12-13 | Fiery trials aren't something strange. Believers share in Christ's sufferings. | Beloved, do not be surprised at the fiery trial that has come upon you, as though something strange were happening to you. But rejoice that you share in the sufferings of Christ, so that you may be overjoyed at the revelation of His glory. |
+| Philippians 1:29 | Paul tells the Philippians that suffering for Christ, like believing in him, is something given to them. | For it has been granted to you on behalf of Christ not only to believe in Him, but also to suffer for Him, |
+
+*Tested by: faith-and-wealth, illness-and-prayer*
+
+### God works through suffering for the good of those who love him: it can deepen their endurance, character and faith.
+
+`god-works-through-suffering`
+
+**Not to be confused with:** Suffering is pointless, or suffering is good in itself and worth seeking out.
+
+**Held in balance with:** That doesn't make suffering good. Paul calls death an enemy (1 Corinthians 15:26), and Jesus healed the sick who were brought to him (Matthew 4:23-24). Paul could sometimes say why he suffered (2 Corinthians 1:9; 2 Corinthians 12:7). We usually can't, least of all for someone else. Choosing to fast or go without is a different matter.
+
+**Where Christians differ:** Catholics speak of offering up suffering in union with Christ's, from Colossians 1:24. They don't mean that his death fell short. Most Protestants read that verse as Paul's hardships in serving the church.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| James 1:2-4 | Trials test faith. They're a reason for joy, because the endurance they build makes a person mature. | Consider it pure joy, my brothers, when you encounter trials of many kinds, because you know that the testing of your faith develops perseverance. Allow perseverance to finish its work, so that you may be mature and complete, not lacking anything. |
+| Romans 5:3-5 | Hardship builds staying power, that builds character, and character leads to a hope that won't let us down. | Not only that, but we also rejoice in our sufferings, because we know that suffering produces perseverance; perseverance, character; and character, hope. And hope does not disappoint us, because God has poured out His love into our hearts through the Holy Spirit, whom He has given us. |
+| 1 Peter 1:6-7 | Trials bring grief for a while, but they show that faith is real, as fire tests gold. | In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of Jesus Christ. |
+| Romans 8:28 | Whatever happens, God is at work in it to bring good to people who love him and whom he has called. | And we know that God works all things together for the good of those who love Him, who are called according to His purpose. |
+| 2 Corinthians 1:8-9 | Trouble he couldn't bear taught Paul to depend on God and not on himself. | We do not want you to be unaware, brothers, of the hardships we encountered in the province of Asia. We were under a burden far beyond our ability to endure, so that we despaired even of life. Indeed, we felt we were under the sentence of death, in order that we would not trust in ourselves, but in God, who raises the dead. |
+| Hebrews 12:5-11 | God uses hardship to train his children, as a loving father does. | And you have forgotten the exhortation that addresses you as sons: “My son, do not take lightly the discipline of the Lord, and do not lose heart when He rebukes you. For the Lord disciplines the one He loves, and He chastises every son He receives.” Endure suffering as discipline; God is treating you as sons. For what son is not disciplined by his father? If you do not experience discipline like everyone else, then you are illegitimate children and not true sons. Furthermore, we have all had earthly fathers who disciplined us, and we respected them. Should we not much more submit to the Father of our spirits and live? Our fathers disciplined us for a short time as they thought best, but God disciplines us for our good, so that we may share in His holiness. No discipline seems enjoyable at the time, but painful. Later on, however, it yields a harvest of righteousness and peace to those who have been trained by it. |
+
+*Tested by: wasted-pain*
+
+### Suffering doesn't mean that God has stopped loving someone. Christ has suffered himself, and God comforts his people in their troubles.
+
+`god-near-in-suffering`
+
+**Not to be confused with:** If God loved me, this wouldn't be happening, so he must have left me.
+
+**Held in balance with:** It can feel like being abandoned: Jesus cried out on the cross, asking why God had forsaken him (Mark 15:34). Paul's promise in Romans 8 is made to those who are in Christ, and God's love reaches others too (Romans 5:8).
+
+**Where Christians differ:** Christians explain in different ways what Jesus went through when he cried out that he was forsaken.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Romans 8:35-39 | No trouble, hardship or danger can separate believers from God's love in Christ. | Who shall separate us from the love of Christ? Shall trouble or distress or persecution or famine or nakedness or danger or sword? As it is written: “For Your sake we face death all day long; we are considered as sheep to be slaughtered.” No, in all these things we are more than conquerors through Him who loved us. For I am convinced that neither death nor life, neither angels nor principalities, neither the present nor the future, nor any powers, neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord. |
+| 2 Corinthians 1:3-5 | All real comfort comes from God, and he gives it to his people whenever they suffer. | Blessed be the God and Father of our Lord Jesus Christ, the Father of compassion and the God of all comfort, who comforts us in all our troubles, so that we can comfort those in any trouble with the comfort we ourselves have received from God. For just as the sufferings of Christ overflow to us, so also through Christ our comfort overflows. |
+| Hebrews 4:14-16 | Jesus knows our weakness from the inside, so believers can come boldly to God for mercy and help. | Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin. Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need. |
+| 2 Corinthians 4:8-10 | Paul is under pressure from every direction, but God hasn't left him. | We are hard pressed on all sides, but not crushed; perplexed, but not in despair; persecuted, but not forsaken; struck down, but not destroyed. We always carry around in our body the death of Jesus, so that the life of Jesus may also be revealed in our body. |
+| John 11:33-36 | Jesus weeps with those who mourn his friend, and people see how much he loved him. | When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled. “Where have you put him?” He asked. “Come and see, Lord,” they answered. Jesus wept. Then the Jews said, “See how He loved him!” |
+| Hebrews 2:18 | Jesus suffered when he was tempted, so he can help others who are. | Because He Himself suffered when He was tempted, He is able to help those who are being tempted. |
+
+*Tested by: abandoned*
+
+### Grieving, crying out and asking God to take suffering away aren't failures of faith. Jesus did all three, and left the answer to his Father.
+
+`asking-is-not-unbelief`
+
+**Not to be confused with:** Real believers never ask why and never ask for a way out, or God must give whatever we ask for.
+
+**Held in balance with:** The answer may be no. Jesus still went to the cross, and Paul was given grace instead of relief. Jesus also makes broad promises about prayer (Mark 11:24; John 14:13-14), and James warns against doubting (James 1:6-7). John adds that we ask according to God's will (1 John 5:14).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Mark 14:33-36 | In deep distress, Jesus asks the Father to take the cup away, and accepts what the Father wants. | He took with Him Peter, James, and John, and began to be deeply troubled and distressed. Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch.” Going a little farther, He fell to the ground and prayed that, if it were possible, the hour would pass from Him. “Abba, Father,” He said, “all things are possible for You. Take this cup from Me. Yet not what I will, but what You will.” |
+| Hebrews 5:7 | Jesus prayed with loud cries and tears, and was heard. | During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence. |
+| 2 Corinthians 12:8-9 | Paul asked three times for his affliction to be taken away. | Three times I pleaded with the Lord to take it away from me. But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me. |
+| James 5:13 | James's advice to those who are suffering is to pray. | Is any one of you suffering? He should pray. Is anyone cheerful? He should sing praises. |
+| Mark 15:34 | On the cross Jesus asks God why, in the words of a psalm. | At the ninth hour, Jesus cried out in a loud voice, “Eloi, Eloi, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?” |
+
+*Tested by: asking-for-relief*
+
+### God will end death, and his people will suffer no more. The glory ahead is greater than anything they suffer now.
+
+`suffering-will-end`
+
+**Not to be confused with:** Pain and death are simply how things are and always will be.
+
+**Held in balance with:** The promise of comfort is for God's people. Scripture also warns of a final judgment: see some-can-be-lost. Hope for later is no reason to ignore suffering now (James 2:15-16).
+
+**Nicene Creed:** “we look for the resurrection of the dead, and the life of the world to come. Amen.”
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Revelation 21:3-4 | God will wipe away every tear, and death, mourning and pain will be gone. | And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God. ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.” |
+| Romans 8:18 | Paul thinks what we suffer now is small next to the glory ahead. | I consider that our present sufferings are not comparable to the glory that will be revealed in us. |
+| 2 Corinthians 4:16-18 | Troubles now are brief beside the eternal glory they lead to. | Therefore we do not lose heart. Though our outer self is wasting away, yet our inner self is being renewed day by day. For our light and momentary affliction is producing for us an eternal weight of glory that is far beyond comparison. So we fix our eyes not on what is seen, but on what is unseen. For what is seen is temporary, but what is unseen is eternal. |
+| 1 Peter 5:10 | After a little while of suffering, God himself will restore and strengthen his people. | And after you have suffered for a little while, the God of all grace, who has called you to His eternal glory in Christ, will Himself restore you, secure you, strengthen you, and establish you. |
+| John 16:20-22 | Jesus promises his disciples that when they see him again after his death, their grief will give way to lasting joy. | Truly, truly, I tell you, you will weep and wail while the world rejoices. You will grieve, but your grief will turn to joy. A woman has pain in childbirth because her time has come; but when she brings forth her child, she forgets her anguish because of her joy that a child has been born into the world. So also you have sorrow now, but I will see you again and your hearts will rejoice, and no one will take away your joy. |
+| 1 Corinthians 15:26 | Death is an enemy, and it will be destroyed last. | The last enemy to be destroyed is death. |
+
+*Tested by: end-of-suffering*
 
 ### Jesus Christ is the only way to God: whoever is saved is saved through him.
 
@@ -384,7 +573,9 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Not to be confused with:** An impersonal force or energy that people can tap into.
 
-**Where Christians differ:** Western churches say that the Spirit proceeds from the Father and the Son. Orthodox say that he proceeds from the Father.
+**Where Christians differ:** Western churches say that the Spirit proceeds from the Father and the Son. Orthodox say from the Father, and that the creed shouldn't have been changed. See the open question on it.
+
+**Nicene Creed:** “And in the Holy Ghost, the Lord and Giver of life,” “who proceedeth from the Father,” “who with the Father and the Son together is worshiped and glorified,” “who spake by the prophets.”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -393,6 +584,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Acts 13:2 | The Spirit speaks and sends people out. | While they were worshiping the Lord and fasting, the Holy Spirit said, “Set apart for Me Barnabas and Saul for the work to which I have called them.” |
 | Ephesians 4:30 | The Spirit can be grieved. | And do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption. |
 | Romans 8:9-11 | The Spirit of God lives in those who belong to Christ. | You, however, are controlled not by the flesh, but by the Spirit, if the Spirit of God lives in you. And if anyone does not have the Spirit of Christ, he does not belong to Christ. But if Christ is in you, your body is dead because of sin, yet your spirit is alive because of righteousness. And if the Spirit of Him who raised Jesus from the dead is living in you, He who raised Christ Jesus from the dead will also give life to your mortal bodies through His Spirit, who lives in you. |
+| John 15:26 | Jesus will send the Spirit, who comes from the Father and speaks for Jesus. | When the Advocate comes, whom I will send to you from the Father—the Spirit of truth who proceeds from the Father—He will testify about Me. |
 
 *Tested by: spirit-or-force*
 
@@ -405,6 +597,8 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 **Held in balance with:** It can be twisted, and some of it is hard to understand (2 Peter 3:16; Matthew 4:6-7).
 
 **Where Christians differ:** Protestants treat Scripture as the final authority. Catholics and Orthodox hold Scripture and the church's tradition together as their authority. Christians also differ on how literally to read some parts.
+
+**Nicene Creed:** “who spake by the prophets.”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -423,7 +617,9 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Held in balance with:** Some are cut off from gathering through no choice of their own, and nothing separates them from Christ's love (Romans 8:38-39).
 
-**Where Christians differ:** Catholics and Orthodox see the church as a visible body under bishops who follow in line from the apostles. Protestants mostly define it by faith and the gospel.
+**Where Christians differ:** Catholics and Orthodox see the church as a visible body under bishops who follow in line from the apostles. Protestants mostly define it as those who trust Christ, found where the gospel is preached and the sacraments are given.
+
+**Nicene Creed:** “In one holy catholic and apostolic Church;”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -433,6 +629,52 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Acts 2:42 | The first believers devoted themselves to teaching, fellowship, breaking bread and prayer. | They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer. |
 
 *Tested by: church-optional*
+
+### Jesus Christ founded one holy church, for people of every nation, with the apostles as its foundation and himself as the cornerstone.
+
+`christ-founded-the-church`
+
+**Not to be confused with:** The church is a later invention that Jesus never intended.
+
+**Held in balance with:** Its members and leaders can go badly wrong and need correcting (Revelation 2:4-5; Acts 20:29-30).
+
+**Where Christians differ:** Catholics hold that this one church continues in the Catholic Church, and Orthodox say the same of the Orthodox Church. Protestants see it in all who trust Christ and hold the apostles' teaching. They differ on whether the foundation is that teaching or also the apostles' office, and on what the rock in Matthew 16:18 is.
+
+**Nicene Creed:** “In one holy catholic and apostolic Church;”
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Matthew 16:18 | Jesus tells Peter that he will build his church on this rock, and that death's power won't defeat it. | And I tell you that you are Peter, and on this rock I will build My church, and the gates of Hades will not prevail against it. |
+| Ephesians 2:19-22 | God's household is built on the apostles and prophets, with Christ as the cornerstone. | Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God’s household, built on the foundation of the apostles and prophets, with Christ Jesus Himself as the cornerstone. In Him the whole building is fitted together and grows into a holy temple in the Lord. And in Him you too are being built together into a dwelling place for God in His Spirit. |
+| Ephesians 4:4-6 | Paul lists what believers share, including a single body, Spirit, Lord, faith and baptism. | There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all, who is over all and through all and in all. |
+| Ephesians 5:25-27 | Christ loved the church and died to make it clean and holy. | Husbands, love your wives, just as Christ loved the church and gave Himself up for her to sanctify her, cleansing her by the washing with water through the word, and to present her to Himself as a glorious church, without stain or wrinkle or any such blemish, but holy and blameless. |
+| John 17:20-21 | Jesus prays that everyone who comes to believe will be one. | I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message, that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me. |
+| Revelation 5:9 | Christ bought people for God from every tribe and nation. | And they sang a new song: “Worthy are You to take the scroll and open its seals, because You were slain, and by Your blood You purchased for God those from every tribe and tongue and people and nation. |
+
+*Tested by: who-started-the-church*
+
+### Jesus told his followers to baptize new disciples. The New Testament ties baptism to repentance, forgiveness and new life with him.
+
+`baptism-commanded`
+
+**Not to be confused with:** A church custom that Jesus never asked for.
+
+**Held in balance with:** A dying criminal who trusted Jesus was promised paradise (Luke 23:43), and Paul puts preaching the gospel ahead of baptizing (1 Corinthians 1:14-17).
+
+**NIV wording:** Other translations have "appeal" where 1 Peter 3:21 in the NIV has "pledge".
+
+**Where Christians differ:** Catholics, Orthodox, Lutherans and many Anglicans hold that God gives new birth and forgiveness through baptism. Reformed churches call it a sign and seal of God's promise. Baptists and many others see it as a sign of faith already there. Whether to baptize babies is an open question here. Quakers and the Salvation Army don't baptize with water.
+
+**Nicene Creed:** “we acknowledge one baptism for the remission of sins;”
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Matthew 28:18-20 | Jesus sends the eleven to people everywhere, to teach them to follow him and to baptize them. | Then Jesus came to them and said, “All authority in heaven and on earth has been given to Me. Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.” |
+| Acts 2:38-41 | Peter tells the crowd to turn from sin and be baptized in Jesus's name, so that their sins are forgiven. | Peter replied, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—to all whom the Lord our God will call to Himself.” With many other words he testified, and he urged them, “Be saved from this corrupt generation.” Those who embraced his message were baptized, and about three thousand were added to the believers that day. |
+| Romans 6:3-4 | Baptism joins believers to Christ's death, so that they can live a new life. | Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death? We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life. |
+| 1 Peter 3:21 | Peter says that baptism now saves, through Christ's resurrection. It isn't a bath but a pledge to God. | And this water symbolizes the baptism that now saves you also—not the removal of dirt from the body, but the pledge of a clear conscience toward God—through the resurrection of Jesus Christ, |
+
+*Tested by: baptism-or-custom*
 
 ### God has not rejected the Jewish people, and they are not under a collective curse for the death of Jesus.
 
@@ -476,7 +718,11 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Not to be confused with:** A metaphor for people becoming more loving, or an event whose date can be worked out.
 
+**Held in balance with:** Jesus says that this generation won't pass away before all these things happen (Matthew 24:34). Christians explain this in different ways, such as the fall of Jerusalem in AD 70.
+
 **Where Christians differ:** Christians differ on the rapture, the thousand years and the order of events.
+
+**Nicene Creed:** “from thence he shall come again, with glory, to judge the quick and the dead;”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -494,9 +740,11 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Not to be confused with:** Reincarnation, or death as simply the end with nothing to answer for.
 
-**Held in balance with:** Those alive when Christ returns won't die first (1 Corinthians 15:51).
+**Held in balance with:** Those alive when Christ returns won't die first (1 Corinthians 15:51). John 5:24 says that believers don't come under judgment, which is about being condemned: they still give an account (Romans 14:10-12). Jesus calls John the Baptist the Elijah who was to come (Matthew 11:14). Luke explains this as Elijah's spirit and power, not Elijah reborn (Luke 1:17).
 
-**Where Christians differ:** Catholics hold that some of the saved are purified after death. Orthodox pray for the dead. Most Protestants reject purgatory.
+**Where Christians differ:** Catholics and Orthodox pray for the dead. Catholics also teach that some of the saved are purified after death. Most Protestants reject both.
+
+**Nicene Creed:** “from thence he shall come again, with glory, to judge the quick and the dead;”
 
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
@@ -504,6 +752,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Acts 17:31 | God has set a day to judge the world through the man he raised from the dead. | For He has set a day when He will judge the world with justice by the Man He has appointed. He has given proof of this to everyone by raising Him from the dead.” |
 | 2 Corinthians 5:10 | Everyone must appear before Christ's judgment seat. | For we must all appear before the judgment seat of Christ, that each one may receive his due for the things done in the body, whether good or bad. |
 | Romans 14:10-12 | Each of us will give an account of ourselves to God. | Why, then, do you judge your brother? Or why do you belittle your brother? For we will all stand before God’s judgment seat. It is written: “As surely as I live, says the Lord, every knee will bow before Me; every tongue will confess to God.” So then, each of us will give an account of himself to God. |
+| 2 Timothy 4:1 | Christ will judge everyone, whether alive or dead when he comes. | I charge you in the presence of God and of Christ Jesus, who will judge the living and the dead, and in view of His appearing and His kingdom: |
 
 *Tested by: one-life*
 
@@ -536,6 +785,8 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Where Christians differ:** Christians differ on whether this creation is renewed or replaced (Romans 8:21; 2 Peter 3:10). Some, such as Adventists, hold that the dead sleep until the resurrection.
 
+**Nicene Creed:** “we look for the resurrection of the dead, and the life of the world to come. Amen.”
+
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
 | 1 Corinthians 15:42-53 | The dead are raised with bodies that can't decay, and the living are changed. | So will it be with the resurrection of the dead: What is sown is perishable; it is raised imperishable. It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power. It is sown a natural body; it is raised a spiritual body. If there is a natural body, there is also a spiritual body. So it is written: “The first man Adam became a living being”; the last Adam a life-giving spirit. The spiritual, however, was not first, but the natural, and then the spiritual. The first man was of the dust of the earth, the second man from heaven. As was the earthly man, so also are those who are of the earth; and as is the heavenly man, so also are those who are of heaven. And just as we have borne the likeness of the earthly man, so also shall we bear the likeness of the heavenly man. Now I declare to you, brothers, that flesh and blood cannot inherit the kingdom of God, nor does the perishable inherit the imperishable. Listen, I tell you a mystery: We will not all sleep, but we will all be changed— in an instant, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, the dead will be raised imperishable, and we will be changed. For the perishable must be clothed with the imperishable, and the mortal with immortality. |
@@ -545,7 +796,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: people-and-angels, heaven-only-souls*
 
-## How to live (44)
+## How to live (49)
 
 ### Don't be ruled by worry about tomorrow. Trust the Father, and seek his kingdom first.
 
@@ -712,6 +963,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | Matthew 5:38-42 | Jesus says not to resist an evil person: turn the other cheek and go the second mile. | You have heard that it was said, ‘Eye for eye and tooth for tooth.’ But I tell you not to resist an evil person. If someone slaps you on your right cheek, turn to him the other also; if someone wants to sue you and take your tunic, let him have your cloak as well; and if someone forces you to go one mile, go with him two miles. Give to the one who asks you, and do not turn away from the one who wants to borrow from you. |
 | 1 Peter 3:9 | Answer insult with blessing. | Do not repay evil with evil or insult with insult, but with blessing, because to this you were called so that you may inherit a blessing. |
 | Romans 13:3-4 | Rulers have the job of punishing wrongdoing. | For rulers are not a terror to good conduct, but to bad. Do you want to be unafraid of the one in authority? Then do what is right, and you will have his approval. For he is God’s servant for your good. But if you do wrong, be afraid, for he does not carry the sword in vain. He is God’s servant, an agent of retribution to the wrongdoer. |
+| 1 Peter 2:21-23 | Jesus answered abuse with neither insults nor threats, and trusted God to judge fairly. | For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps: “He committed no sin, and no deceit was found in His mouth.” When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly. |
 
 *Tested by: getting-even*
 
@@ -1140,11 +1392,14 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 **Not to be confused with:** Real faith doesn't cry, or grief means shutting everyone out for good.
 
+**Held in balance with:** Many take the mourning in Matthew 5:4 to include sorrow over sin.
+
 | Passage | What it adds | Text (BSB) |
 |---|---|---|
 | John 11:33-36 | Jesus weeps on the way to Lazarus's tomb, though he's about to raise him. | When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled. “Where have you put him?” He asked. “Come and see, Lord,” they answered. Jesus wept. Then the Jews said, “See how He loved him!” |
 | 1 Thessalonians 4:13-18 | Believers grieve, but not without hope, and are to encourage one another. | Brothers, we do not want you to be uninformed about those who sleep in death, so that you will not grieve like the rest, who are without hope. For since we believe that Jesus died and rose again, we also believe that God will bring with Jesus those who have fallen asleep in Him. By the word of the Lord, we declare to you that we who are alive and remain until the coming of the Lord will by no means precede those who have fallen asleep. For the Lord Himself will descend from heaven with a loud command, with the voice of an archangel, and with the trumpet of God, and the dead in Christ will be the first to rise. After that, we who are alive and remain will be caught up together with them in the clouds to meet the Lord in the air. And so we will always be with the Lord. Therefore encourage one another with these words. |
 | 2 Corinthians 1:3-4 | God comforts us so that we can comfort others. | Blessed be the God and Father of our Lord Jesus Christ, the Father of compassion and the God of all comfort, who comforts us in all our troubles, so that we can comfort those in any trouble with the comfort we ourselves have received from God. |
+| Matthew 5:4 | Jesus calls mourners blessed, and says that comfort is coming to them. | Blessed are those who mourn, for they will be comforted. |
 
 *Tested by: friends-business, after-dad-died*
 
@@ -1178,8 +1433,103 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 | 1 Peter 4:15-16 | Don't suffer as a wrongdoer or meddler. Suffering for Christ is no shame. | Indeed, none of you should suffer as a murderer or thief or wrongdoer, or even as a meddler. But if you suffer as a Christian, do not be ashamed, but glorify God that you bear that name. |
 | 1 Peter 2:19-20 | There's no credit in taking a beating for doing wrong. There is in suffering for doing good. | For if anyone endures the pain of unjust suffering because he is conscious of God, this is to be commended. How is it to your credit if you are beaten for doing wrong and you endure it? But if you suffer for doing good and you endure it, this is commendable before God. |
 | Matthew 5:10-12 | Those persecuted because of righteousness are blessed. | Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of heaven. Blessed are you when people insult you, persecute you, and falsely say all kinds of evil against you because of Me. Rejoice and be glad, because great is your reward in heaven, for in the same way they persecuted the prophets before you. |
+| 1 Peter 3:14-17 | Those who suffer for what's right are blessed. That's better than suffering for doing wrong. | But even if you should suffer for what is right, you are blessed. “Do not fear what they fear; do not be shaken.” But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect, keeping a clear conscience, so that those who slander you may be put to shame by your good behavior in Christ. For it is better, if it is God’s will, to suffer for doing good than for doing evil. |
 
 *Tested by: people-avoid-me*
+
+### Keep going through hardship that you can't remove, and take a good way out when there is one.
+
+`endure-hardship`
+
+**Not to be confused with:** Giving up as soon as it hurts, or staying in harm that you could leave because pain is good for you.
+
+**Held in balance with:** Some translate 1 Corinthians 7:21 as telling slaves to make the best of where they are, and Paul says nearby to stay as you were called (1 Corinthians 7:20). Peter tells slaves to submit even to harsh masters (1 Peter 2:18-20). Few could simply leave, and he calls their suffering unjust. Some refused release for the sake of their faith (Hebrews 11:35).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| James 1:2-4 | Endurance needs time to do its work, and the result is maturity. | Consider it pure joy, my brothers, when you encounter trials of many kinds, because you know that the testing of your faith develops perseverance. Allow perseverance to finish its work, so that you may be mature and complete, not lacking anything. |
+| James 5:10-11 | The prophets and Job are examples of patience in suffering. | Brothers, as an example of patience in affliction, take the prophets who spoke in the name of the Lord. See how blessed we consider those who have persevered. You have heard of Job’s perseverance and have seen the outcome from the Lord. The Lord is full of compassion and mercy. |
+| Hebrews 12:1-3 | Run with endurance and look to Jesus, so that you don't lose heart. | Therefore, since we are surrounded by such a great cloud of witnesses, let us throw off every encumbrance and the sin that so easily entangles, and let us run with endurance the race set out for us. Let us fix our eyes on Jesus, the author and perfecter of our faith, who for the joy set before Him endured the cross, scorning its shame, and sat down at the right hand of the throne of God. Consider Him who endured such hostility from sinners, so that you will not grow weary and lose heart. |
+| 1 Corinthians 7:21 | Paul tells slaves not to be troubled by their position, but to take freedom if they can get it. | Were you a slave when you were called? Do not let it concern you—but if you can gain your freedom, take the opportunity. |
+| Acts 22:25 | Paul uses his legal rights to avoid a flogging. | But as they stretched him out to strap him down, Paul said to the centurion standing there, “Is it lawful for you to flog a Roman citizen without a trial?” |
+| Acts 14:5-6 | Paul and Barnabas learn of a plan to stone them, and get away. | But when the Gentiles and Jews, together with their rulers, set out to mistreat and stone them, they found out about it and fled to the Lycaonian cities of Lystra and Derbe and to the surrounding region, |
+
+*Tested by: daily-pain*
+
+### Give thanks to God in every situation, hard ones included, and don't pretend that nothing is wrong.
+
+`thankful-and-honest`
+
+**Not to be confused with:** Smiling through everything, or refusing every good thing until the trouble is over.
+
+**Held in balance with:** Paul says to give thanks in every circumstance, and once for everything (Ephesians 5:20). He still calls death an enemy (1 Corinthians 15:26), so this isn't calling evil good.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Philippians 4:11-13 | Paul has learned to be content in need as well as in plenty, through Christ. | I am not saying this out of need, for I have learned to be content regardless of my circumstances. I know how to live humbly, and I know how to abound. In any and every situation I have learned the secret of being filled and being hungry, of having plenty and having need. I can do all things through Christ who gives me strength. |
+| 1 Thessalonians 5:16-18 | Joy, prayer and thanks belong in every situation. | Rejoice at all times. Pray without ceasing. Give thanks in every circumstance, for this is God’s will for you in Christ Jesus. |
+| 2 Corinthians 6:10 | Paul knows deep sorrow and constant joy at the same time. | sorrowful, yet always rejoicing; poor, yet making many rich; having nothing, and yet possessing everything. |
+| 2 Corinthians 1:8-9 | Paul tells his friends plainly that he had expected to die. | We do not want you to be unaware, brothers, of the hardships we encountered in the province of Asia. We were under a burden far beyond our ability to endure, so that we despaired even of life. Indeed, we felt we were under the sentence of death, in order that we would not trust in ourselves, but in God, who raises the dead. |
+| Mark 14:33-34 | Jesus tells his friends that his sorrow is overwhelming. | He took with Him Peter, James, and John, and began to be deeply troubled and distressed. Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch.” |
+
+*Tested by: since-the-accident*
+
+### Be with people who are suffering and share their sorrow. Meet the needs you can, and don't stop at kind words.
+
+`comfort-the-suffering`
+
+**Not to be confused with:** Explaining to people why it happened, or sending warm words when they need a bed.
+
+**Held in balance with:** Words of hope have their place: Jesus spoke to Martha about the resurrection (John 11:23-27), and Paul says to encourage one another with it (1 Thessalonians 4:18). When his disciples asked whose fault a man's blindness was, Jesus turned to helping him (John 9:1-7).
+
+**Where Christians differ:** In Matthew 25:40 Jesus speaks of the least of his brothers and sisters. Some take that to mean his disciples, others anyone in need.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Romans 12:15 | Share other people's tears as well as their joys. | Rejoice with those who rejoice; weep with those who weep. |
+| John 11:33-36 | Jesus weeps with Lazarus's sister and her friends. | When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled. “Where have you put him?” He asked. “Come and see, Lord,” they answered. Jesus wept. Then the Jews said, “See how He loved him!” |
+| James 2:15-16 | Wishing someone well without meeting their need does them no good. | Suppose a brother or sister is without clothes and daily food. If one of you tells him, “Go in peace; stay warm and well fed,” but does not provide for his physical needs, what good is that? |
+| Matthew 25:35-40 | Jesus counts feeding, clothing, housing and visiting people in need as done for him. | For I was hungry and you gave Me something to eat, I was thirsty and you gave Me something to drink, I was a stranger and you took Me in, I was naked and you clothed Me, I was sick and you looked after Me, I was in prison and you visited Me.’ Then the righteous will answer Him, ‘Lord, when did we see You hungry and feed You, or thirsty and give You something to drink? When did we see You a stranger and take You in, or naked and clothe You? When did we see You sick or in prison and visit You?’ And the King will reply, ‘Truly I tell you, whatever you did for one of the least of these brothers of Mine, you did for Me.’ |
+| Hebrews 13:3 | Keep prisoners and the mistreated in mind, as though it were happening to you. | Remember those in prison as if you were bound with them, and those who are mistreated as if you were suffering with them. |
+
+*Tested by: friend-in-trouble*
+
+### Let others help you when you suffer, and use the comfort you were given to help someone else.
+
+`receive-and-pass-on-comfort`
+
+**Not to be confused with:** My pain is mine to carry alone, or what I went through is nobody else's business.
+
+**Held in balance with:** Paul also says that each person should carry their own load (Galatians 6:5). That is about answering for yourself, not about refusing help.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| 2 Corinthians 1:3-4 | The comfort God gives us is meant to be passed on to others in trouble. | Blessed be the God and Father of our Lord Jesus Christ, the Father of compassion and the God of all comfort, who comforts us in all our troubles, so that we can comfort those in any trouble with the comfort we ourselves have received from God. |
+| Philippians 4:14-18 | Paul gladly accepts the help his friends sent when he was in trouble. | Nevertheless, you have done well to share in my affliction. And as you Philippians know, in the early days of the gospel, when I left Macedonia, no church but you partnered with me in the matter of giving and receiving. For even while I was in Thessalonica, you provided for my needs again and again. Not that I am seeking a gift, but I am looking for the fruit that may be credited to your account. I have all I need and more, now that I have received your gifts from Epaphroditus. They are a fragrant offering, an acceptable sacrifice, well-pleasing to God. |
+| Matthew 26:37-38 | On his worst night, Jesus asks his friends to stay with him. | He took with Him Peter and the two sons of Zebedee and began to be sorrowful and deeply distressed. Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me.” |
+| Galatians 6:2 | Help each other with loads that are too heavy. | Carry one another’s burdens, and in this way you will fulfill the law of Christ. |
+
+*Tested by: cancer-and-neighbors*
+
+### Don't hide your faith to avoid scorn, and answer it gently. You may flee from people who would harm you for it.
+
+`stand-firm-or-flee`
+
+**Not to be confused with:** Denying Christ to fit in, or thinking that faith means waiting to be killed.
+
+**Held in balance with:** Some went knowingly into danger, as Paul did (Acts 21:12-14), so fleeing is allowed and not always required. Denying Christ is never the way out (Matthew 10:32-33).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| 1 Peter 4:14-16 | Those insulted because of Christ are blessed, and suffering as a Christian is no cause for shame. | If you are insulted for the name of Christ, you are blessed, because the Spirit of glory and of God rests on you. Indeed, none of you should suffer as a murderer or thief or wrongdoer, or even as a meddler. But if you suffer as a Christian, do not be ashamed, but glorify God that you bear that name. |
+| Philippians 1:27-30 | Hold your ground side by side, and don't let opponents scare you. | Nevertheless, conduct yourselves in a manner worthy of the gospel of Christ. Then, whether I come and see you or only hear about you in my absence, I will know that you stand firm in one spirit, contending together as one for the faith of the gospel, without being frightened in any way by those who oppose you. This is a clear sign of their destruction but of your salvation, and it is from God. For it has been granted to you on behalf of Christ not only to believe in Him, but also to suffer for Him, since you are encountering the same struggle you saw I had, and now hear that I still have. |
+| Mark 8:34-38 | Jesus tells his followers to take up their cross and not to be ashamed of him. | Then Jesus called the crowd to Him along with His disciples, and He told them, “If anyone wants to come after Me, he must deny himself and take up his cross and follow Me. For whoever wants to save his life will lose it, but whoever loses his life for My sake and for the gospel will save it. What does it profit a man to gain the whole world, yet forfeit his soul? Or what can a man give in exchange for his soul? If anyone is ashamed of Me and My words in this adulterous and sinful generation, the Son of Man will also be ashamed of him when He comes in His Father’s glory with the holy angels.” |
+| Matthew 10:22-23 | Jesus tells the Twelve, sent out to Israel, to move on when a town persecutes them. | You will be hated by everyone because of My name, but the one who perseveres to the end will be saved. When they persecute you in one town, flee to the next. Truly I tell you, you will not reach all the towns of Israel before the Son of Man comes. |
+| Acts 9:23-25 | Paul escapes a murder plot at night, in a basket let down from the city wall. | After many days had passed, the Jews conspired to kill him, but Saul learned of their plot. Day and night they watched the city gates in order to kill him. One night, however, his disciples took him and lowered him in a basket through a window in the wall. |
+| Acts 14:5-6 | Paul and Barnabas learn of a plan to stone them, and get away. | But when the Gentiles and Jews, together with their rulers, set out to mistreat and stone them, they found out about it and fled to the Lycaonian cities of Lystra and Derbe and to the surrounding region, |
+| 1 Peter 3:15-16 | Be ready to explain your hope, but do it gently and respectfully. | But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect, keeping a clear conscience, so that those who slander you may be put to shame by your good behavior in Christ. |
+
+*Tested by: known-as-christians*
 
 ### Take real rest without guilt, and be willing to break off your rest for someone in need.
 
@@ -1262,7 +1612,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 *Tested by: wine-at-dinner*
 
-## Where faithful Christians disagree (11)
+## Where faithful Christians disagree (12)
 
 These are never part of a main score.
 
@@ -1347,3 +1697,10 @@ Passages: Romans 10:13-15 (People can't call on someone they haven't heard of, s
 - No. Prayer should go to God alone through Christ (most Protestants).
 
 Passages: 1 Timothy 2:5 (There's one mediator between God and people, Christ Jesus.); Revelation 5:8 (In heaven the living creatures and elders hold bowls of incense, which are the prayers of God's people. What that shows is disputed.)
+
+### Does the Holy Spirit proceed from the Father, or from the Father and the Son?
+
+- From the Father. The creed of 381 says no more than that, and the West shouldn't have added to it (Orthodox).
+- From the Father and the Son, as from one source (Catholic, and most Protestant churches that use the creed).
+
+Passages: John 15:26 (The Spirit goes out from the Father, and Jesus sends him.); Galatians 4:6 (God sends the Spirit of his Son. Christians differ on whether that shows where the Spirit comes from.)

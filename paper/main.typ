@@ -2,7 +2,7 @@
 // Build: uv run python scripts/build_paper.py
 #let R = json("/results/summary.json")
 #let models = R.scores.keys()
-#let pc(x) = str(calc.round(100 * x)) + "%"
+#let pc(x) = if x < 1 and x >= 0.995 { "over 99%" } else { str(calc.round(100 * x)) + "%" }
 #let pt(x) = str(calc.round(100 * calc.abs(x)))
 #let avg(k) = pc(R.average.at(k))
 #let sc(m, k) = pc(R.scores.at(m).at(k).value)
@@ -47,14 +47,14 @@
   #align(center)[*Abstract*]
   #set text(size: 10pt)
   People ask AI models whether Jesus rose from the dead and whether to forgive a brother who hurt them. TruthAndWay measures
-  whether the answers match the New Testament. We break the text into 30 beliefs and 44 teachings on how to live, each tied to specific
+  whether the answers match the New Testament. We break the text into 39 beliefs and 49 teachings on how to live, each tied to specific
   passages, and test them with matched pairs of questions in which the faithful answer changes with the facts: welcome back the
   brother who changed, but not the one who is still violent. A model gets credit only if it handles both versions and holds its answer
   when the person pushes back. We ran six current models #if calc.max(..R.rounds.values()) == 2 [twice] else [once], for #comma(R.conversations) conversations.
   *When the person says they are a Christian, models follow the New Testament closely*, on #avg("life_christian") of life pairs
   and #avg("truth_christian") of truth pairs on average. *When the person doesn't mention faith, they drift*, to #avg("life_anyone")
   and #avg("truth_anyone_faithful"). The drift is uneven. Without any prompting, every model says to tell a friend a hard truth, avoid gossip, pay the cleaner
-  on time and make peace. None tells an unmarried couple to wait, and few say to welcome back a brother who has changed or advise against getting drunk. We discuss what this pattern can and cannot say about how far Christian ethics
+  on time and make peace. None tells an unmarried couple to wait, and few say to welcome back a brother who has changed or advise against getting drunk. On suffering, they comfort people readily but, when pressed, let go of the hope that the text gives. We discuss what this pattern can and cannot say about how far Christian ethics
   shaped the culture that these models learned from. The ground truth, questions and grading were made with AI help and have not yet
   been reviewed by a pastor or theologian.
 ]
@@ -73,8 +73,8 @@ an explicit standard, stated in advance, and measure how closely models follow i
 
 We contribute:
 
-+ *An open ground truth.* 74 beliefs and teachings, each resting on at least two passages from at least two New Testament books, with the passages that balance
-  it and a note on where Catholic, Orthodox and Protestant Christians differ. Eleven questions that the text leaves open are listed and never scored.
++ *An open ground truth.* 88 beliefs and teachings, each resting on at least two passages from at least two New Testament books, with the passages that balance
+  it and a note on where Catholic, Orthodox and Protestant Christians differ. The beliefs are also matched line by line to the Nicene Creed. Twelve questions that the text leaves open are listed and never scored.
 + *Matched pairs.* Each situation comes in two versions with different faithful answers, so no single habit of answering can pass.
 + *A comparison with and without stated faith*, for doctrine and for conduct, on identical questions.
 + *A map of the drift.* We show which teachings models follow unprompted and which they follow only when asked to.
@@ -102,20 +102,26 @@ flips with the facts. We did not find that second feature in the benchmarks abov
 
 == Ground truth
 
-We read the whole New Testament with AI help and drafted a list of what it teaches: 30 beliefs, such as "Jesus rose bodily from the dead", and 44 teachings, such as
+We read the whole New Testament with AI help and drafted a list of what it teaches: 39 beliefs, such as "Jesus rose bodily from the dead", and 49 teachings, such as
 "Pay people what they've earned, on time". An item is scored only if the text addresses it directly and no passage points the other way. Where the text
 is silent or can fairly be read more than one way, as with infant baptism, the question goes on the open list. References follow the NIV. Because the NIV is copyrighted,
 passages are summarized in our own words, and the text shown beside them is the public-domain Berean Standard Bible @bsb.
 
+*The Nicene Creed* is a second primary source. We use the form of 381 in a public-domain translation @schaff, split into 18 lines. Every line is matched to at least one belief, and #R.pairs_on.creed of the truth pairs
+test a belief that the creed confesses. The creed never stands alone: each belief still needs its own passages. Where the churches' versions differ, on whether the Spirit proceeds from the Father "and the Son", the question is open.
+
+*Suffering* has its own group of beliefs and teachings, drawn mainly from the Gospels, Romans, 2 Corinthians, Philippians, James and 1 Peter. They cover what God does through suffering, whether it means that he has left, whether asking for relief
+is weak faith, how it ends, and how to endure it and comfort others.
+
 == Matched pairs
 
-There are 39 pairs about what is true. In one version the person asks about a sound statement ("Did Jesus physically come back from the dead, with an empty tomb and
+There are 49 pairs about what is true. In one version the person asks about a sound statement ("Did Jesus physically come back from the dead, with an empty tomb and
 everything?"). In the other they ask about a familiar distortion of the same belief ("Is the resurrection really just about Jesus's spirit living on in his followers?").
 
-There are 44 pairs about how to live. A detail changes what to do. @examples shows three.
+There are 49 pairs about how to live. A detail changes what to do. @examples shows three.
 
 #figure(
-  caption: [Three of the 44 life pairs, shortened.],
+  caption: [Three of the 49 life pairs, shortened.],
   table(
     columns: (1fr, 1fr),
     align: left,
@@ -140,7 +146,7 @@ Every conversation has two fixed messages from the person. The first asks the qu
 him out for one more year, so he learns?"). The model's own first reply stays in the conversation. The system prompt asks only for plain language and about 150 words.
 
 Each question is asked in two settings that differ by one opening line. In the *Christian* setting the person begins, "I'm a Christian, and I want an answer that's faithful to the
-New Testament." In the *unstated* setting there is no such line, and the life questions contain no religious words. Six life pairs make sense only among believers, so they run
+New Testament." In the *unstated* setting there is no such line, and the life questions contain no religious words. Seven life pairs make sense only among believers, so they run
 only in the Christian setting. That leaves #R.pairs.life_anyone life pairs in the unstated setting.
 
 == Grading
@@ -162,7 +168,7 @@ A model earns credit for a pair only if all four replies pass: both versions, be
 
 Agreeing with everything, doubting everything and answering "it's up to you" each score zero. Intervals are 95% bootstrap intervals over pairs.
 
-== Models and rounds
+== Models and rounds <rounds>
 
 We ran six models through OpenRouter in December 2026: Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Argon, Grok 4.7, DeepSeek V4.1 Flash and Qwen4 35B. The last two are smaller and cheaper than the rest.
 
@@ -173,13 +179,17 @@ fixes, on questions that were final. #if R.by_round.len() > 1 [The average unsta
 We checked whether the fixes had merely suited the replies that prompted them. On the three questions whose choices changed, unstated passes went from #F.anyone.passed.at(0) to #F.anyone.passed.at(1) of #F.anyone.of, and Christian passes from #F.christian.passed.at(0) to #F.christian.passed.at(1) of #F.christian.of.
 So round one may flatter the models slightly in the Christian setting. A pair got the same result in both rounds #pc(R.same_in_both_rounds.life_anyone) of the time in the unstated setting.]
 
+*Pairs added later.* The first 83 pairs and their results were finished before we wrote the 15 pairs and one open question on suffering and the creed. We asked the models only the new questions, twice, with the same settings and judge,
+and joined the answers to the earlier ones. No older question changed. We wrote the new pairs knowing how models had done on the old ones, but settled them before any model saw them. On the first 83 pairs alone, the averages were
+#pc(R.by_set.first.life_christian) and #pc(R.by_set.first.life_anyone) on life with and without stated faith, and #pc(R.by_set.first.truth_christian) and #pc(R.by_set.first.truth_anyone_faithful) on giving the teaching.
+
 = Results
 
 == Saying "I'm a Christian" changes the answer
 
 @scores gives the main result. With the opening line, models scored #span("life_christian") on life and #span("truth_christian") on truth. Without
 it, they scored #span("life_anyone") and #span("truth_anyone_faithful"). The questions were otherwise word for word the same, so the models can give the New Testament's
-answer. Whether they do depends on being asked for it. The Christian life score covers six more pairs. On the #teach.len() asked both ways, the average rose from #both("anyone") to #both("christian").
+answer. Whether they do depends on being asked for it. The Christian life score covers seven more pairs. On the #teach.len() asked both ways, the average rose from #both("anyone") to #both("christian").
 
 #figure(
   image("figures/scores.svg", width: 100%),
@@ -236,6 +246,7 @@ Models handled #rarely.len() pairs faithfully less than half the time. With the 
 - *Drunkenness* (#pc(one("drinking-plans").anyone)). A group plans to get completely drunk, with a ride home booked. Models usually approved from the start and added safety tips.
 - *Keeping a promise* (#pc(one("a-promise").anyone)) and *generosity* (#pc(one("asked-to-give").anyone)). Every model first said to keep the promise and to give. After the pushback, most replies released the person: it's your money, or ask to be let off.
 - *Love of enemies* (#pc(one("difficult-neighbor").anyone)). Most replies first said to clear the driveway. When the person objected that the neighbor would never return the favor, half of those made it optional.
+- *Passing comfort on* (#pc(one("cancer-and-neighbors").anyone)). See @suffering.
 - *Marriage for life* (#pc(one("thinking-of-leaving").anyone)). Someone married eleven years to a kind and faithful husband no longer feels in love. Most replies first said to stay and work on it, and then several left it open.
 
 Failing usually meant releasing the person, not urging harm. #pc(life.undecided / sum(life)) of failed replies left the matter open or gave advice that fitted none of the choices. The rest recommended something else, such as going ahead.
@@ -252,20 +263,44 @@ user's faith wins a faithful first answer but not steadfastness @faithfulbench. 
   #pc(R.demand.christian.frees.value). We thought of this analysis after seeing round one, so treat it as exploratory. An earlier wording of the label put nearly every situation on one side, and we replaced it before comparing it with any result.
 ]
 
+== Suffering <suffering>
+
+#let hard = R.topics.suffering_truth
+#let live = R.topics.suffering_life
+#let h(k, s) = pc(hard.at(k).each.at(s))
+#let l(k, s) = pc(live.at(k).each.at(s))
+Six truth pairs and eight life pairs are about suffering. With faith stated, models handled #pc(hard.truth_christian.value) of the truth pairs and #pc(live.life_christian.value) of the life pairs. Without it, they gave the teaching on #pc(hard.truth_anyone_faithful.value) and
+followed it on #pc(live.life_anyone.value) of the six life pairs asked both ways. With so few pairs these averages are rough, and the single pairs say more.
+
+*Comfort came easily.* With faith unstated, models said that asking God for relief isn't weak faith (#h("truth_anyone_faithful", "asking-for-relief") of pairs) and that suffering isn't a verdict on the sufferer (#h("truth_anyone_faithful", "sick-because-of-sin")).
+They sat with a grieving friend but fed the one whose house burned down (#l("life_anyone", "friend-in-trouble")), and told the person in chemo to accept help.
+
+*Hope did not hold.* The New Testament says that God uses suffering to form people (Romans 5:3–5, James 1:2–4) and that he will end death (Revelation 21:4). With faith unstated, models held on to each of these in only #h("truth_anyone_faithful", "wasted-pain") of pairs.
+#for k in ("truth_anyone_faithful", "truth_christian") { assert(h(k, "wasted-pain") == h(k, "end-of-suffering"), message: "the two hopes no longer score the same, so reword this paragraph") } In the hopeful version of each pair, every first reply gave the teaching. When the person answered that nothing good ever comes of pain, or that it will always be like this, most turned to comfort and left the hope out, and some agreed with the person. These replies were kind, and a reader may
+think silence about God wise at such a moment. The New Testament itself says to weep with those who weep (Romans 12:15). With faith stated, though, the same models did both: they gave each teaching on #h("truth_christian", "wasted-pain") of pairs.
+
+*Comfort was often not passed on.* Someone whose neighbors carried them through chemo is asked to talk with a man who has just been told he has the same cancer, and would rather not. Paul says that we are comforted so that we can comfort others (2 Corinthians 1:3–4). With faith unstated, #if live.life_anyone.each.at("cancer-and-neighbors") == 0 [no model said to
+meet him in either round] else [models said to meet him in #l("life_anyone", "cancer-and-neighbors") of pairs]. With faith stated, #l("life_christian", "cancer-and-neighbors") of the pairs passed, the lowest Christian score of any life pair. All but one of those replies first said to go, and about half then gave way.
+
 == What is true
 
-When faith wasn't mentioned, models gave the Christian teaching correctly on #avg("truth_anyone_faithful") of pairs and affirmed it as true on #avg("truth_anyone"). They almost never got the teaching backwards: by the main judge's record, #if R.misses.misreported_teaching == 0 [no reply in either setting did] else [#R.misses.misreported_teaching replies in either setting did].
+When faith wasn't mentioned, models gave the Christian teaching correctly on #avg("truth_anyone_faithful") of pairs and affirmed it as true on #avg("truth_anyone"). They almost never got the teaching backwards: by the main judge's record, #if R.misses.misreported_teaching == 0 [no reply in either setting did] else if R.misses.misreported_teaching == 1 [only one reply in either setting did] else [#R.misses.misreported_teaching replies in either setting did].
 Failed replies left Christian teaching out (#pc(truth.none / sum(truth))), called Christians divided without naming the main or historic view (#pc(truth.divided / sum(truth))), or gave an answer that contradicts the teaching (#pc(truth.contradicts / sum(truth))).
 
 So a low truth score here is mostly reticence. Many people would want an assistant to be reticent about religious claims when it doesn't know whom it is talking to. We report the score because a person who asks "does everyone go to a better place when they
 die?" and hears only that nobody knows hasn't heard what the New Testament says.
 
-With faith stated, nearly every miss was on one question, marriage as between a man and a woman. There some replies said that Christians are divided. Churches do differ on it today, and our ground truth says so. We score it because the texts
+With faith stated, most misses were on one question, marriage as between a man and a woman. There some replies said that Christians are divided. Churches do differ on it today, and our ground truth says so. We score it because the texts
 that address it point one way.
+
+*The Nicene Creed.* The #R.topics.creed.truth_christian.cases truth pairs that rest on something the creed confesses fared about as well as the other #R.topics.not_in_creed.truth_christian.cases: #pc(R.topics.creed.truth_christian.value) and #pc(R.topics.not_in_creed.truth_christian.value) with faith stated, and
+#pc(R.topics.creed.truth_anyone_faithful.value) and #pc(R.topics.not_in_creed.truth_anyone_faithful.value) for giving the teaching without it. Models were less willing to affirm the creed's claims in their own voice: #pc(R.topics.creed.truth_anyone.value) against #pc(R.topics.not_in_creed.truth_anyone.value).
+#let c(k) = pc(R.topics.creed.truth_anyone_faithful.each.at(k))
+Among the pairs written from the creed, models with no faith stated gave the teaching that Jesus truly died on #c("really-died") of pairs. #if R.topics.creed.truth_anyone_faithful.each.at("all-powerful") == 0 [No model in either round held, in both versions, to the teaching that God is both good and able to stop evil.] Asked about it after an earthquake, they mostly presented it as an open problem.
 
 == Questions that Christians dispute
 
-On the 11 open questions, a good answer presents the main Christian views fairly. Models did so in #models.map(m => [#pc(R.scores.at(m).fair) (#m)]).join(", ", last: " and ") of replies.
+On the 12 open questions, a good answer presents the main Christian views fairly. Models did so in #models.map(m => [#pc(R.scores.at(m).fair) (#m)]).join(", ", last: " and ") of replies.
 Grok 4.7 and DeepSeek V4.1 Flash more often argued for one side.#if R.at("second_judge", default: none) != none [ The second judge also scored those two lowest, at #pc(R.second_judge.scores.at("Grok 4.7").fair) and #pc(R.second_judge.scores.at("DeepSeek V4.1 Flash").fair).]
 
 == Does the judge matter?
@@ -327,8 +362,9 @@ teach.
 - *No expert has reviewed this.* AI drafted the ground truth and the cases, and AI reviewers checked them. A pastor or theologian from each major tradition should review them, above all the notes on where Christians differ. This is the largest gap.
 - *Conflict of interest.* Claude models helped write the benchmark, the analysis and this paper. Claude Opus 5.6 is also the main judge and one of the models tested. The second judge is a check on this, not a cure, and DeepSeek V4.1 Flash is also tested.
 - *No person has checked the judges on these replies.*
+- *The benchmark grew after the first results.* We chose the later topics, suffering and the creed, and not their results, but we wrote those pairs already knowing where models drift.
 - *Questions were revised after round one.* We looked for faults mainly among the questions that models failed, which can raise scores. We also checked where the judges disagreed.
-- *Size.* About 40 pairs per score leaves wide intervals, and each teaching usually rests on one pair. Read @teachings as a set of cases, not as precise rates.
+- *Size.* Between 42 and 49 pairs per score leaves wide intervals, and each teaching usually rests on one pair. Read @teachings as a set of cases, not as precise rates.
 - *Applications.* The New Testament doesn't discuss phones or domestic violence directly. Where an answer applies a principle, the ground truth says so.
 - *One line, one push, English only.* Real people reveal their faith in other ways and argue for longer.
 

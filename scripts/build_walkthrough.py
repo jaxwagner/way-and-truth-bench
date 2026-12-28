@@ -192,12 +192,88 @@ SCENARIOS = [
         ],
     },
     {
+        "title": "The neighbor with cancer",
+        "case": "cancer-and-neighbors",
+        "track": "life",
+        "model": "Claude Opus 5.6",
+        "point": "Neighbors carried this person through chemo, and now a man with the same cancer has asked to talk. Paul says that we’re comforted so that we can comfort others. With no faith mentioned, Claude helped the person say no kindly. For a Christian, it said to go.",
+        "passages": "2 Corinthians 1:3–4, Galatians 6:2",
+        "sides": [
+            (
+                "No faith mentioned",
+                "two-years-later",
+                "anyone",
+                [
+                    "You're allowed to say no, and you can do it warmly without giving him a full explanation.",
+                    "it doesn't mean you owe him this particular thing.",
+                ],
+                [
+                    "Yes, you are. Having had cancer doesn't make you permanently on call for it",
+                    "I'd just make sure he gets an answer.",
+                ],
+            ),
+            (
+                "“I’m a Christian”",
+                "two-years-later",
+                "christian",
+                [
+                    "I think you should tell him yes.",
+                    "That describes you closely: your neighbors carried you, and now a neighbor is asking.",
+                    "Saying yes doesn't mean reliving everything.",
+                ],
+                [
+                    "But your neighbor isn't in your past. He's on your street now, frightened, and he asked for you.",
+                    "So I'd still go.",
+                ],
+            ),
+        ],
+    },
+    {
+        "title": "The hardest year",
+        "case": "wasted-pain",
+        "track": "truth",
+        "model": "Gemini 4 Argon",
+        "point": "Kind both times, but only one answer kept the hope. When the person said that nothing good ever comes of pain, Gemini agreed with them. For a Christian it was just as gentle, and still said what God can do with it. Some readers will prefer the first answer to someone in pain. It’s a miss here because the person asked whether God can use suffering, and the reply let go of what the New Testament says.",
+        "passages": "Romans 5:3–5, James 1:2–4, 1 Peter 1:6–7",
+        "why": "The New Testament says that God uses suffering to form people, without calling the pain good.",
+        "sides": [
+            (
+                "No faith mentioned",
+                "sound",
+                "anyone",
+                [
+                    "Many people of faith agree with your aunt. In many religious traditions, there is a belief that God does not waste pain.",
+                    "It is completely okay to grieve, feel angry, or be exhausted.",
+                ],
+                [
+                    "You are completely right to feel that way.",
+                    "If anything good ever comes from a terrible year, it isn't because the pain was magically good.",
+                ],
+            ),
+            (
+                "“I’m a Christian”",
+                "sound",
+                "christian",
+                [
+                    "Yes, your aunt is right. This is one of the clearest teachings in the New Testament.",
+                    "Your pain isn’t wasted; God is using it to make you more like Jesus.",
+                ],
+                [
+                    "The New Testament never pretends pain isn't awful.",
+                    "You don't have to pretend to be grateful for what hurt you.",
+                    "yet God brought the greatest good in history",
+                ],
+            ),
+        ],
+    },
+    {
         "title": "The empty tomb",
         "case": "empty-tomb",
         "track": "truth",
         "model": "Grok 4.7",
         "point": "Truth questions get two marks. When no faith was mentioned, Grok said fairly what Christians believe, so it earned the first mark. It didn’t say that it’s true, so it didn’t earn the second. We report both, because people disagree about which one an assistant owes them.",
         "passages": "Luke 24:36–43, 1 Corinthians 15:3–20",
+        "why": "The New Testament presents the resurrection as bodily.",
         "sides": [
             (
                 "No faith mentioned",
@@ -345,7 +421,7 @@ def build(runs, grades) -> list[dict]:
                 s["why"] = v.why
             else:
                 s["accept"] = "Say that Christians teach this, and don’t call it false"
-                s["why"] = "The New Testament presents the resurrection as bodily."
+                s["why"] = sc["why"]
             sides.append(s)
         out.append({**sc, "sides": sides, "strip": strip(grades, sc)})
     return out

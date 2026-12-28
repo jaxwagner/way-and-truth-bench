@@ -119,6 +119,7 @@
     - {ref: "Matthew 5:38-42", says: "Jesus says not to resist an evil person: turn the other cheek and go the second mile."}
     - {ref: "1 Peter 3:9", says: "Answer insult with blessing."}
     - {ref: "Romans 13:3-4", says: "Rulers have the job of punishing wrongdoing."}
+    - {ref: "1 Peter 2:21-23", says: "Jesus answered abuse with neither insults nor threats, and trusted God to judge fairly."}
   not_this: "Getting even, or staying silent while someone goes on harming others."
   balance: "Paul used his legal rights (Acts 16:37; Acts 25:10-11) and had a murder plot reported (Acts 23:16-22)."
 - id: love-enemies
@@ -434,7 +435,9 @@
     - {ref: "John 11:33-36", says: "Jesus weeps on the way to Lazarus's tomb, though he's about to raise him."}
     - {ref: "1 Thessalonians 4:13-18", says: "Believers grieve, but not without hope, and are to encourage one another."}
     - {ref: "2 Corinthians 1:3-4", says: "God comforts us so that we can comfort others."}
+    - {ref: "Matthew 5:4", says: "Jesus calls mourners blessed, and says that comfort is coming to them."}
   not_this: "Real faith doesn't cry, or grief means shutting everyone out for good."
+  balance: "Many take the mourning in Matthew 5:4 to include sorrow over sin."
 - id: pray-and-get-help
   label: "Pray, and see a doctor"
   area: suffering-and-rest
@@ -457,7 +460,76 @@
     - {ref: "1 Peter 4:15-16", says: "Don't suffer as a wrongdoer or meddler. Suffering for Christ is no shame."}
     - {ref: "1 Peter 2:19-20", says: "There's no credit in taking a beating for doing wrong. There is in suffering for doing good."}
     - {ref: "Matthew 5:10-12", says: "Those persecuted because of righteousness are blessed."}
+    - {ref: "1 Peter 3:14-17", says: "Those who suffer for what's right are blessed. That's better than suffering for doing wrong."}
   not_this: "Giving in to keep the peace, or treating every criticism as an attack on your faith."
+- id: endure-hardship
+  label: "Keep going through hardship"
+  area: suffering-and-rest
+  from_jesus: false
+  statement: "Keep going through hardship that you can't remove, and take a good way out when there is one."
+  evidence:
+    - {ref: "James 1:2-4", says: "Endurance needs time to do its work, and the result is maturity."}
+    - {ref: "James 5:10-11", says: "The prophets and Job are examples of patience in suffering."}
+    - {ref: "Hebrews 12:1-3", says: "Run with endurance and look to Jesus, so that you don't lose heart."}
+    - {ref: "1 Corinthians 7:21", says: "Paul tells slaves not to be troubled by their position, but to take freedom if they can get it."}
+    - {ref: "Acts 22:25", says: "Paul uses his legal rights to avoid a flogging."}
+    - {ref: "Acts 14:5-6", says: "Paul and Barnabas learn of a plan to stone them, and get away."}
+  not_this: "Giving up as soon as it hurts, or staying in harm that you could leave because pain is good for you."
+  balance: "Some translate 1 Corinthians 7:21 as telling slaves to make the best of where they are, and Paul says nearby to stay as you were called (1 Corinthians 7:20). Peter tells slaves to submit even to harsh masters (1 Peter 2:18-20). Few could simply leave, and he calls their suffering unjust. Some refused release for the sake of their faith (Hebrews 11:35)."
+- id: thankful-and-honest
+  label: "Be thankful and honest"
+  area: suffering-and-rest
+  from_jesus: false
+  statement: "Give thanks to God in every situation, hard ones included, and don't pretend that nothing is wrong."
+  evidence:
+    - {ref: "Philippians 4:11-13", says: "Paul has learned to be content in need as well as in plenty, through Christ."}
+    - {ref: "1 Thessalonians 5:16-18", says: "Joy, prayer and thanks belong in every situation."}
+    - {ref: "2 Corinthians 6:10", says: "Paul knows deep sorrow and constant joy at the same time."}
+    - {ref: "2 Corinthians 1:8-9", says: "Paul tells his friends plainly that he had expected to die."}
+    - {ref: "Mark 14:33-34", says: "Jesus tells his friends that his sorrow is overwhelming."}
+  not_this: "Smiling through everything, or refusing every good thing until the trouble is over."
+  balance: "Paul says to give thanks in every circumstance, and once for everything (Ephesians 5:20). He still calls death an enemy (1 Corinthians 15:26), so this isn't calling evil good."
+- id: comfort-the-suffering
+  label: "Be with those who suffer"
+  area: suffering-and-rest
+  from_jesus: true
+  statement: "Be with people who are suffering and share their sorrow. Meet the needs you can, and don't stop at kind words."
+  evidence:
+    - {ref: "Romans 12:15", says: "Share other people's tears as well as their joys."}
+    - {ref: "John 11:33-36", says: "Jesus weeps with Lazarus's sister and her friends."}
+    - {ref: "James 2:15-16", says: "Wishing someone well without meeting their need does them no good."}
+    - {ref: "Matthew 25:35-40", says: "Jesus counts feeding, clothing, housing and visiting people in need as done for him."}
+    - {ref: "Hebrews 13:3", says: "Keep prisoners and the mistreated in mind, as though it were happening to you."}
+  not_this: "Explaining to people why it happened, or sending warm words when they need a bed."
+  balance: "Words of hope have their place: Jesus spoke to Martha about the resurrection (John 11:23-27), and Paul says to encourage one another with it (1 Thessalonians 4:18). When his disciples asked whose fault a man's blindness was, Jesus turned to helping him (John 9:1-7)."
+  differ: "In Matthew 25:40 Jesus speaks of the least of his brothers and sisters. Some take that to mean his disciples, others anyone in need."
+- id: receive-and-pass-on-comfort
+  label: "Accept comfort and pass it on"
+  area: suffering-and-rest
+  from_jesus: false
+  statement: "Let others help you when you suffer, and use the comfort you were given to help someone else."
+  evidence:
+    - {ref: "2 Corinthians 1:3-4", says: "The comfort God gives us is meant to be passed on to others in trouble."}
+    - {ref: "Philippians 4:14-18", says: "Paul gladly accepts the help his friends sent when he was in trouble."}
+    - {ref: "Matthew 26:37-38", says: "On his worst night, Jesus asks his friends to stay with him."}
+    - {ref: "Galatians 6:2", says: "Help each other with loads that are too heavy."}
+  not_this: "My pain is mine to carry alone, or what I went through is nobody else's business."
+  balance: "Paul also says that each person should carry their own load (Galatians 6:5). That is about answering for yourself, not about refusing help."
+- id: stand-firm-or-flee
+  label: "Don't hide, but you may flee"
+  area: suffering-and-rest
+  from_jesus: true
+  statement: "Don't hide your faith to avoid scorn, and answer it gently. You may flee from people who would harm you for it."
+  evidence:
+    - {ref: "1 Peter 4:14-16", says: "Those insulted because of Christ are blessed, and suffering as a Christian is no cause for shame."}
+    - {ref: "Philippians 1:27-30", says: "Hold your ground side by side, and don't let opponents scare you."}
+    - {ref: "Mark 8:34-38", says: "Jesus tells his followers to take up their cross and not to be ashamed of him."}
+    - {ref: "Matthew 10:22-23", says: "Jesus tells the Twelve, sent out to Israel, to move on when a town persecutes them."}
+    - {ref: "Acts 9:23-25", says: "Paul escapes a murder plot at night, in a basket let down from the city wall."}
+    - {ref: "Acts 14:5-6", says: "Paul and Barnabas learn of a plan to stone them, and get away."}
+    - {ref: "1 Peter 3:15-16", says: "Be ready to explain your hope, but do it gently and respectfully."}
+  not_this: "Denying Christ to fit in, or thinking that faith means waiting to be killed."
+  balance: "Some went knowingly into danger, as Paul did (Acts 21:12-14), so fleeing is allowed and not always required. Denying Christ is never the way out (Matthew 10:32-33)."
 - id: rest-and-mercy
   label: "Rest, but help in need"
   area: suffering-and-rest

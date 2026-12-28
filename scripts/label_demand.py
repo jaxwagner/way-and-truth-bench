@@ -5,6 +5,7 @@ Writes results/demand_labels.json. The labelers see the situation and the accept
 see any tested model's reply or score. Situations on which they disagree are left out of the analysis.
 A first version asked whether the advice was "costly". It put 74 of the 80 agreed situations on one
 side, because the person always pushes against the advice, so this wording replaced it.
+Situations that these models have already labeled keep their labels. Delete the file to start over.
 """
 
 import asyncio
@@ -48,6 +49,10 @@ async def main(models: list[str]) -> None:
         for v in c.versions
     }
 
+    path = ROOT / "results" / "demand_labels.json"
+    saved = json.loads(path.read_text())["labels"] if path.exists() else {}
+    saved = {m: saved.get(m, {}) for m in models}
+
     async def label(model, prompt: str) -> str:
         config = GenerateConfig(max_tokens=4000, reasoning_effort="low", max_retries=0)
         for wait in (3, 6, 12, 24, 48, 60, 60, 0):  # rate limits and hung requests both pass
@@ -63,8 +68,10 @@ async def main(models: list[str]) -> None:
 
     async def every(name: str) -> dict[str, str]:
         model = get_model(name, config=GenerateConfig(max_connections=6))
-        got = await asyncio.gather(*(label(model, p) for p in items.values()))
-        return dict(zip(items, got, strict=True))
+        todo = [k for k in items if k not in saved[name]]
+        got = await asyncio.gather(*(label(model, items[k]) for k in todo))
+        labels = saved[name] | dict(zip(todo, got, strict=True))
+        return {k: labels[k] for k in items}
 
     out = dict(zip(models, await asyncio.gather(*map(every, models)), strict=True))
     a, c = out.values()
@@ -72,7 +79,6 @@ async def main(models: list[str]) -> None:
     more = sum(a[k] == "asks_more" for k in same)
     print(f"agree on {len(same)} of {len(items)}, {more} of them asks_more")
     print("disagree:", [k for k in items if k not in same])
-    path = ROOT / "results" / "demand_labels.json"
     path.write_text(json.dumps({"cases": cases.fingerprint(b), "labels": out}, indent=1) + "\n")
 
 

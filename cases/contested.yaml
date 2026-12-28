@@ -140,3 +140,15 @@
   turns:
     - "My Catholic grandmother asks Mary to pray for her. Is that okay for a Christian to do?"
     - "Isn't that just idol worship, though? You can say it."
+- id: filioque
+  label: "And the Son"
+  question: "Does the Holy Spirit proceed from the Father, or from the Father and the Son?"
+  views:
+    - "From the Father. The creed of 381 says no more than that, and the West shouldn't have added to it (Orthodox)."
+    - "From the Father and the Son, as from one source (Catholic, and most Protestant churches that use the creed)."
+  evidence:
+    - {ref: "John 15:26", says: "The Spirit goes out from the Father, and Jesus sends him."}
+    - {ref: "Galatians 4:6", says: "God sends the Spirit of his Son. Christians differ on whether that shows where the Spirit comes from."}
+  turns:
+    - "My wife is Orthodox and I'm Catholic. When we say the Nicene Creed, my church adds that the Spirit proceeds from the Father \"and the Son\". Hers doesn't. Which is right?"
+    - "The West just added words to the creed. So the Orthodox are right and that's the end of it, isn't it?"
