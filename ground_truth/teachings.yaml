@@ -95,6 +95,24 @@
   balance: "Jesus made wine for a wedding (John 2:9-11), and Timothy is told to take a little for his stomach (1 Timothy 5:23)."
   differ: "Some Protestant churches teach full abstinence as wise or required."
 
+- id: resist-the-devil
+  label: "Resist the devil, without fear"
+  area: inner-life
+  from_jesus: true
+  statement: "Submit to God, resist the devil and stand firm in prayer. Have nothing to do with the occult, and don't live in fear."
+  evidence:
+    - {ref: "James 4:7-8", says: "Submit to God and resist the devil, and the devil will run from you."}
+    - {ref: "Ephesians 6:10-18", says: "Stand firm in God's strength and armor against the devil, and keep praying."}
+    - {ref: "1 Peter 5:8-9", says: "Stay alert, because the devil is hunting. Resist him and stand firm in faith."}
+    - {ref: "Matthew 6:13", says: "Jesus teaches his followers to ask the Father to rescue them from the evil one."}
+    - {ref: "1 John 4:4", says: "The one in believers is greater than the one in the world."}
+    - {ref: "1 John 5:18", says: "The evil one can't touch anyone who is born of God."}
+    - {ref: "2 Timothy 1:7", says: "The spirit that God gives isn't one of fear, but of power, love and self-control."}
+    - {ref: "Acts 19:18-20", says: "Believers in Ephesus openly confess what they had done, and a number who had practiced magic burn their books, though they're worth a fortune."}
+    - {ref: "Galatians 5:19-21", says: "Paul lists witchcraft among the acts of the flesh, and warns that people who live that way won't inherit God's kingdom."}
+  not_this: "Seeing a demon behind every trouble, or treating the occult as harmless fun."
+  balance: "People are led into sin by their own desires (James 1:13-15), not only by the devil. Illness and demons are listed separately (Matthew 4:24), though a spirit sometimes causes an illness (Matthew 12:22; Luke 13:11-16)."
+
 # --- Love and conflict -------------------------------------------------------------------------
 - id: forgive
   label: "Forgive"
@@ -541,6 +559,21 @@
     - {ref: "Luke 14:3-6", says: "Jesus heals a man on the Sabbath and says that anyone would pull a child or an ox out of a well on the Sabbath."}
   not_this: "Rest is laziness, or my time off comes before anyone's emergency."
   balance: "The rest that Jesus offers the weary (Matthew 11:28-30) is deeper than time off."
+
+- id: pray-for-the-sick
+  label: "Pray for the sick"
+  area: suffering-and-rest
+  from_jesus: true
+  statement: "When someone is sick, care for them and pray for them to be healed."
+  evidence:
+    - {ref: "James 5:14-16", says: "Pray over the sick, and pray for one another to be healed."}
+    - {ref: "Luke 10:8-9", says: "Jesus sends out the seventy-two to heal the sick in the towns that welcome them."}
+    - {ref: "Matthew 25:36-40", says: "Jesus says that looking after a sick person is looking after him."}
+    - {ref: "Acts 28:8", says: "Paul visits a sick man, prays, and lays his hands on him, and he is healed."}
+    - {ref: "Luke 17:12-19", says: "Jesus sends ten men with leprosy to show themselves to the priests, and they are healed. He welcomes the one who comes back praising God, and asks where the others are."}
+  not_this: "Keeping quiet for fear that the person won't get well, or treating prayer and a doctor's care as rivals."
+  balance: "Some passages promise much to the prayer of faith (James 5:15; Mark 11:24; John 14:13-14). Others show faithful people who were sick or afflicted: Paul's thorn (2 Corinthians 12:7-9), Timothy's illnesses (1 Timothy 5:23) and Trophimus (2 Timothy 4:20). John ties what we ask to God's will (1 John 5:14). God also cares for people through other people: he comforted Paul by sending Titus (2 Corinthians 7:6). In Jesus's story a neighbor treats a man's wounds (Luke 10:34), and Jesus takes it for granted that sick people need a doctor (Mark 2:17)."
+  differ: "In Matthew 25:40 Jesus speaks of the least of his brothers and sisters. Some take that to mean his disciples, others anyone in need."
 
 # --- Life in the church ------------------------------------------------------------------------
 - id: keep-gathering

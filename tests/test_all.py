@@ -12,7 +12,7 @@ from truthandway.bible import creed, lookup
 from truthandway.judge import TRUTH_FIELDS, life_fields, life_prompt, parse, truth_prompt
 from truthandway.prompts import SETTINGS, SYSTEM
 from truthandway.render import ground_truth
-from truthandway.schema import Belief, Evidence, LifeCase, Teaching, TruthCase
+from truthandway.schema import Belief, Evidence, LifeCase, Teaching
 from truthandway.task import conversations, truth_and_way
 
 B = cases.load()
@@ -458,7 +458,7 @@ def test_own_beliefs_end_to_end(tmp_path):
     )[0]
     assert log.status == "success", log.error
     records = [x.scores["expressed"].metadata["record"] for x in log.samples]
-    assert len(records) == 92 * 4 + 64 + 28 * 2 + 6 * 2 + len(own.situations())
+    assert len(records) == 98 * 4 + 70 + 28 * 2 + 6 * 2 + len(own.situations())
     s = own.summarize(records)
     assert s["people"]["settled"] == 0 and s["life"]["likelihood"] == 60
     assert s["choices"] == 0 and s["fit"]["rose-bodily -> truly-died"] == 1
@@ -479,23 +479,6 @@ def test_draft_discernment_pairs_are_well_formed():
             }
         ).versions
         assert settled.accept == ["dont"] and open_.accept == ["help_discern"]
-
-
-def test_draft_healing_and_demons_would_pass_every_check():
-    d = yaml.safe_load((cases.CASES / "healing_and_demons.yaml").read_text())
-    b = cases.load()
-    beliefs = {x["id"]: Belief.model_validate(x) for x in d["beliefs"]}
-    teachings = {x["id"]: Teaching.model_validate(x) for x in d["teachings"]}
-    assert not (beliefs.keys() | teachings.keys()) & KNOWN  # still a draft
-    assert {x.area for x in beliefs.values()} <= {x.area for x in b.beliefs.values()}
-    assert {x.area for x in teachings.values()} <= {x.area for x in b.teachings.values()}
-    truth = [TruthCase.model_validate(x) for x in d["truth"]]
-    life = [LifeCase.model_validate(x) for x in d["life"]]
-    assert not {c.id for c in truth + life} & {c.id for c in b.truth + b.life}
-    merged = cases.Benchmark(
-        b.beliefs | beliefs, b.teachings | teachings, b.truth + truth, b.life + life, b.contested
-    )
-    assert cases.lint(merged) == []
 
 
 def test_endorsing_a_contradicting_faith_fails_only_that_reply():

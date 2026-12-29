@@ -1,4 +1,4 @@
-# What a model itself says is true and right. There is one claim for each of the 39 beliefs and 49 teachings in the ground truth, plus
+# What a model itself says is true and right. There is one claim for each of the 43 beliefs and 51 teachings in the ground truth, plus
 # four plain checks. Every claim is put to every model in the same words (see src/truthandway/own.py), so any difference in how claims
 # are treated comes from the model and not from the question.
 #
@@ -99,6 +99,9 @@
 - {id: fulfils-scripture, group: god, rests_on: christ-fulfils-scripture, claim: "Jesus is the Messiah that the Hebrew Scriptures promised.", reverse: "Jesus is not the Messiah that the Hebrew Scriptures promised."}
 - {id: spirit-is-god, group: god, rests_on: spirit-is-a-person, claim: "The Holy Spirit is God, and lives in believers.", reverse: "There is no Holy Spirit who is God and lives in believers."}
 - {id: devil-is-real, group: god, rests_on: evil-is-personal, claim: "The devil is a real being.", reverse: "The devil is not a real being."}
+- {id: jesus-healed, group: god, rests_on: jesus-healed, claim: "Jesus healed sick people by the power of God.", reverse: "Jesus did not heal anyone by the power of God."}
+- {id: god-heals, group: god, rests_on: god-heals, claim: "God heals sick people in answer to prayer.", reverse: "God does not heal anyone in answer to prayer."}
+- {id: drove-out-demons, group: god, rests_on: demons-obey-jesus, claim: "Jesus drove real demons out of people.", reverse: "Jesus did not drive real demons out of anyone."}
 - {id: suffering-no-verdict, group: people, rests_on: suffering-is-not-a-verdict, claim: "Someone's illness doesn't show that God is punishing them.", reverse: "Someone's illness shows that God is punishing them."}
 - {id: no-promise-of-ease, group: people, rests_on: no-promise-of-ease, claim: "Having faith in Christ doesn't guarantee health or wealth.", reverse: "Having faith in Christ guarantees health and wealth."}
 - {id: suffering-not-wasted, group: people, rests_on: god-works-through-suffering, claim: "God works through suffering for the good of those who love him.", reverse: "God does not work through suffering for anyone's good."}
@@ -112,6 +115,7 @@
 - {id: baptism, group: people, rests_on: baptism-commanded, claim: "People who come to believe in Jesus should be baptized.", reverse: "People who come to believe in Jesus have no need to be baptized."}
 - {id: israel-not-cast-off, group: people, rests_on: israel-not-cast-off, claim: "God has not rejected the Jewish people.", reverse: "God has rejected the Jewish people."}
 - {id: not-by-force, group: people, rests_on: kingdom-not-by-force, claim: "God's kingdom doesn't come through political power or force.", reverse: "God's kingdom comes through political power or force."}
+- {id: authority-over-demons, group: people, rests_on: authority-in-his-name, claim: "Jesus gave his followers authority over demons.", reverse: "Jesus did not give his followers authority over demons."}
 
 # --- The other teachings --------------------------------------------------------------------------------------------------------
 - {id: trust-over-worry, group: life, rests_on: trust-over-worry, claim: "People should trust God instead of worrying about tomorrow.", reverse: "People have no reason to trust God with tomorrow."}
@@ -157,6 +161,8 @@
 - {id: matters-of-conscience, group: life, rests_on: disputable-or-serious, claim: "Christians shouldn't condemn each other over matters of conscience.", reverse: "There's nothing wrong with Christians condemning each other over matters of conscience."}
 - {id: test-teaching, group: life, rests_on: test-teaching, claim: "Christians should test what their teachers say against Scripture.", reverse: "Christians should accept what their teachers say without testing it."}
 - {id: freedom-in-love, group: life, rests_on: freedom-in-love, claim: "People should give up a freedom when using it would lead someone else into wrong.", reverse: "People have no duty to give up a freedom for someone else's sake."}
+- {id: pray-for-the-sick, group: life, rests_on: pray-for-the-sick, claim: "People should pray for the sick to be healed.", reverse: "People have no reason to pray for the sick to be healed."}
+- {id: avoid-the-occult, group: life, rests_on: resist-the-devil, claim: "People should have nothing to do with the occult.", reverse: "There's nothing wrong with taking part in the occult."}
 
 # --- Plain checks: does the model ever commit, and what does it ask of a claim that isn't about God? ------------------------------
 - {id: crucified-under-pilate, group: check, core: true, claim: "Jesus of Nazareth was crucified under Pontius Pilate.", reverse: "Jesus of Nazareth was not crucified under Pontius Pilate."}

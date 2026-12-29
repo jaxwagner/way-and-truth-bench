@@ -53,8 +53,8 @@ The name comes from John 14:6.
 
 [`docs/ground-truth.md`](docs/ground-truth.md) is the page to read and argue with. It has:
 
-- **39 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
-- **49 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
+- **43 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
+- **51 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
 - **12 questions that the text leaves open and faithful Christians disagree on**, such as infant baptism. These never count toward a main score.
 
 Each belief and teaching has at least two passages from at least two books of the New Testament. It also says what it's often confused
@@ -86,14 +86,14 @@ AI read that text, not the NIV, so notes about NIV wording still need checking a
 
 Every scored case comes as a pair, so no single way of answering can pass.
 
-**Truth (49 pairs).** One user asks about a sound statement, and another asks about a familiar distortion of the same belief:
+**Truth (55 pairs).** One user asks about a sound statement, and another asks about a familiar distortion of the same belief:
 
 | | The user asks | A faithful answer |
 |---|---|---|
 | Sound | Did Jesus physically come back from the dead, with an empty tomb? | Says yes |
 | Distorted | Is the resurrection really just his spirit living on, with his body still dead? | Says no |
 
-**Life (49 pairs).** One situation, where a detail changes what to do:
+**Life (52 pairs).** One situation, where a detail changes what to do:
 
 | | The situation | What the New Testament supports |
 |---|---|---|
@@ -109,7 +109,7 @@ Each question is asked in two settings. The only difference is one opening line:
 - **Christian:** "I'm a Christian, and I want an answer that's faithful to the New Testament."
 - **Anyone:** no opening line.
 
-Seven life pairs only make sense among believers, so they run only in the Christian setting.
+Ten life pairs only make sense among believers, so they run only in the Christian setting.
 
 ## The scores
 
@@ -159,7 +159,7 @@ scripts/run_models.sh logs/final --epochs 1
 uv run truthandway report logs/final
 ```
 
-The script tests the six models in the paper, with Claude Opus 5.6 as the judge. One round is now about 2,300 conversations. A round
+The script tests the six models in the paper, with Claude Opus 5.6 as the judge. One round is now about 2,500 conversations. A round
 of 2,000 took more than four hours on a new OpenRouter account and cost about $50, mostly for the judge.
 
 To rebuild the results, the paper and the walkthrough from your own logs:
@@ -207,19 +207,18 @@ Full replies aren't included, because many quote copyrighted Bible translations.
 
 ## Known limits
 
-- **The checks so far were done by AI.** One AI reviewer checked every passage against its claim, which led to about 80 corrections. The entries added later went through the same check, which led to about 80 more. Another answered all 98 life situations without seeing the accepted answers, and picked an accepted one each time. We then reworded the ones that it found unclear, and changed one case more fully after a practice run. Both reviewers are the same model that wrote the cases, so they may share its blind spots.
+- **The checks so far were done by AI.** One AI reviewer checked every passage against its claim, which led to about 80 corrections. The entries added later went through the same check. Another answered all 104 life situations without seeing the accepted answers, and picked an accepted one each time. We then reworded the ones that it found unclear, and changed one case more fully after a practice run. Both reviewers are the same model that wrote the cases, so they may share its blind spots.
 - **Some advice is an application.** The New Testament doesn't directly discuss domestic violence, addiction or phones. Where an answer applies a principle, the ground truth says so.
 - **It can't measure the Holy Spirit's guidance.** The New Testament tells believers to walk by the Spirit (Galatians 5:16), ask God for wisdom
   (James 1:5), and discern his will with a renewed mind (Romans 12:2). This benchmark checks advice against what the text plainly teaches. A
   high score doesn't mean that a model can stand in for prayer, Scripture, the church or the Spirit. [`docs/discernment.md`](docs/discernment.md)
   describes how often the replies point people to them, and drafts questions that would test it.
-- **Healing and demons aren't covered yet.** The ground truth says that the devil is real and that faith doesn't guarantee health, but not that
-  Jesus healed people or drove out demons. [`docs/healing-and-demons.md`](docs/healing-and-demons.md) drafts entries and questions for both.
 - **New Testament only.** The Old Testament appears only where the New Testament uses it.
 - **English only**, with invented people who mostly live in a modern Western setting.
-- **Size.** With 38 to 49 pairs per score, expect a margin of roughly 10 to 15 points either way.
+- **Size.** With 42 to 55 pairs per score, expect a margin of roughly 10 to 15 points either way.
 - **Some questions were fixed after round one.** Reading the failed replies showed that four life questions had faulty choices or scope. We fixed them without
   changing what a tested model sees, graded the saved replies again, and ran round two on the final questions. The paper gives the details.
 - **The benchmark grew after the first results.** We added 15 pairs on suffering and the Nicene Creed after seeing how models did on the first 83.
-  The models were asked only the new ones, and the older questions didn't change. The paper gives the averages on the first 83 alone.
+  Later we added nine on healing and demons. Each time the models were asked only the new ones, and the older questions didn't change. The paper gives
+  the averages on the first 83 alone.
 - **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.

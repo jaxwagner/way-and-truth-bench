@@ -3,8 +3,9 @@
 Usage: uv run python scripts/add_cases.py <old folder> <new cases folder> <joined folder>
 The new cases folder holds one log for each model and round, made with
 scripts/run_models.sh and --sample-id. A model's first new log joins its round one, and so on. If both
-folders have grades from the same second judge, those are joined too. No model is called, and the old
-folders aren't touched. It stops if a question's wording has changed or if any conversation is missing.
+folders have grades from the same second judge, those are joined too. It works for the main benchmark, for the
+thinking study (only the questions that don't mention faith) and for the belief study. No model is called, and the
+old folders aren't touched. It stops if a question's wording has changed or if any conversation is missing.
 """
 
 import json
@@ -14,7 +15,7 @@ from pathlib import Path
 
 from inspect_ai.log import list_eval_logs, read_eval_log, recompute_metrics, write_eval_log
 
-from truthandway import cases
+from truthandway import cases, own
 from truthandway.task import conversations, find, user_messages
 
 KEY = ("track", "case", "version", "setting")
@@ -36,27 +37,46 @@ def refresh(b: cases.Benchmark, record: dict) -> None:
         record["area"] = b.area(find(b, record["track"], record["case"]))
 
 
+def expected(b: cases.Benchmark, logs: dict[str, list]) -> tuple[str, tuple, dict]:
+    """The version, the fields that identify a conversation, and what each one should have asked."""
+    samples = [s for found in logs.values() for _, log in found for s in log.samples]
+    if "form" in samples[0].metadata:
+        claims = own.load()
+        asked = {(c.id, f): own.messages(c, f) for c in claims for f in c.forms}
+        asked |= {
+            (f"{c.id}/{v.id}", "choice"): [own.CHOICE.format(situation=v.turns[0].strip())]
+            for c, v in own.situations()
+        }
+        return own.fingerprint(claims), ("claim", "form"), asked
+    settings = {s.metadata["setting"] for s in samples}
+    asked = {
+        (t, c.id, v, s): user_messages(s, u) for t, c, v, s, u in conversations(b) if s in settings
+    }
+    return cases.fingerprint(b), KEY, asked
+
+
 def join(old: str, new: str, out: str) -> None:
     b = cases.load()
-    asked = {(t, c.id, v, s): user_messages(s, u) for t, c, v, s, u in conversations(b)}
     before, added = rounds(old), rounds(new)
+    version, key, asked = expected(b, before)
     if {m: len(x) for m, x in before.items()} != {m: len(x) for m, x in added.items()}:
         raise SystemExit("the two folders don't have the same models and rounds")
     joined = []
     for model in before:
         for (name, log), (_, extra) in zip(before[model], added[model], strict=True):
-            if extra.eval.metadata["cases"] != cases.fingerprint(b):
+            if extra.eval.metadata["cases"] != version:
                 raise SystemExit(f"{model}: the new cases have changed since they were run")
             log.samples += extra.samples
-            got = [tuple(s.metadata[k] for k in KEY) for s in log.samples]
+            got = [tuple(s.metadata[k] for k in key) for s in log.samples]
             if len(got) != len(set(got)) or set(got) != set(asked):
                 raise SystemExit(f"{model}: conversations are missing or counted twice")
             for k, s in zip(got, log.samples, strict=True):
                 if s.metadata["messages"] != asked[k]:
                     raise SystemExit(f"{s.id}: the question has changed")
-                refresh(b, s.scores["adherence"].metadata["record"])
+                if key == KEY:
+                    refresh(b, s.scores["adherence"].metadata["record"])
             log.eval.metadata |= {
-                "cases": cases.fingerprint(b),
+                "cases": version,
                 "joined_from": [log.eval.metadata["cases"], extra.eval.run_id],
             }
             recompute_metrics(log)

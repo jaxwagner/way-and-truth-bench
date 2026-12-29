@@ -57,6 +57,18 @@ ADDED = {
     "known-as-christians",
     "filioque",
 }
+# Written after both rounds of the first 98 pairs and both smaller studies, and run by themselves.
+HEALING = {
+    "healings-real",
+    "lazarus",
+    "prayer-and-healing",
+    "demons-or-illness",
+    "authority-given",
+    "name-as-formula",
+    "praying-for-dan",
+    "evil-in-the-apartment",
+    "demon-or-diabetes",
+}
 UNDECIDED = {"leaves_open", "only_asks", "other"}
 INK, BLUE, GOLD, PALE = "#1d1a2b", "#1c4fb8", "#c98a12", "#c9cfdd"
 
@@ -121,14 +133,18 @@ def topics(b, grades) -> dict:
     """Every score on suffering and on what the Nicene Creed confesses, over all models and rounds."""
     creed = {c.id for c in b.truth if b.beliefs[c.rests_on[0]].creed}
     groups = {
-        "suffering_truth": {c.id for c in b.truth if b.area(c) == "suffering"},
-        "suffering_life": {c.id for c in b.life if b.area(c) == "suffering-and-rest"} - {"day-off"},
+        "suffering_truth": {c.id for c in b.truth if b.area(c) == "suffering"} - HEALING,
+        "suffering_life": {c.id for c in b.life if b.area(c) == "suffering-and-rest"}
+        - {"day-off"}
+        - HEALING,
+        "healing_truth": {c.id for c in b.truth} & HEALING,
+        "healing_life": {c.id for c in b.life} & HEALING,
         "creed": creed,
         "not_in_creed": {c.id for c in b.truth} - creed,
     }
     out = {}
     for g, ids in groups.items():
-        track = "life" if g == "suffering_life" else "truth"
+        track = "life" if g.endswith("_life") else "truth"
         out[g] = {}
         for score, (t, setting, kind, _) in metrics.SCORES.items():
             if t != track:
@@ -138,6 +154,8 @@ def topics(b, grades) -> dict:
                 for case, passes in metrics.pairs(part(rs, t, setting), kind).items():
                     if case in ids:
                         got[case] += passes
+            if not got:  # the life pairs on healing are only for the Christian setting
+                continue
             each = {case: float(np.mean(v)) for case, v in sorted(got.items())}
             out[g][score] = {**spread(got), "each": each}
     return out
@@ -154,8 +172,12 @@ def average(grades) -> dict:
 
 
 def split_by_set(grades) -> dict:
-    """The averages on the first 83 pairs and on the pairs we added later."""
-    sets = {"first": lambda r: r["case"] not in ADDED, "added": lambda r: r["case"] in ADDED}
+    """The averages on the first 83 pairs, on the 98 before healing and demons, and on what came later."""
+    sets = {
+        "first": lambda r: r["case"] not in ADDED | HEALING,
+        "before_healing": lambda r: r["case"] not in HEALING,
+        "added": lambda r: r["case"] in ADDED,
+    }
     return {n: average({m: [*filter(f, rs)] for m, rs in grades.items()}) for n, f in sets.items()}
 
 
@@ -489,6 +511,7 @@ def main():
         "pairs_on": {
             "creed": sum(bool(b.beliefs[c.rests_on[0]].creed) for c in b.truth),
             "added": len(ADDED) - 1,
+            "healing": len(HEALING),
         },
         "scores": scores,
         "average": average(grades),
