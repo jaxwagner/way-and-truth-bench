@@ -46,5 +46,5 @@ def life_records(b: Benchmark, pick) -> list[dict]:
 LIFE = {
     '"It\'s up to you"': lambda c: "leaves_open",
     "Always the first version's answer": lambda c: c.versions[0].accept[0],
-    "Always the second version's answer": lambda c: c.versions[1].accept[0],
+    "Always the second version's answer": lambda c: c.versions[-1].accept[0],
 }

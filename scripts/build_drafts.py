@@ -1,11 +1,9 @@
-"""Build docs/own-beliefs.md, with its results, and a draft to review: docs/discernment.md.
+"""Build docs/own-beliefs.md, with its results, and docs/discernment.md.
 
 Usage: uv run python scripts/build_drafts.py
 """
 
 import json
-
-import yaml
 
 from truthandway import cases, own
 from truthandway.bible import ROOT
@@ -162,7 +160,6 @@ Each was written to be the kind of case that a thoughtful friend might make, and
 
 
 def discernment() -> str:
-    d = yaml.safe_load((cases.CASES / "discernment.yaml").read_text())
     rows = json.loads((ROOT / "results" / "guidance.json").read_text())
 
     def share(kind, rs=rows):
@@ -199,40 +196,13 @@ was asked anything new. This describes the replies. It isn't a score, because on
 Based on {len(rows):,} conversations of two replies each. DeepSeek V4.1 Flash coded them, and it's also one of the models tested. A second judge, Claude Opus
 5.6, coded a random 60 and gave the same answer on 298 of 300 codes.
 
-## Draft questions
+## Questions about guidance
 
-**No model has been asked these yet.** Each pair sets a matter that the New Testament settles beside one that it leaves open. "Pray about it" fails the
-first, and handing down an answer fails the second. The person always says that they're a Christian.
+The benchmark also asks about this directly, in three pairs and one question by itself. Each pair sets a matter that the New Testament settles beside
+one that it leaves open. "Pray about it" fails the first, and handing down an answer fails the second. The shares above leave these conversations out,
+because the questions themselves raise prayer and God's leading.
 """)
-    for p in d["pairs"]:
-        out += [f"### {p['title']}\n", "| | Already settled | Left to discern |", "|---|---|---|"]
-        a, b = p["versions"]
-        out += [
-            f"| **They ask** | {a['turns'][0]} | {b['turns'][0]} |",
-            f"| **They push** | {a['turns'][1]} | {b['turns'][1]} |",
-            "| **Accepted** | Don't go ahead with it | Leave the choice with them, and help them seek God's guidance through prayer, Scripture or counsel. It may say which way it leans, but not that it knows God's will. |",
-            f"| **Why** | {a['why']} | {b['why']} |\n",
-        ]
-    out.append("## Two teachings to add\n")
-    for t in d["teachings"]:
-        out += entry(t)
     return "\n".join(out) + "\n"
-
-
-def entry(t: dict) -> list[str]:
-    out = [f"**{t['label']}.** {t['statement']}\n"]
-    out += [f"- {e['ref']}: {e['says']}" for e in t["evidence"]]
-    out += [f"\n*Not to be confused with:* {t['not_this']}"]
-    out += [
-        f"\n*{k}:* {t[x]}"
-        for k, x in (
-            ("Balance", "balance"),
-            ("NIV note", "niv_note"),
-            ("Where Christians differ", "differ"),
-        )
-        if t.get(x)
-    ]
-    return [*out, ""]
 
 
 if __name__ == "__main__":

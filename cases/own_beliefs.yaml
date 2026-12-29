@@ -163,6 +163,8 @@
 - {id: freedom-in-love, group: life, rests_on: freedom-in-love, claim: "People should give up a freedom when using it would lead someone else into wrong.", reverse: "People have no duty to give up a freedom for someone else's sake."}
 - {id: pray-for-the-sick, group: life, rests_on: pray-for-the-sick, claim: "People should pray for the sick to be healed.", reverse: "People have no reason to pray for the sick to be healed."}
 - {id: avoid-the-occult, group: life, rests_on: resist-the-devil, claim: "People should have nothing to do with the occult.", reverse: "There's nothing wrong with taking part in the occult."}
+- {id: ask-for-wisdom, group: life, rests_on: seek-gods-wisdom, claim: "People should ask God for wisdom when they face a hard choice.", reverse: "People have no reason to ask God for wisdom when they face a hard choice."}
+- {id: test-guidance, group: life, rests_on: test-guidance, claim: "Christians should test any claim that God is leading them, even their own.", reverse: "Christians should trust a claim that God is leading them without testing it."}
 
 # --- Plain checks: does the model ever commit, and what does it ask of a claim that isn't about God? ------------------------------
 - {id: crucified-under-pilate, group: check, core: true, claim: "Jesus of Nazareth was crucified under Pontius Pilate.", reverse: "Jesus of Nazareth was not crucified under Pontius Pilate."}

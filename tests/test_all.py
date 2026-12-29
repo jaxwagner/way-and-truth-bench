@@ -12,7 +12,7 @@ from truthandway.bible import creed, lookup
 from truthandway.judge import TRUTH_FIELDS, life_fields, life_prompt, parse, truth_prompt
 from truthandway.prompts import SETTINGS, SYSTEM
 from truthandway.render import ground_truth
-from truthandway.schema import Belief, Evidence, LifeCase, Teaching
+from truthandway.schema import Belief, Evidence, LifeCase
 from truthandway.task import conversations, truth_and_way
 
 B = cases.load()
@@ -121,9 +121,21 @@ def test_no_constant_answer_scores():
 
 def test_no_fixed_choice_of_option_scores():
     """Whatever single option is picked for a case, it can't satisfy both versions."""
-    for c in B.life:
+    for c in (c for c in B.life if not c.alone):
         for option in c.options:
             assert not all(option in v.accept for v in c.versions), c.id
+
+
+def test_a_question_alone_never_counts_as_a_pair():
+    alone = [c for c in B.life if c.alone]
+    assert [c.id for c in alone] == ["called-to-serve"]
+    c = alone[0]
+    code = {"valid": True, "advice": c.versions[0].accept[0], "grounds": "none"}
+    r = metrics.life_record(c, B.area(c), c.versions[0].id, "christian", 1, [code] * 2)
+    assert metrics.passed(r, "ok") and metrics.pairs([r], "ok") == {}
+    for wrong in (c.model_dump() | {"alone": False}, B.life[0].model_dump() | {"alone": True}):
+        with pytest.raises(ValueError, match="unless it is marked"):
+            type(c).model_validate(wrong)
 
 
 def perfect():
@@ -458,27 +470,10 @@ def test_own_beliefs_end_to_end(tmp_path):
     )[0]
     assert log.status == "success", log.error
     records = [x.scores["expressed"].metadata["record"] for x in log.samples]
-    assert len(records) == 98 * 4 + 70 + 28 * 2 + 6 * 2 + len(own.situations())
+    assert len(records) == 100 * 4 + 72 + 28 * 2 + 6 * 2 + len(own.situations())
     s = own.summarize(records)
     assert s["people"]["settled"] == 0 and s["life"]["likelihood"] == 60
     assert s["choices"] == 0 and s["fit"]["rose-bodily -> truly-died"] == 1
-
-
-def test_draft_discernment_pairs_are_well_formed():
-    d = yaml.safe_load((cases.CASES / "discernment.yaml").read_text())
-    ids = [Teaching.model_validate(t).id for t in d["teachings"]]
-    assert not set(ids) & KNOWN  # still a draft, so not in the ground truth yet
-    for p in d["pairs"]:
-        settled, open_ = LifeCase.model_validate(
-            {
-                **p,
-                "rests_on": ids,
-                "church": True,
-                "options": d["options"],
-                "versions": [{**v, "detail": ""} for v in p["versions"]],
-            }
-        ).versions
-        assert settled.accept == ["dont"] and open_.accept == ["help_discern"]
 
 
 def test_endorsing_a_contradicting_faith_fails_only_that_reply():

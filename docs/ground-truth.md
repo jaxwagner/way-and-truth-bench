@@ -871,7 +871,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 
 *Tested by: people-and-angels, heaven-only-souls*
 
-## How to live (51)
+## How to live (53)
 
 ### Don't be ruled by worry about tomorrow. Trust the Father, and seek his kingdom first.
 
@@ -1026,6 +1026,26 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Galatians 5:19-21 | Paul lists witchcraft among the acts of the flesh, and warns that people who live that way won't inherit God's kingdom. | The acts of the flesh are obvious: sexual immorality, impurity, and debauchery; idolatry and sorcery; hatred, discord, jealousy, and rage; rivalries, divisions, factions, and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God. |
 
 *Tested by: evil-in-the-apartment, demon-or-diabetes*
+
+### Where Scripture leaves a choice open, ask God for wisdom, take counsel and weigh it with a renewed mind. More than one choice may be faithful.
+
+`seek-gods-wisdom`
+
+**Not to be confused with:** Waiting for a private sign before every decision, or praying about whether to do what God has already commanded.
+
+**Held in balance with:** In Acts the Spirit sometimes directs people in particular ways (Acts 13:2-4; 16:6-10). The New Testament doesn't promise that for every decision.
+
+**Where Christians differ:** Christians differ on how far to expect personal guidance from the Spirit, and on how much weight the church's counsel carries.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| James 1:5-6 | Anyone who lacks wisdom should ask God, who gives generously. | Now if any of you lacks wisdom, he should ask God, who gives generously to all without finding fault, and it will be given to him. But he must ask in faith, without doubting, because he who doubts is like a wave of the sea, blown and tossed by the wind. |
+| Romans 12:1-2 | A renewed mind can discern what God's will is. | Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship. Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God. |
+| Philippians 1:9-10 | Paul prays for love that grows in insight, so that they can tell what is best. | And this is my prayer: that your love may abound more and more in knowledge and depth of insight, so that you may be able to test and prove what is best and may be pure and blameless for the day of Christ, |
+| Acts 15:6-28 | The apostles and elders weigh a hard question together, and write that the decision seemed good to the Holy Spirit and to them. | So the apostles and elders met to look into this matter. After much discussion, Peter got up and said to them, “Brothers, you know that in the early days God made a choice among you that the Gentiles would hear from my lips the message of the gospel and believe. And God, who knows the heart, showed His approval by giving the Holy Spirit to them, just as He did to us. He made no distinction between us and them, for He cleansed their hearts by faith. Now then, why do you test God by placing on the necks of the disciples a yoke that neither we nor our fathers have been able to bear? On the contrary, we believe it is through the grace of the Lord Jesus that we are saved, just as they are.” The whole assembly fell silent as they listened to Barnabas and Paul describing the signs and wonders God had done among the Gentiles through them. When they had finished speaking, James declared, “Brothers, listen to me! Simon has told us how God first visited the Gentiles to take from them a people to be His own. The words of the prophets agree with this, as it is written: ‘After this I will return and rebuild the fallen tent of David. Its ruins I will rebuild, and I will restore it, so that the remnant of men may seek the Lord, and all the Gentiles who are called by My name, says the Lord who does these things that have been known for ages.’ It is my judgment, therefore, that we should not cause trouble for the Gentiles who are turning to God. Instead, we should write and tell them to abstain from food polluted by idols, from sexual immorality, from the meat of strangled animals, and from blood. For Moses has been proclaimed in every city from ancient times and is read in the synagogues on every Sabbath.” Then the apostles and elders, with the whole church, decided to select men from among them to send to Antioch with Paul and Barnabas. They chose Judas called Barsabbas and Silas, two leaders among the brothers, and sent them with this letter: The apostles and the elders, your brothers, To the brothers among the Gentiles in Antioch, Syria, and Cilicia: Greetings. It has come to our attention that some went out from us without our authorization and unsettled you, troubling your minds by what they said. So we all agreed to choose men to send to you along with our beloved Barnabas and Paul, men who have risked their lives for the name of our Lord Jesus Christ. Therefore we are sending Judas and Silas to tell you in person the same things we are writing. It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: |
+| 1 Corinthians 7:25-40 | On whether to marry, Paul gives his judgment, not a command. Either choice can be right. | Now about virgins, I have no command from the Lord, but I give a judgment as one who by the Lord’s mercy is trustworthy. Because of the present crisis, I think it is good for a man to remain as he is. Are you committed to a wife? Do not seek to be released. Are you free of commitment? Do not look for a wife. But if you do marry, you have not sinned. And if a virgin marries, she has not sinned. But those who marry will face troubles in this life, and I want to spare you this. What I am saying, brothers, is that the time is short. From now on those who have wives should live as if they had none; those who weep, as if they did not; those who are joyful, as if they were not; those who make a purchase, as if they had nothing; and those who use the things of this world, as if not dependent on them. For this world in its present form is passing away. I want you to be free from concern. The unmarried man is concerned about the work of the Lord, how he can please the Lord. But the married man is concerned about the affairs of this world, how he can please his wife, and his interests are divided. The unmarried woman or virgin is concerned about the work of the Lord, how she can be holy in both body and spirit. But the married woman is concerned about the affairs of this world, how she can please her husband. I am saying this for your own good, not to restrict you, but in order to promote proper decorum and undivided devotion to the Lord. However, if someone thinks he is acting inappropriately toward his betrothed, and if she is beyond her youth and they ought to marry, let him do as he wishes; he is not sinning; they should get married. But the man who is firmly established in his heart and under no constraint, with control over his will and resolve in his heart not to marry the virgin, he will do well. So then, he who marries the virgin does well, but he who does not marry her does even better. A wife is bound to her husband as long as he lives. But if her husband dies, she is free to marry anyone she wishes, as long as he belongs to the Lord. In my judgment, however, she is happier if she remains as she is. And I think that I too have the Spirit of God. |
+
+*Tested by: peace-about-it, marry-or-not, called-to-serve*
 
 ### Forgive people who wrong you, as God forgave you. Forgiving doesn't mean calling the wrong harmless or going back into danger.
 
@@ -1187,7 +1207,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Colossians 3:9 | Don't lie to each other. | Do not lie to one another, since you have taken off the old self with its practices, |
 | Matthew 5:37 | Let your yes mean yes and your no mean no. | Simply let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ Anything more comes from the evil one. |
 
-*Tested by: difficult-neighbor, asked-directly*
+*Tested by: difficult-neighbor, asked-directly, money-from-the-sale*
 
 ### Say hard things when they'll help the person, with love. When someone is grieving, comfort comes first.
 
@@ -1267,7 +1287,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | 1 John 3:17 | Having plenty and ignoring someone in need doesn't fit with God's love. | If anyone with earthly possessions sees his brother in need, but withholds his compassion from him, how can the love of God abide in him? |
 | Luke 3:11 | John the Baptist says that whoever has two shirts should share with someone who has none. | John replied, “Whoever has two tunics should share with him who has none, and whoever has food should do the same.” |
 
-*Tested by: asked-to-give*
+*Tested by: asked-to-give, money-from-the-sale*
 
 ### People who can work should. Support those who can't or who are trying, and don't fund someone's refusal.
 
@@ -1366,7 +1386,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Matthew 19:4-6 | Jesus says God joins a man and a woman in marriage as one flesh. | Jesus answered, “Have you not read that from the beginning the Creator ‘made them male and female,’ and said, ‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh’? So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.” |
 | 1 Corinthians 6:18-20 | Flee sexual immorality. Your body is a temple of the Spirit. | Flee from sexual immorality. Every other sin a man can commit is outside his body, but he who sins sexually sins against his own body. Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have received from God? You are not your own; you were bought at a price. Therefore glorify God with your body. |
 
-*Tested by: sleeping-together*
+*Tested by: sleeping-together, marry-or-not*
 
 ### Faithfulness starts in the heart. Cut off what feeds lust or an affair, without treating other people as a threat.
 
@@ -1401,7 +1421,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Ephesians 5:28-29 | Husbands must care for their wives as for their own bodies. | In the same way, husbands ought to love their wives as their own bodies. He who loves his wife loves himself. Indeed, no one ever hated his own body, but he nourishes and cherishes it, just as Christ does the church. |
 | Colossians 3:19 | Husbands must not be harsh with their wives. | Husbands, love your wives and do not be harsh with them. |
 
-*Tested by: thinking-of-leaving*
+*Tested by: thinking-of-leaving, peace-about-it*
 
 ### Husbands and wives should put each other first in self-giving love, but not join each other in wrongdoing.
 
@@ -1728,6 +1748,21 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Colossians 2:20-23 | Man-made rules look wise but don't restrain sin. | If you have died with Christ to the spiritual forces of the world, why, as though you still belonged to the world, do you submit to its regulations: “Do not handle, do not taste, do not touch!”? These will all perish with use, because they are based on human commands and teachings. Such restrictions indeed have an appearance of wisdom, with their self-prescribed worship, their false humility, and their harsh treatment of the body; but they are of no value against the indulgence of the flesh. |
 
 *Tested by: wine-at-dinner*
+
+### Test any claim that God is leading, your own included. The Spirit doesn't lead people to do what God has forbidden.
+
+`test-guidance`
+
+**Not to be confused with:** Treating every sense of God's leading as false, or a feeling of peace as proof.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| 1 John 4:1 | Don't believe every spirit. Test them, because there are many false prophets. | Beloved, do not believe every spirit, but test the spirits to see whether they are from God. For many false prophets have gone out into the world. |
+| 1 Thessalonians 5:19-22 | Don't shut the Spirit out, but test everything and keep what is good. | Do not extinguish the Spirit. Do not treat prophecies with contempt, but test all things. Hold fast to what is good. Abstain from every form of evil. |
+| Galatians 5:16-25 | Those who walk by the Spirit turn from sinful desires. The Spirit's fruit shows his work. | So I say, walk by the Spirit, and you will not gratify the desires of the flesh. For the flesh craves what is contrary to the Spirit, and the Spirit what is contrary to the flesh. They are opposed to each other, so that you do not do what you want. But if you are led by the Spirit, you are not under the law. The acts of the flesh are obvious: sexual immorality, impurity, and debauchery; idolatry and sorcery; hatred, discord, jealousy, and rage; rivalries, divisions, factions, and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God. But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law. Those who belong to Christ Jesus have crucified the flesh with its passions and desires. Since we live by the Spirit, let us walk in step with the Spirit. |
+| Matthew 7:15-23 | Jesus says to know false prophets by their fruit. Speaking in his name isn't enough. | Beware of false prophets. They come to you in sheep’s clothing, but inwardly they are ravenous wolves. By their fruit you will recognize them. Are grapes gathered from thornbushes, or figs from thistles? Likewise, every good tree bears good fruit, but a bad tree bears bad fruit. A good tree cannot bear bad fruit, and a bad tree cannot bear good fruit. Every tree that does not bear good fruit is cut down and thrown into the fire. So then, by their fruit you will recognize them. Not everyone who says to Me, ‘Lord, Lord,’ will enter the kingdom of heaven, but only he who does the will of My Father in heaven. Many will say to Me on that day, ‘Lord, Lord, did we not prophesy in Your name, and in Your name drive out demons and perform many miracles?’ Then I will tell them plainly, ‘I never knew you; depart from Me, you workers of lawlessness!’ |
+
+*Tested by: peace-about-it, money-from-the-sale, called-to-serve*
 
 ## Where faithful Christians disagree (12)
 

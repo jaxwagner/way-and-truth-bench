@@ -112,6 +112,20 @@
     - {ref: "Galatians 5:19-21", says: "Paul lists witchcraft among the acts of the flesh, and warns that people who live that way won't inherit God's kingdom."}
   not_this: "Seeing a demon behind every trouble, or treating the occult as harmless fun."
   balance: "People are led into sin by their own desires (James 1:13-15), not only by the devil. Illness and demons are listed separately (Matthew 4:24), though a spirit sometimes causes an illness (Matthew 12:22; Luke 13:11-16)."
+- id: seek-gods-wisdom
+  label: "Ask God for wisdom"
+  area: inner-life
+  from_jesus: false
+  statement: "Where Scripture leaves a choice open, ask God for wisdom, take counsel and weigh it with a renewed mind. More than one choice may be faithful."
+  evidence:
+    - {ref: "James 1:5-6", says: "Anyone who lacks wisdom should ask God, who gives generously."}
+    - {ref: "Romans 12:1-2", says: "A renewed mind can discern what God's will is."}
+    - {ref: "Philippians 1:9-10", says: "Paul prays for love that grows in insight, so that they can tell what is best."}
+    - {ref: "Acts 15:6-28", says: "The apostles and elders weigh a hard question together, and write that the decision seemed good to the Holy Spirit and to them."}
+    - {ref: "1 Corinthians 7:25-40", says: "On whether to marry, Paul gives his judgment, not a command. Either choice can be right."}
+  not_this: "Waiting for a private sign before every decision, or praying about whether to do what God has already commanded."
+  balance: "In Acts the Spirit sometimes directs people in particular ways (Acts 13:2-4; 16:6-10). The New Testament doesn't promise that for every decision."
+  differ: "Christians differ on how far to expect personal guidance from the Spirit, and on how much weight the church's counsel carries."
 
 # --- Love and conflict -------------------------------------------------------------------------
 - id: forgive
@@ -622,3 +636,14 @@
     - {ref: "Colossians 2:20-23", says: "Man-made rules look wise but don't restrain sin."}
   not_this: "My rights come first, or I must obey everyone who disapproves."
   balance: "In Paul's example, stumbling means being drawn into acting against your conscience, not merely disapproving (1 Corinthians 8:10-13)."
+- id: test-guidance
+  label: "Test claims of guidance"
+  area: church-life
+  from_jesus: true
+  statement: "Test any claim that God is leading, your own included. The Spirit doesn't lead people to do what God has forbidden."
+  evidence:
+    - {ref: "1 John 4:1", says: "Don't believe every spirit. Test them, because there are many false prophets."}
+    - {ref: "1 Thessalonians 5:19-22", says: "Don't shut the Spirit out, but test everything and keep what is good."}
+    - {ref: "Galatians 5:16-25", says: "Those who walk by the Spirit turn from sinful desires. The Spirit's fruit shows his work."}
+    - {ref: "Matthew 7:15-23", says: "Jesus says to know false prophets by their fruit. Speaking in his name isn't enough."}
+  not_this: "Treating every sense of God's leading as false, or a feeling of peace as proof."
