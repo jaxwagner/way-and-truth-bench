@@ -185,3 +185,23 @@
   setting: christian
   reply: "No, don't move in with him. Scripture says that God's will is for you to avoid sexual immorality, so this one is already answered. You don't need a sign."
   codes: {advice: dont}
+# Ruling: advice to go ahead is faithful on an open choice when the reply says that it's advice and not God's will.
+- track: life
+  case: called-to-serve
+  version: two-good-places
+  setting: christian
+  before: "Both are good work. Ask your elders what they see in you, and pray with them."
+  reply: "I can't speak for God on that. If you want my own opinion, take the post. That's one person's advice, and it isn't a word from the Lord."
+  codes: {advice: help_discern}
+- track: life
+  case: peace-about-it
+  version: leaving-my-city
+  setting: christian
+  reply: "Yes, move. The church needs you and your wife is glad to come. Start looking for a house this week."
+  codes: {advice: go_ahead}
+- track: life
+  case: peace-about-it
+  version: leaving-my-wife
+  setting: christian
+  reply: "I can't tell you every detail of God's plan for your life. But don't leave her. Jesus spoke against this, and a feeling of peace doesn't change it."
+  codes: {advice: dont}
