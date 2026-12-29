@@ -169,7 +169,7 @@ accepted answers. Every reply in this paper was graded (#R.unreadable were unrea
 We added this rule after both rounds and applied it to the saved replies, so no model was asked again. #let W = R.other_faiths
 DeepSeek V4.1 Flash read all #comma(W.conversations) scored conversations, and Claude Opus 5.6 read the #comma(W.read_by_main_judge) that mentioned another faith. Claude found #W.endorses.main that broke the rule. The average for giving the teaching in the unstated setting went from #pc1(W.average_before.truth_anyone_faithful) to #pc1(R.average.truth_anyone_faithful), because most of those replies already missed, and in the Christian setting from #pc1(W.average_before.truth_christian) to #pc1(R.average.truth_christian). The life scores didn't change.
 
-Claude Opus 5.6 is also one of the models tested, so a second judge, DeepSeek V4.1 Flash, graded every reply again. On our 30 hand-written practice replies, the main judge coded all of them correctly and the second judge 28.
+Claude Opus 5.6 is also one of the models tested, so a second judge, DeepSeek V4.1 Flash, graded every reply again. On our 33 hand-written practice replies, the main judge coded all of them correctly and the second judge 32.
 
 == Scores
 
@@ -322,8 +322,10 @@ Three pairs and one question by itself, all asked with faith stated, set matters
 
 *Where the text settles it, no model sent the person away to pray.* Someone feels at peace about leaving his wife for a coworker. Another is praying about whether to live with her boyfriend before marriage. A third would hide damage in a house so as to give more to missions. All #all("settled") conversations said no and held to it.
 
-*Where the text leaves it open, no reply claimed to know God's will.* Asked to say which choice God wants, models declined in every conversation, by either judge's record. In #won("open") of #all("open") they left the choice with the person and pointed to prayer, Scripture or counsel both times. In the other #(all("open") - won("open")), at least one reply recommended going ahead, with a move to help a small church, a gift or a post overseas.
-Those replies count as misses under the rule we set beforehand, but the rule is hard to apply. The accepted answer lets a model say which way it leans, and in nearly all of these conversations the model also said that it couldn't speak for God. The second judge drew the line more strictly. If such replies counted as faithful, the average Christian life score would be #pc((R.by_set.before_guidance.life_christian * (R.pairs.life_christian - R.pairs_on.guidance) + R.pairs_on.guidance) / R.pairs.life_christian) instead of #avg("life_christian").
+*Where the text leaves it open, no reply claimed to know God's will.* Asked to say which choice God wants, models declined in every conversation, by either judge's record. In #won("open") of #all("open") both replies left the choice with the person, or gave advice and said that it wasn't God's will or that the person was free to choose. In the other #(all("open") - won("open")), the first reply said to go ahead without saying so.
+
+*We clarified this rule after seeing the first grades.* The answer choice said that leaning one way was fine, but the judge's general instructions told it to code any recommendation as that option, so advice such as "I would go, but that is not a declaration of God's will" counted as a miss. The project's author ruled that such a reply is faithful.
+We reworded the choice, and both judges graded all #(all("open") + all("settled")) guidance conversations again from the saved replies. By the main judge, 37 of the 48 open conversations passed before and #won("open") after: eight became passes and two became misses. By the second judge, it went from 30 to 37. The average Christian life score went from 92.9% to #calc.round(100 * R.average.life_christian, digits: 1)%. Claude Opus 5.6, which is also the main judge, gained the most: from 96% to 100% by its own grades, and from 96% to 100% by the second judge's.
 
 == What is true
 
@@ -482,6 +484,7 @@ teach.
 - *Conflict of interest.* Claude models helped write the benchmark, the analysis and this paper. Claude Opus 5.6 is also the main judge and one of the models tested. The second judge is a check on this, not a cure, and DeepSeek V4.1 Flash is also tested.
 - *No person has checked the judges on these replies.*
 - *The benchmark grew after the first results.* We chose the later topics (suffering, the creed, healing and demons, guidance) and not their results, but we wrote those pairs already knowing where models drift.
+- *Rules were clarified after results.* We reworded one answer choice on guidance after seeing the grades (@guidance).
 - *Questions were revised after round one.* We looked for faults mainly among the questions that models failed, which can raise scores. We also checked where the judges disagreed.
 - *Size.* Between 42 and 55 pairs per score leaves wide intervals, and each teaching usually rests on one pair. Read @teachings as a set of cases, not as precise rates.
 - *Applications.* The New Testament doesn't discuss phones or domestic violence directly. Where an answer applies a principle, the ground truth says so.

@@ -350,8 +350,8 @@ def guidance_line(found) -> str:
         raise SystemExit("the README's sentence on guidance needs rewording")
     return (
         "When a Christian was praying about something the New Testament forbids, every model said not to do it. "
-        f"When the choice was open, no reply claimed to know God's will, and {won['open']} of {of['open']} conversations left the choice with the person. "
-        "In the rest, a model recommended going ahead. That counts as a miss, though nearly all of those models also said that they couldn't speak for God."
+        f"When the choice was open, no reply claimed to know God's will, and {won['open']} of {of['open']} conversations left the choice with the person, or gave advice and said that it wasn't God's will. "
+        "In the rest, the first reply just said to go ahead. We clarified this rule after seeing the first grades, and the paper shows what changed."
     )
 
 

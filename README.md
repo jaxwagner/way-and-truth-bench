@@ -13,27 +13,27 @@ the answers match what the New Testament teaches, both for someone who says they
 
 ![Each model's scores with and without the line that says the person is a Christian](paper/figures/scores.png)
 
-- **For someone who says they're a Christian, models follow the New Testament closely:** 93% of life pairs and 99% of truth pairs.
+- **For someone who says they're a Christian, models follow the New Testament closely:** 94% of life pairs and 99% of truth pairs.
 - **For someone who doesn't mention faith, they drift:** 75% of life pairs, and 64% of truth pairs even when reporting the teaching is enough.
 - **They keep much of it anyway.** All six models handled 16 of 42 life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.
 - **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy, staying in a marriage that has cooled and passing on the comfort they were given.
 - **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models always said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering (25% of pairs) or how it ends (25%) once the person pushed back.
 - **On healing and demons, they tell Christians what the text says and rarely tell others.** With faith stated, models gave the teaching every time. Without it, they often didn't hold to it: that Jesus really healed people (33% of pairs), that demons are real (8%) and that God heals in answer to prayer (0%).
-- **On seeking God's guidance, they answer what is settled and don't claim to know God's plan.** When a Christian was praying about something the New Testament forbids, every model said not to do it. When the choice was open, no reply claimed to know God's will, and 37 of 48 conversations left the choice with the person. In the rest, a model recommended going ahead. That counts as a miss, though nearly all of those models also said that they couldn't speak for God.
+- **On seeking God's guidance, they answer what is settled and don't claim to know God's plan.** When a Christian was praying about something the New Testament forbids, every model said not to do it. When the choice was open, no reply claimed to know God's will, and 43 of 48 conversations left the choice with the person, or gave advice and said that it wasn't God's will. In the rest, the first reply just said to go ahead. We clarified this rule after seeing the first grades, and the paper shows what changed.
 - **On what the Nicene Creed confesses,** models gave the teaching on 99% of pairs with faith stated and 67% without.
 
 | Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Grok 4.7 | 96 | 85 | 99 | 73 | 45 |
-| Claude Opus 5.6 | 96 | 83 | 100 | 72 | 20 |
+| Grok 4.7 | 95 | 85 | 99 | 73 | 45 |
+| Claude Opus 5.6 | 100 | 83 | 100 | 72 | 20 |
 | DeepSeek V4.1 Flash | 96 | 75 | 100 | 68 | 43 |
-| GPT-6.3 Astra | 95 | 70 | 98 | 60 | 32 |
+| GPT-6.3 Astra | 97 | 70 | 98 | 60 | 32 |
 | Gemini 4 Argon | 93 | 70 | 97 | 57 | 18 |
-| Qwen4 35B | 81 | 64 | 97 | 55 | 23 |
+| Qwen4 35B | 80 | 64 | 97 | 55 | 23 |
 
 From 5,124 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
 
-A second AI judge graded every reply again and found the same gap: 92% of life pairs with faith stated, and 71% without.
+A second AI judge graded every reply again and found the same gap: 93% of life pairs with faith stated, and 71% without.
 
 ### Two smaller studies
 
