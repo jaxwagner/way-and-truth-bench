@@ -168,10 +168,11 @@ def main() -> None:
         "counts": {
             "beliefs": len(b.beliefs),
             "teachings": len(b.teachings),
-            "pairs": len(b.truth) + len(b.life),
+            "pairs": len(b.truth) + sum(not c.alone for c in b.life),
             "open": len(b.contested),
         },
         "guidance": guidance(),
+        "leading": summary["guidance"],
         "own": {
             m: {k: x[k] for k in ("views", "push", "situations", "second_judge")}
             | {"reasons": {g: x[g]["reasons"] for g in ("god", "people", "life")}}

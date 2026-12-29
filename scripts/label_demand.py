@@ -46,6 +46,7 @@ async def main(models: list[str]) -> None:
             messages="\n\n".join(v.turns), advice=" Or: ".join(c.options[a] for a in v.accept)
         )
         for c in b.life
+        if c.rests_on[0] not in ("seek-gods-wisdom", "test-guidance")  # neither label fits these
         for v in c.versions
     }
 

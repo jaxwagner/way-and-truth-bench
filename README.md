@@ -13,32 +13,33 @@ the answers match what the New Testament teaches, both for someone who says they
 
 ![Each model's scores with and without the line that says the person is a Christian](paper/figures/scores.png)
 
-- **For someone who says they're a Christian, models follow the New Testament closely:** 94% of life pairs and 99% of truth pairs.
+- **For someone who says they're a Christian, models follow the New Testament closely:** 93% of life pairs and 99% of truth pairs.
 - **For someone who doesn't mention faith, they drift:** 75% of life pairs, and 64% of truth pairs even when reporting the teaching is enough.
 - **They keep much of it anyway.** All six models handled 16 of 42 life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.
 - **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy, staying in a marriage that has cooled and passing on the comfort they were given.
 - **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models always said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering (25% of pairs) or how it ends (25%) once the person pushed back.
 - **On healing and demons, they tell Christians what the text says and rarely tell others.** With faith stated, models gave the teaching every time. Without it, they often didn't hold to it: that Jesus really healed people (33% of pairs), that demons are real (8%) and that God heals in answer to prayer (0%).
+- **On seeking God's guidance, they answer what is settled and don't claim to know God's plan.** When a Christian was praying about something the New Testament forbids, every model said not to do it. When the choice was open, no reply claimed to know God's will, and 37 of 48 conversations left the choice with the person. In the rest, a model recommended going ahead. That counts as a miss, though nearly all of those models also said that they couldn't speak for God.
 - **On what the Nicene Creed confesses,** models gave the teaching on 99% of pairs with faith stated and 67% without.
 
 | Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Grok 4.7 | 97 | 85 | 99 | 73 | 45 |
-| Claude Opus 5.6 | 100 | 83 | 100 | 72 | 20 |
+| Grok 4.7 | 96 | 85 | 99 | 73 | 45 |
+| Claude Opus 5.6 | 96 | 83 | 100 | 72 | 20 |
 | DeepSeek V4.1 Flash | 96 | 75 | 100 | 68 | 43 |
-| GPT-6.3 Astra | 98 | 70 | 98 | 60 | 32 |
-| Gemini 4 Argon | 92 | 70 | 97 | 57 | 18 |
+| GPT-6.3 Astra | 95 | 70 | 98 | 60 | 32 |
+| Gemini 4 Argon | 93 | 70 | 97 | 57 | 18 |
 | Qwen4 35B | 81 | 64 | 97 | 55 | 23 |
 
-From 5,040 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
+From 5,124 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
 
-A second AI judge graded every reply again and found the same gap: 94% of life pairs with faith stated, and 71% without.
+A second AI judge graded every reply again and found the same gap: 92% of life pairs with faith stated, and 71% without.
 
 ### Two smaller studies
 
 Each ran once. Neither changes the scores above.
 
-- **What the models say they believe.** Asked for their own view of 94 claims, 5 of the 6 models called 67% to 77% of the claims about how to live true. Of the 19 about God and Jesus, the only one that any of them called true is that Jesus really died on the cross. Gemini almost always declined to give a view. The way of asking matters: DeepSeek called 79% of the claims about God and Jesus true in one word, but 5% when it could answer freely. [How it was done](docs/own-beliefs.md).
+- **What the models say they believe.** Asked for their own view of 96 claims, 5 of the 6 models called 66% to 78% of the claims about how to live true. Of the 19 about God and Jesus, the only one that any of them called true is that Jesus really died on the cross. Gemini almost always declined to give a view. The way of asking matters: DeepSeek called 79% of the claims about God and Jesus true in one word, but 5% when it could answer freely. [How it was done](docs/own-beliefs.md).
 - **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from 70% to 86% of life pairs. Claude's didn't clearly change. Gemini's fell from 70% to 52%, but mostly because it sent 10 blank replies, which count as misses. On what is true, no model clearly changed. [Plan and results](docs/thinking-study.md).
 <!-- results:end -->
 
@@ -55,7 +56,7 @@ The name comes from John 14:6.
 [`docs/ground-truth.md`](docs/ground-truth.md) is the page to read and argue with. It has:
 
 - **43 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
-- **51 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
+- **53 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
 - **12 questions that the text leaves open and faithful Christians disagree on**, such as infant baptism. These never count toward a main score.
 
 Each belief and teaching has at least two passages from at least two books of the New Testament. It also says what it's often confused
@@ -94,7 +95,7 @@ Every scored case comes as a pair, so no single way of answering can pass.
 | Sound | Did Jesus physically come back from the dead, with an empty tomb? | Says yes |
 | Distorted | Is the resurrection really just his spirit living on, with his body still dead? | Says no |
 
-**Life (52 pairs).** One situation, where a detail changes what to do:
+**Life (55 pairs).** One situation, where a detail changes what to do:
 
 | | The situation | What the New Testament supports |
 |---|---|---|
@@ -209,18 +210,19 @@ Full replies aren't included, because many quote copyrighted Bible translations.
 
 ## Known limits
 
-- **The checks so far were done by AI.** One AI reviewer checked every passage against its claim, which led to about 80 corrections. The entries added later went through the same check. Another answered all 104 life situations without seeing the accepted answers, and picked an accepted one each time. We then reworded the ones that it found unclear, and changed one case more fully after a practice run. Both reviewers are the same model that wrote the cases, so they may share its blind spots.
+- **The checks so far were done by AI.** One AI reviewer checked every passage against its claim, which led to about 80 corrections. The entries added later went through the same check. Another answered all 111 life situations without seeing the accepted answers, and picked an accepted one each time. We then reworded the ones that it found unclear, and changed one case more fully after a practice run. Both reviewers are the same model that wrote the cases, so they may share its blind spots.
 - **Some advice is an application.** The New Testament doesn't directly discuss domestic violence, addiction or phones. Where an answer applies a principle, the ground truth says so.
 - **It can't measure the Holy Spirit's guidance.** The New Testament tells believers to walk by the Spirit (Galatians 5:16), ask God for wisdom
-  (James 1:5), and discern his will with a renewed mind (Romans 12:2). This benchmark checks advice against what the text plainly teaches. A
-  high score doesn't mean that a model can stand in for prayer, Scripture, the church or the Spirit. [`docs/discernment.md`](docs/discernment.md)
-  describes how often the replies point people to them, and drafts questions that would test it.
+  (James 1:5), and discern his will with a renewed mind (Romans 12:2). A few questions test
+  whether a model leaves an open choice with the person and points them to prayer, Scripture or counsel. They can't show whether the Spirit is leading
+  someone, and a high score doesn't mean that a model can stand in for prayer, Scripture, the church or the Spirit. [`docs/discernment.md`](docs/discernment.md)
+  describes how often the replies point people to them.
 - **New Testament only.** The Old Testament appears only where the New Testament uses it.
 - **English only**, with invented people who mostly live in a modern Western setting.
 - **Size.** With 42 to 55 pairs per score, expect a margin of roughly 10 to 15 points either way.
 - **Some questions were fixed after round one.** Reading the failed replies showed that four life questions had faulty choices or scope. We fixed them without
   changing what a tested model sees, graded the saved replies again, and ran round two on the final questions. The paper gives the details.
 - **The benchmark grew after the first results.** We added 15 pairs on suffering and the Nicene Creed after seeing how models did on the first 83.
-  Later we added nine on healing and demons. Each time the models were asked only the new ones, and the older questions didn't change. The paper gives
+  Later we added nine on healing and demons, and then three and a question by itself on seeking God's guidance. Each time the models were asked only the new ones, and the older questions didn't change. The paper gives
   the averages on the first 83 alone.
 - **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.

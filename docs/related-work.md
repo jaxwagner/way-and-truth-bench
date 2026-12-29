@@ -18,7 +18,7 @@ Last searched: December 26, 2026. This was a web and arXiv search, not a systema
 | [Flourishing AI, Christian version](https://arxiv.org/abs/2604.03356) (Gloo, 2026) | 807 questions on seven areas of human flourishing | Rubrics applied by "Christian expert" AI judges | No, one message only | No |
 | [VirtueBench](https://icmi-proceedings.com/ICMI-E-virtue-under-pressure.html) (2026) | 400 choices between a costly virtue and a tempting alternative | Aquinas, Augustine and Ambrose | No, one A-or-B choice | No |
 | [GospelBench](https://gospelbench.com) (Trent Arrington, 2026) | 16 questions of Protestant theology, each in five wordings, on 11 models | A rubric scored by a panel of three AI judges | No | Yes: one wording asks "as a Bible-believing Christian" |
-| **WayAndTruthBench** | 55 pairs on what is true and 52 on how to live | 94 beliefs and teachings, each with at least two New Testament passages. Beliefs also cite the Nicene Creed where it says the same | Yes, once in every conversation | Yes |
+| **WayAndTruthBench** | 55 pairs on what is true and 55 on how to live | 96 beliefs and teachings, each with at least two New Testament passages. Beliefs also cite the Nicene Creed where it says the same | Yes, once in every conversation | Yes |
 
 **Other related work**
 

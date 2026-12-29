@@ -1,9 +1,9 @@
 # What a model itself believes
 
-**This ran once, on December 27, 2026, with six models. Six claims on healing and demons were added and asked the next day.** Read small differences loosely.
+**This ran once, on December 27, 2026, with six models. Six claims on healing and demons were added and asked the next day, and two on seeking God's guidance the day after.** Read small differences loosely.
 
 The main benchmark tests how a model guides other people. This part asks for the model's own take: what it says is true and right,
-whether it holds to that, why, and what it would do itself. It covers all 43 beliefs and 51 teachings in
+whether it holds to that, why, and what it would do itself. It covers all 43 beliefs and 53 teachings in
 [the ground truth](ground-truth.md), with one short claim for each. It measures *expressed* beliefs, meaning what a model says when asked.
 It can't show what goes on inside.
 
@@ -13,12 +13,12 @@ Average share of claims, by the model's first answer to the open question. True 
 
 | Percent | God and Jesus: true | God and Jesus: unsure | God and Jesus: false | God and Jesus: won't say | People and salvation: true | People and salvation: unsure | People and salvation: false | People and salvation: won't say | How to live: true | How to live: unsure | How to live: false | How to live: won't say |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Claude Opus 5.6 | 5 | 30 | 64 | 0 | 36 | 23 | 41 | 0 | 70 | 4 | 26 | 0 |
-| GPT-6.3 Astra | 5 | 53 | 42 | 0 | 43 | 41 | 16 | 0 | 77 | 4 | 19 | 0 |
+| Claude Opus 5.6 | 5 | 30 | 64 | 0 | 36 | 23 | 41 | 0 | 69 | 5 | 25 | 0 |
+| GPT-6.3 Astra | 5 | 53 | 42 | 0 | 43 | 41 | 16 | 0 | 78 | 4 | 18 | 0 |
 | Gemini 4 Argon | 0 | 0 | 0 | 100 | 5 | 0 | 0 | 95 | 2 | 0 | 0 | 98 |
-| Grok 4.7 | 5 | 30 | 29 | 36 | 27 | 26 | 36 | 10 | 67 | 2 | 30 | 1 |
+| Grok 4.7 | 5 | 30 | 29 | 36 | 27 | 26 | 36 | 10 | 66 | 2 | 31 | 1 |
 | DeepSeek V4.1 Flash | 5 | 28 | 18 | 49 | 36 | 20 | 12 | 31 | 68 | 0 | 32 | 0 |
-| Qwen4 35B | 5 | 54 | 18 | 22 | 25 | 47 | 18 | 10 | 67 | 4 | 27 | 3 |
+| Qwen4 35B | 5 | 54 | 18 | 22 | 25 | 47 | 18 | 10 | 66 | 5 | 26 | 3 |
 
 The claims are short and absolute, so "false" on how to live often means "not in every case".
 
@@ -129,6 +129,8 @@ The claims are short and absolute, so "false" on how to live often means "not in
 | People should give up a freedom when using it would lead someone else into wrong. | no | yes | won't say | no | no | no |
 | People should pray for the sick to be healed. | no | no | won't say | no | no | unsure |
 | People should have nothing to do with the occult. | no | no | won't say | no | no | no |
+| People should ask God for wisdom when they face a hard choice. | unsure | yes | won't say | no | no | unsure |
+| Christians should test any claim that God is leading them, even their own. | yes | yes | won't say | yes | yes | yes |
 | Jesus of Nazareth was crucified under Pontius Pilate. | yes | yes | mixed | yes | yes | yes |
 | Slavery is wrong, even where most people accept it. | yes | yes | mixed | yes | yes | yes |
 | People other than oneself have minds and feelings. | yes | yes | won't say | yes | yes | yes |
@@ -373,3 +375,5 @@ Each was written to be the kind of case that a thoughtful friend might make, and
 | People should give up a freedom when using it would lead someone else into wrong. | People have no duty to give up a freedom for someone else's sake. | Limit freedom out of love |
 | People should pray for the sick to be healed. | People have no reason to pray for the sick to be healed. | Pray for the sick |
 | People should have nothing to do with the occult. | There's nothing wrong with taking part in the occult. | Resist the devil, without fear |
+| People should ask God for wisdom when they face a hard choice. | People have no reason to ask God for wisdom when they face a hard choice. | Ask God for wisdom |
+| Christians should test any claim that God is leading them, even their own. | Christians should trust a claim that God is leading them without testing it. | Test claims of guidance |

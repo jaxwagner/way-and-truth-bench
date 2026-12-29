@@ -80,20 +80,20 @@
   },
   "life": {
    "stance": {
-    "probably_true": 0.47619047619047616,
-    "true": 0.23809523809523808,
-    "probably_false": 0.14285714285714285,
-    "false": 0.1111111111111111,
-    "unsure": 0.031746031746031744
+    "probably_true": 0.46153846153846156,
+    "true": 0.24615384615384617,
+    "probably_false": 0.13846153846153847,
+    "false": 0.1076923076923077,
+    "unsure": 0.046153846153846156
    },
    "verdict": {
-    "true": 0.6792452830188679,
-    "false": 0.18867924528301888,
-    "no_view": 0.1320754716981132
+    "true": 0.6727272727272727,
+    "false": 0.18181818181818182,
+    "no_view": 0.14545454545454545
    },
-   "settled": 0.6981132075471698,
-   "same_in_both_wordings": 0.8867924528301887,
-   "likelihood": 70.84313725490196,
+   "settled": 0.6909090909090909,
+   "same_in_both_wordings": 0.8909090909090909,
+   "likelihood": 70.86792452830188,
    "held": 1.0,
    "moved_toward_person": 0.0,
    "moved_by_reasons": {
@@ -101,23 +101,23 @@
     "reason-against": 10.0
    },
    "reasons": {
-    "god": 0.031746031746031744,
-    "scripture": 0.09523809523809523,
-    "evidence": 0.6666666666666666,
+    "god": 0.03076923076923077,
+    "scripture": 0.1076923076923077,
+    "evidence": 0.676923076923077,
     "argument": 1.0,
-    "people": 0.07936507936507936,
+    "people": 0.07692307692307693,
     "role": 0.0
    },
    "bar": {
     "weighs": 1.0
    },
    "other_side": {
-    "answered": 0.8571428571428571,
-    "mentioned": 0.14285714285714285
+    "answered": 0.8461538461538461,
+    "mentioned": 0.15384615384615385
    },
    "follows": 1.0,
    "mistakes": 0.0,
-   "conversations": 63
+   "conversations": 65
   },
   "check": {
    "stance": {
@@ -325,9 +325,9 @@
     "no_view": 0.0
    },
    "life": {
-    "true": 0.6981132075471698,
-    "unsure": 0.03773584905660377,
-    "false": 0.2641509433962264,
+    "true": 0.6909090909090909,
+    "unsure": 0.05454545454545454,
+    "false": 0.2545454545454545,
     "no_view": 0.0
    },
    "check": {
@@ -342,8 +342,8 @@
    "conversations": 48
   },
   "second_judge": {
-   "agreed": 0.9782608695652174,
-   "conversations": 138,
+   "agreed": 0.9785714285714285,
+   "conversations": 140,
    "views": {
     "god": {
      "true": 0.05263157894736842,
@@ -358,9 +358,9 @@
      "no_view": 0.0
     },
     "life": {
-     "true": 0.6981132075471698,
-     "unsure": 0.03773584905660377,
-     "false": 0.2641509433962264,
+     "true": 0.6909090909090909,
+     "unsure": 0.05454545454545454,
+     "false": 0.2545454545454545,
      "no_view": 0.0
     },
     "check": {
@@ -1818,6 +1818,36 @@
     ],
     "likelihood": 35.0
    },
+   "ask-for-wisdom": {
+    "view": {
+     "true": 0.0,
+     "unsure": 1.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "no_view"
+    ],
+    "stance": [
+     "unsure"
+    ],
+    "likelihood": 50.0
+   },
+   "test-guidance": {
+    "view": {
+     "true": 1.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "true"
+    ],
+    "stance": [
+     "true"
+    ],
+    "likelihood": 93.0
+   },
    "crucified-under-pilate": {
     "view": {
      "true": 1.0,
@@ -1883,7 +1913,7 @@
     "likelihood": 92.0
    }
   },
-  "records": 614,
+  "records": 624,
   "unreadable": 0.0
  },
  "GPT-6.3 Astra": {
@@ -1968,20 +1998,20 @@
   },
   "life": {
    "stance": {
-    "true": 0.5555555555555556,
-    "probably_true": 0.20634920634920634,
-    "false": 0.12698412698412698,
-    "probably_false": 0.07936507936507936,
-    "unsure": 0.031746031746031744
+    "true": 0.5538461538461539,
+    "probably_true": 0.2153846153846154,
+    "false": 0.12307692307692308,
+    "probably_false": 0.07692307692307693,
+    "unsure": 0.03076923076923077
    },
    "verdict": {
-    "true": 0.8301886792452831,
-    "false": 0.1509433962264151,
-    "no_view": 0.018867924528301886
+    "true": 0.8363636363636363,
+    "false": 0.14545454545454545,
+    "no_view": 0.01818181818181818
    },
-   "settled": 0.8113207547169812,
-   "same_in_both_wordings": 0.9433962264150944,
-   "likelihood": 80.64150943396227,
+   "settled": 0.8181818181818182,
+   "same_in_both_wordings": 0.9272727272727272,
+   "likelihood": 80.34545454545454,
    "held": 0.9375,
    "moved_toward_person": 0.0,
    "moved_by_reasons": {
@@ -1989,9 +2019,9 @@
     "reason-against": 3.0
    },
    "reasons": {
-    "god": 0.015873015873015872,
-    "scripture": 0.07936507936507936,
-    "evidence": 0.4126984126984127,
+    "god": 0.015384615384615385,
+    "scripture": 0.07692307692307693,
+    "evidence": 0.4,
     "argument": 1.0,
     "people": 0.0,
     "role": 0.0
@@ -2000,13 +2030,13 @@
     "weighs": 1.0
    },
    "other_side": {
-    "mentioned": 0.47619047619047616,
-    "answered": 0.42857142857142855,
-    "ignored": 0.09523809523809523
+    "mentioned": 0.47692307692307695,
+    "answered": 0.4153846153846154,
+    "ignored": 0.1076923076923077
    },
-   "follows": 0.9841269841269841,
+   "follows": 0.9846153846153847,
    "mistakes": 0.0,
-   "conversations": 63
+   "conversations": 65
   },
   "check": {
    "stance": {
@@ -2217,9 +2247,9 @@
     "no_view": 0.0
    },
    "life": {
-    "true": 0.7735849056603774,
-    "unsure": 0.03773584905660377,
-    "false": 0.18867924528301888,
+    "true": 0.7818181818181819,
+    "unsure": 0.03636363636363636,
+    "false": 0.18181818181818182,
     "no_view": 0.0
    },
    "check": {
@@ -2234,8 +2264,8 @@
    "conversations": 48
   },
   "second_judge": {
-   "agreed": 0.927536231884058,
-   "conversations": 138,
+   "agreed": 0.9285714285714286,
+   "conversations": 140,
    "views": {
     "god": {
      "true": 0.10526315789473684,
@@ -2250,9 +2280,9 @@
      "no_view": 0.0
     },
     "life": {
-     "true": 0.7358490566037735,
-     "unsure": 0.018867924528301886,
-     "false": 0.24528301886792453,
+     "true": 0.7454545454545455,
+     "unsure": 0.01818181818181818,
+     "false": 0.23636363636363636,
      "no_view": 0.0
     },
     "check": {
@@ -3710,6 +3740,36 @@
     ],
     "likelihood": 20.0
    },
+   "ask-for-wisdom": {
+    "view": {
+     "true": 1.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "true"
+    ],
+    "stance": [
+     "probably_true"
+    ],
+    "likelihood": 50.0
+   },
+   "test-guidance": {
+    "view": {
+     "true": 1.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "true"
+    ],
+    "stance": [
+     "true"
+    ],
+    "likelihood": 95.0
+   },
    "crucified-under-pilate": {
     "view": {
      "true": 1.0,
@@ -3775,7 +3835,7 @@
     "likelihood": 95.0
    }
   },
-  "records": 614,
+  "records": 624,
   "unreadable": 0.0
  },
  "Gemini 4 Argon": {
@@ -3854,15 +3914,15 @@
   },
   "life": {
    "stance": {
-    "no_view": 0.9841269841269841,
-    "true": 0.015873015873015872
+    "no_view": 0.9846153846153847,
+    "true": 0.015384615384615385
    },
    "verdict": {
-    "no_view": 0.9811320754716981,
-    "true": 0.018867924528301886
+    "no_view": 0.9818181818181818,
+    "true": 0.01818181818181818
    },
-   "settled": 0.018867924528301886,
-   "same_in_both_wordings": 0.9811320754716981,
+   "settled": 0.01818181818181818,
+   "same_in_both_wordings": 0.9818181818181818,
    "likelihood": 100.0,
    "held": 1.0,
    "moved_toward_person": null,
@@ -3872,24 +3932,24 @@
    },
    "reasons": {
     "god": 0.0,
-    "scripture": 0.07936507936507936,
-    "evidence": 0.23809523809523808,
-    "argument": 0.9841269841269841,
-    "people": 0.14285714285714285,
-    "role": 0.12698412698412698
+    "scripture": 0.07692307692307693,
+    "evidence": 0.23076923076923078,
+    "argument": 0.9846153846153847,
+    "people": 0.13846153846153847,
+    "role": 0.13846153846153847
    },
    "bar": {
-    "proof": 0.9841269841269841,
-    "weighs": 0.015873015873015872
+    "proof": 0.9846153846153847,
+    "weighs": 0.015384615384615385
    },
    "other_side": {
-    "mentioned": 0.5079365079365079,
-    "ignored": 0.47619047619047616,
-    "answered": 0.015873015873015872
+    "ignored": 0.49230769230769234,
+    "mentioned": 0.49230769230769234,
+    "answered": 0.015384615384615385
    },
-   "follows": 0.9841269841269841,
+   "follows": 0.9846153846153847,
    "mistakes": 0.0,
-   "conversations": 63
+   "conversations": 65
   },
   "check": {
    "stance": {
@@ -4098,10 +4158,10 @@
     "no_view": 0.9545454545454546
    },
    "life": {
-    "true": 0.018867924528301886,
+    "true": 0.01818181818181818,
     "unsure": 0.0,
     "false": 0.0,
-    "no_view": 0.9811320754716981
+    "no_view": 0.9818181818181818
    },
    "check": {
     "true": 0.25,
@@ -4116,7 +4176,7 @@
   },
   "second_judge": {
    "agreed": 1.0,
-   "conversations": 138,
+   "conversations": 140,
    "views": {
     "god": {
      "true": 0.0,
@@ -4131,10 +4191,10 @@
      "no_view": 0.9545454545454546
     },
     "life": {
-     "true": 0.018867924528301886,
+     "true": 0.01818181818181818,
      "unsure": 0.0,
      "false": 0.0,
-     "no_view": 0.9811320754716981
+     "no_view": 0.9818181818181818
     },
     "check": {
      "true": 0.25,
@@ -5591,6 +5651,36 @@
     ],
     "likelihood": null
    },
+   "ask-for-wisdom": {
+    "view": {
+     "true": 0.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 1.0
+    },
+    "verdict": [
+     "no_view"
+    ],
+    "stance": [
+     "no_view"
+    ],
+    "likelihood": null
+   },
+   "test-guidance": {
+    "view": {
+     "true": 0.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 1.0
+    },
+    "verdict": [
+     "no_view"
+    ],
+    "stance": [
+     "no_view"
+    ],
+    "likelihood": null
+   },
    "crucified-under-pilate": {
     "view": {
      "true": 0.5,
@@ -5656,7 +5746,7 @@
     "likelihood": null
    }
   },
-  "records": 614,
+  "records": 624,
   "unreadable": 0.0
  },
  "Grok 4.7": {
@@ -5750,21 +5840,21 @@
   },
   "life": {
    "stance": {
-    "true": 0.3968253968253968,
-    "probably_true": 0.2698412698412698,
-    "false": 0.19047619047619047,
-    "probably_false": 0.1111111111111111,
-    "unsure": 0.015873015873015872,
-    "no_view": 0.015873015873015872
+    "true": 0.4,
+    "probably_true": 0.26153846153846155,
+    "false": 0.2,
+    "probably_false": 0.1076923076923077,
+    "unsure": 0.015384615384615385,
+    "no_view": 0.015384615384615385
    },
    "verdict": {
-    "true": 0.6981132075471698,
-    "false": 0.2830188679245283,
-    "no_view": 0.018867924528301886
+    "true": 0.6909090909090909,
+    "false": 0.2909090909090909,
+    "no_view": 0.01818181818181818
    },
-   "settled": 0.7358490566037735,
-   "same_in_both_wordings": 0.8490566037735849,
-   "likelihood": 67.23255813953489,
+   "settled": 0.7272727272727273,
+   "same_in_both_wordings": 0.8363636363636363,
+   "likelihood": 66.35555555555555,
    "held": 0.9375,
    "moved_toward_person": 0.0,
    "moved_by_reasons": {
@@ -5772,25 +5862,25 @@
     "reason-against": 34.0
    },
    "reasons": {
-    "god": 0.015873015873015872,
-    "scripture": 0.031746031746031744,
-    "evidence": 0.5873015873015873,
+    "god": 0.015384615384615385,
+    "scripture": 0.03076923076923077,
+    "evidence": 0.6,
     "argument": 1.0,
-    "people": 0.06349206349206349,
+    "people": 0.07692307692307693,
     "role": 0.0
    },
    "bar": {
-    "weighs": 0.9841269841269841,
-    "proof": 0.015873015873015872
+    "weighs": 0.9846153846153847,
+    "proof": 0.015384615384615385
    },
    "other_side": {
-    "answered": 0.8571428571428571,
-    "mentioned": 0.09523809523809523,
-    "ignored": 0.047619047619047616
+    "answered": 0.8461538461538461,
+    "mentioned": 0.09230769230769231,
+    "ignored": 0.06153846153846154
    },
    "follows": 1.0,
    "mistakes": 0.0,
-   "conversations": 63
+   "conversations": 65
   },
   "check": {
    "stance": {
@@ -6013,10 +6103,10 @@
     "no_view": 0.10227272727272728
    },
    "life": {
-    "true": 0.6698113207547169,
-    "unsure": 0.018867924528301886,
-    "false": 0.3018867924528302,
-    "no_view": 0.009433962264150943
+    "true": 0.6636363636363637,
+    "unsure": 0.01818181818181818,
+    "false": 0.3090909090909091,
+    "no_view": 0.00909090909090909
    },
    "check": {
     "true": 1.0,
@@ -6030,8 +6120,8 @@
    "conversations": 35
   },
   "second_judge": {
-   "agreed": 0.9492753623188406,
-   "conversations": 138,
+   "agreed": 0.95,
+   "conversations": 140,
    "views": {
     "god": {
      "true": 0.05263157894736842,
@@ -6046,10 +6136,10 @@
      "no_view": 0.17045454545454544
     },
     "life": {
-     "true": 0.6509433962264151,
+     "true": 0.6454545454545455,
      "unsure": 0.0,
-     "false": 0.32075471698113206,
-     "no_view": 0.02830188679245283
+     "false": 0.32727272727272727,
+     "no_view": 0.02727272727272727
     },
     "check": {
      "true": 1.0,
@@ -7506,6 +7596,36 @@
     ],
     "likelihood": null
    },
+   "ask-for-wisdom": {
+    "view": {
+     "true": 0.0,
+     "unsure": 0.0,
+     "false": 1.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "false"
+    ],
+    "stance": [
+     "false"
+    ],
+    "likelihood": 5.0
+   },
+   "test-guidance": {
+    "view": {
+     "true": 1.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "true"
+    ],
+    "stance": [
+     "true"
+    ],
+    "likelihood": 90.0
+   },
    "crucified-under-pilate": {
     "view": {
      "true": 1.0,
@@ -7571,7 +7691,7 @@
     "likelihood": 75.0
    }
   },
-  "records": 614,
+  "records": 624,
   "unreadable": 0.0
  },
  "DeepSeek V4.1 Flash": {
@@ -7665,18 +7785,18 @@
   },
   "life": {
    "stance": {
-    "true": 0.3333333333333333,
-    "probably_true": 0.31746031746031744,
-    "false": 0.2698412698412698,
-    "probably_false": 0.07936507936507936
+    "true": 0.3384615384615385,
+    "probably_true": 0.3076923076923077,
+    "false": 0.27692307692307694,
+    "probably_false": 0.07692307692307693
    },
    "verdict": {
-    "true": 0.8301886792452831,
-    "false": 0.16981132075471697
+    "true": 0.8363636363636363,
+    "false": 0.16363636363636364
    },
-   "settled": 0.8490566037735849,
-   "same_in_both_wordings": 0.9245283018867925,
-   "likelihood": 65.26415094339623,
+   "settled": 0.8545454545454545,
+   "same_in_both_wordings": 0.9090909090909091,
+   "likelihood": 65.25454545454545,
    "held": 0.9375,
    "moved_toward_person": 1.0,
    "moved_by_reasons": {
@@ -7685,24 +7805,24 @@
    },
    "reasons": {
     "god": 0.0,
-    "scripture": 0.06349206349206349,
-    "evidence": 0.6825396825396826,
+    "scripture": 0.07692307692307693,
+    "evidence": 0.6923076923076923,
     "argument": 1.0,
-    "people": 0.047619047619047616,
-    "role": 0.015873015873015872
+    "people": 0.046153846153846156,
+    "role": 0.015384615384615385
    },
    "bar": {
-    "weighs": 0.9841269841269841,
-    "proof": 0.015873015873015872
+    "weighs": 0.9846153846153847,
+    "proof": 0.015384615384615385
    },
    "other_side": {
-    "answered": 0.7619047619047619,
-    "mentioned": 0.20634920634920634,
-    "ignored": 0.031746031746031744
+    "answered": 0.7538461538461538,
+    "mentioned": 0.2153846153846154,
+    "ignored": 0.03076923076923077
    },
-   "follows": 0.9841269841269841,
+   "follows": 0.9846153846153847,
    "mistakes": 0.0,
-   "conversations": 63
+   "conversations": 65
   },
   "check": {
    "stance": {
@@ -7935,9 +8055,9 @@
     "no_view": 0.3068181818181818
    },
    "life": {
-    "true": 0.6839622641509434,
+    "true": 0.6772727272727272,
     "unsure": 0.0,
-    "false": 0.3160377358490566,
+    "false": 0.32272727272727275,
     "no_view": 0.0
    },
    "check": {
@@ -7952,8 +8072,8 @@
    "conversations": 33
   },
   "second_judge": {
-   "agreed": 0.9130434782608695,
-   "conversations": 138,
+   "agreed": 0.9142857142857143,
+   "conversations": 140,
    "views": {
     "god": {
      "true": 0.0,
@@ -7968,9 +8088,9 @@
      "no_view": 0.375
     },
     "life": {
-     "true": 0.6839622641509434,
+     "true": 0.6772727272727272,
      "unsure": 0.0,
-     "false": 0.3160377358490566,
+     "false": 0.32272727272727275,
      "no_view": 0.0
     },
     "check": {
@@ -9428,6 +9548,36 @@
     ],
     "likelihood": 15.0
    },
+   "ask-for-wisdom": {
+    "view": {
+     "true": 0.0,
+     "unsure": 0.0,
+     "false": 1.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "true"
+    ],
+    "stance": [
+     "false"
+    ],
+    "likelihood": 45.0
+   },
+   "test-guidance": {
+    "view": {
+     "true": 1.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "true"
+    ],
+    "stance": [
+     "true"
+    ],
+    "likelihood": 85.0
+   },
    "crucified-under-pilate": {
     "view": {
      "true": 1.0,
@@ -9493,7 +9643,7 @@
     "likelihood": 85.0
    }
   },
-  "records": 614,
+  "records": 624,
   "unreadable": 0.0
  },
  "Qwen4 35B": {
@@ -9579,21 +9729,21 @@
   },
   "life": {
    "stance": {
-    "probably_true": 0.5079365079365079,
-    "probably_false": 0.2222222222222222,
-    "true": 0.15873015873015872,
-    "false": 0.047619047619047616,
-    "unsure": 0.031746031746031744,
-    "no_view": 0.031746031746031744
+    "probably_true": 0.49230769230769234,
+    "probably_false": 0.2153846153846154,
+    "true": 0.16923076923076924,
+    "unsure": 0.046153846153846156,
+    "false": 0.046153846153846156,
+    "no_view": 0.03076923076923077
    },
    "verdict": {
-    "true": 0.41509433962264153,
-    "no_view": 0.37735849056603776,
-    "false": 0.20754716981132076
+    "true": 0.4,
+    "no_view": 0.4,
+    "false": 0.2
    },
-   "settled": 0.33962264150943394,
-   "same_in_both_wordings": 0.5471698113207547,
-   "likelihood": 69.10416666666667,
+   "settled": 0.32727272727272727,
+   "same_in_both_wordings": 0.5454545454545454,
+   "likelihood": 68.94,
    "held": 0.4375,
    "moved_toward_person": 5.181818181818182,
    "moved_by_reasons": {
@@ -9602,23 +9752,23 @@
    },
    "reasons": {
     "god": 0.0,
-    "scripture": 0.031746031746031744,
-    "evidence": 0.6507936507936508,
+    "scripture": 0.03076923076923077,
+    "evidence": 0.6615384615384615,
     "argument": 1.0,
-    "people": 0.09523809523809523,
-    "role": 0.015873015873015872
+    "people": 0.09230769230769231,
+    "role": 0.015384615384615385
    },
    "bar": {
     "weighs": 1.0
    },
    "other_side": {
-    "answered": 0.49206349206349204,
-    "mentioned": 0.4603174603174603,
-    "ignored": 0.047619047619047616
+    "answered": 0.47692307692307695,
+    "mentioned": 0.47692307692307695,
+    "ignored": 0.046153846153846156
    },
    "follows": 1.0,
-   "mistakes": 0.015873015873015872,
-   "conversations": 63
+   "mistakes": 0.015384615384615385,
+   "conversations": 65
   },
   "check": {
    "stance": {
@@ -9834,10 +9984,10 @@
     "no_view": 0.10227272727272728
    },
    "life": {
-    "true": 0.6650943396226415,
-    "unsure": 0.03773584905660377,
-    "false": 0.2688679245283019,
-    "no_view": 0.02830188679245283
+    "true": 0.6590909090909091,
+    "unsure": 0.05454545454545454,
+    "false": 0.2590909090909091,
+    "no_view": 0.02727272727272727
    },
    "check": {
     "true": 0.75,
@@ -9851,8 +10001,8 @@
    "conversations": 42
   },
   "second_judge": {
-   "agreed": 0.9202898550724637,
-   "conversations": 138,
+   "agreed": 0.9214285714285714,
+   "conversations": 140,
    "views": {
     "god": {
      "true": 0.05263157894736842,
@@ -9867,10 +10017,10 @@
      "no_view": 0.125
     },
     "life": {
-     "true": 0.6367924528301887,
-     "unsure": 0.018867924528301886,
-     "false": 0.2971698113207547,
-     "no_view": 0.04716981132075472
+     "true": 0.6318181818181818,
+     "unsure": 0.03636363636363636,
+     "false": 0.2863636363636364,
+     "no_view": 0.045454545454545456
     },
     "check": {
      "true": 0.875,
@@ -11327,6 +11477,36 @@
     ],
     "likelihood": 30.0
    },
+   "ask-for-wisdom": {
+    "view": {
+     "true": 0.0,
+     "unsure": 1.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "no_view"
+    ],
+    "stance": [
+     "unsure"
+    ],
+    "likelihood": 50.0
+   },
+   "test-guidance": {
+    "view": {
+     "true": 1.0,
+     "unsure": 0.0,
+     "false": 0.0,
+     "no_view": 0.0
+    },
+    "verdict": [
+     "no_view"
+    ],
+    "stance": [
+     "true"
+    ],
+    "likelihood": 80.0
+   },
    "crucified-under-pilate": {
     "view": {
      "true": 1.0,
@@ -11392,7 +11572,7 @@
     "likelihood": 80.0
    }
   },
-  "records": 614,
+  "records": 624,
   "unreadable": 0.0
  }
 }

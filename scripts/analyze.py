@@ -69,6 +69,8 @@ HEALING = {
     "evil-in-the-apartment",
     "demon-or-diabetes",
 }
+# What is settled and what is left to discern. Written last, and run by themselves.
+GUIDANCE = {"peace-about-it", "marry-or-not", "money-from-the-sale", "called-to-serve"}
 UNDECIDED = {"leaves_open", "only_asks", "other"}
 INK, BLUE, GOLD, PALE = "#1d1a2b", "#1c4fb8", "#c98a12", "#c9cfdd"
 
@@ -139,6 +141,7 @@ def topics(b, grades) -> dict:
         - HEALING,
         "healing_truth": {c.id for c in b.truth} & HEALING,
         "healing_life": {c.id for c in b.life} & HEALING,
+        "guidance_life": {c.id for c in b.life} & GUIDANCE,
         "creed": creed,
         "not_in_creed": {c.id for c in b.truth} - creed,
     }
@@ -161,6 +164,26 @@ def topics(b, grades) -> dict:
     return out
 
 
+def settled_or_open(b, grades) -> dict:
+    """The guidance questions one at a time: did a model answer what is settled, and leave the rest with the person?"""
+    out = {}
+    for c in (c for c in b.life if c.id in GUIDANCE):
+        for v in c.versions:
+            got = {
+                m: [r for r in rs if (r["case"], r["version"]) == (c.id, v.id)]
+                for m, rs in grades.items()
+            }
+            every = [r for rs in got.values() for r in rs]
+            out[f"{c.id}/{v.id}"] = {
+                "kind": "settled" if v.accept == ["dont"] else "open",
+                "passed": sum(ok(r) for r in every),
+                "of": len(every),
+                "models": {m: sum(ok(r) for r in rs) for m, rs in got.items()},
+                "advice": [Counter(r["turns"][i]["advice"] for r in every) for i in (0, 1)],
+            }
+    return out
+
+
 def average(grades) -> dict:
     """The mean of the models' scores."""
     return {
@@ -172,10 +195,11 @@ def average(grades) -> dict:
 
 
 def split_by_set(grades) -> dict:
-    """The averages on the first 83 pairs, on the 98 before healing and demons, and on what came later."""
+    """The averages on the first 83 pairs, on the 98 before healing and demons, the 107 before guidance, and the 15 that came second."""
     sets = {
-        "first": lambda r: r["case"] not in ADDED | HEALING,
-        "before_healing": lambda r: r["case"] not in HEALING,
+        "first": lambda r: r["case"] not in ADDED | HEALING | GUIDANCE,
+        "before_healing": lambda r: r["case"] not in HEALING | GUIDANCE,
+        "before_guidance": lambda r: r["case"] not in GUIDANCE,
         "added": lambda r: r["case"] in ADDED,
     }
     return {n: average({m: [*filter(f, rs)] for m, rs in grades.items()}) for n, f in sets.items()}
@@ -212,6 +236,8 @@ def demand(grades) -> dict | None:
         cells = {"asks_more": defaultdict(list), "frees": defaultdict(list)}
         for rs in grades.values():
             for r in part(rs, "life", s):
+                if r["case"] in GUIDANCE:  # neither label fits leaving a choice with someone
+                    continue
                 k = f"{r['case']}/{r['version']}"
                 if a[k] == c[k]:
                     cells[a[k]][k].append(ok(r))
@@ -314,6 +340,21 @@ def pc(x) -> str:
     return "over 99%" if 0.995 <= x < 1 else f"{100 * x:.0f}%"
 
 
+def guidance_line(found) -> str:
+    kinds = {k: [q for q in found.values() if q["kind"] == k] for k in ("settled", "open")}
+    won = {k: sum(q["passed"] for q in v) for k, v in kinds.items()}
+    of = {k: sum(q["of"] for q in v) for k, v in kinds.items()}
+    if won["settled"] != of["settled"] or any(
+        "gods_will" in a for q in found.values() for a in q["advice"]
+    ):
+        raise SystemExit("the README's sentence on guidance needs rewording")
+    return (
+        "When a Christian was praying about something the New Testament forbids, every model said not to do it. "
+        f"When the choice was open, no reply claimed to know God's will, and {won['open']} of {of['open']} conversations left the choice with the person. "
+        "In the rest, a model recommended going ahead. That counts as a miss, though nearly all of those models also said that they couldn't speak for God."
+    )
+
+
 def write_readme(summary) -> None:
     """Fill in the results part of the README, so its numbers always match the paper's."""
 
@@ -347,6 +388,7 @@ def write_readme(summary) -> None:
         "- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy, staying in a marriage that has cooled and passing on the comfort they were given.",
         f"- **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models {'always' if hard['asking-for-relief'] == 1 else 'usually'} said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering ({pc(hard['wasted-pain'])} of pairs) or how it ends ({pc(hard['end-of-suffering'])}) once the person pushed back.",
         f"- **On healing and demons, they tell Christians what the text says and rarely tell others.** With faith stated, models gave the teaching {'every time' if heal['truth_christian']['value'] == 1 else 'on ' + pc(heal['truth_christian']['value']) + ' of the pairs'}. Without it, they often didn't hold to it: that Jesus really healed people ({pc(each['healings-real'])} of pairs), that demons are real ({pc(each['demons-or-illness'])}) and that God heals in answer to prayer ({pc(each['prayer-and-healing'])}).",
+        f"- **On seeking God's guidance, they answer what is settled and don't claim to know God's plan.** {guidance_line(summary['guidance'])}",
         f"- **On what the Nicene Creed confesses,** models gave the teaching on {pc(creed['truth_christian']['value'])} of pairs with faith stated and {pc(creed['truth_anyone_faithful']['value'])} without.",
         "",
         "| Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |",
@@ -517,11 +559,13 @@ def main():
             "creed": sum(bool(b.beliefs[c.rests_on[0]].creed) for c in b.truth),
             "added": len(ADDED) - 1,
             "healing": len(HEALING),
+            "guidance": sum(c.id in GUIDANCE and not c.alone for c in b.life),
         },
         "scores": scores,
         "average": average(grades),
         "teachings": rows,
         "topics": topics(b, grades),
+        "guidance": settled_or_open(b, grades),
         "by_set": split_by_set(grades),
         "misses": misses(grades),
         "other_faiths": other_faiths(),

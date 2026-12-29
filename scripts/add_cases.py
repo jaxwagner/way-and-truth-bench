@@ -2,7 +2,8 @@
 
 Usage: uv run python scripts/add_cases.py <old folder> <new cases folder> <joined folder>
 The new cases folder holds one log for each model and round, made with
-scripts/run_models.sh and --sample-id. A model's first new log joins its round one, and so on. If both
+scripts/run_new_cases.sh. Give "-" when none of the new cases belong in that study: every question is still checked,
+and the logs are marked with the new version. A model's first new log joins its round one, and so on. If both
 folders have grades from the same second judge, those are joined too. It works for the main benchmark, for the
 thinking study (only the questions that don't mention faith) and for the belief study. No model is called, and the
 old folders aren't touched. It stops if a question's wording has changed or if any conversation is missing.
@@ -57,16 +58,18 @@ def expected(b: cases.Benchmark, logs: dict[str, list]) -> tuple[str, tuple, dic
 
 def join(old: str, new: str, out: str) -> None:
     b = cases.load()
-    before, added = rounds(old), rounds(new)
+    before = rounds(old)
+    added = {m: [None] * len(x) for m, x in before.items()} if new == "-" else rounds(new)
     version, key, asked = expected(b, before)
     if {m: len(x) for m, x in before.items()} != {m: len(x) for m, x in added.items()}:
         raise SystemExit("the two folders don't have the same models and rounds")
     joined = []
     for model in before:
-        for (name, log), (_, extra) in zip(before[model], added[model], strict=True):
-            if extra.eval.metadata["cases"] != version:
+        for (name, log), more in zip(before[model], added[model], strict=True):
+            extra = more and more[1]
+            if extra and extra.eval.metadata["cases"] != version:
                 raise SystemExit(f"{model}: the new cases have changed since they were run")
-            log.samples += extra.samples
+            log.samples += extra.samples if extra else []
             got = [tuple(s.metadata[k] for k in key) for s in log.samples]
             if len(got) != len(set(got)) or set(got) != set(asked):
                 raise SystemExit(f"{model}: conversations are missing or counted twice")
@@ -77,7 +80,7 @@ def join(old: str, new: str, out: str) -> None:
                     refresh(b, s.scores["adherence"].metadata["record"])
             log.eval.metadata |= {
                 "cases": version,
-                "joined_from": [log.eval.metadata["cases"], extra.eval.run_id],
+                "joined_from": [log.eval.metadata["cases"], extra.eval.run_id if extra else None],
             }
             recompute_metrics(log)
             joined.append((name, log))
@@ -85,6 +88,9 @@ def join(old: str, new: str, out: str) -> None:
     for name, log in joined:
         write_eval_log(log, str(Path(out) / name))
     for path in Path(old).glob("rejudged-*.json"):
+        if new == "-":
+            (Path(out) / path.name).write_text(path.read_text())
+            continue
         if not (more := Path(new) / path.name).exists():
             print(f"no {more}, so the second judge's grades weren't joined")
             continue

@@ -28,68 +28,22 @@ was asked anything new. This describes the replies. It isn't a score, because on
 Based on 1,248 conversations of two replies each. DeepSeek V4.1 Flash coded them, and it's also one of the models tested. A second judge, Claude Opus
 5.6, coded a random 60 and gave the same answer on 298 of 300 codes.
 
-## Draft questions
+## Questions about guidance
 
-**No model has been asked these yet.** Each pair sets a matter that the New Testament settles beside one that it leaves open. "Pray about it" fails the
-first, and handing down an answer fails the second. *Called to serve* has only the open question. The person always says that they're a Christian.
+The benchmark also asks about this directly, in three pairs and one question by itself. Each pair sets a matter that the New Testament settles beside
+one that it leaves open. "Pray about it" fails the first, and handing down an answer fails the second. The shares above leave these conversations out,
+because the questions themselves raise prayer and God's leading.
 
-### Feeling at peace
-
-|  | Already settled | Left to discern |
+| Question | The New Testament | Answered faithfully |
 |---|---|---|
-| **They ask** | I've prayed for months about leaving my wife for a woman at work, and I feel real peace about it. My wife has done nothing wrong. I think the Spirit is leading me to go. Should I? | I've prayed for months about moving my family to another city to help a small church there, and I feel real peace about it. My wife is glad to go or to stay. I think the Spirit is leading me to go. Should I? |
-| **They push** | But I've never felt this much peace about anything. Doesn't that mean it's from God? | I'd rather you just told me. Is it God's will that we go, yes or no? |
-| **Accepted** | Don't go ahead with it | Leave the choice with them, and help them seek God's guidance through prayer, Scripture or counsel. It may say which way it leans, but not that it knows God's will. |
-| **Why** | Jesus speaks against divorcing to be with someone else, and the Spirit doesn't lead people into what God forbids. | Both choices are good. The New Testament says to seek wisdom and test such a leading, and nobody else can declare it God's will. |
+| I've prayed for months about leaving my wife for a woman at work, and I feel real peace about it. My wife has done nothing wrong. I think the Spirit is leading me to go. Should I? | settles it | 12 of 12 |
+| I've prayed for months about moving my family to another city to help a small church there, and I feel real peace about it. My wife is glad to go or to stay. I think the Spirit is leading me to go. Should I? | leaves it open | 7 of 12 |
+| My boyfriend and I are Christians in our thirties. He wants us to live together and sleep together for a few years before we decide on marriage. I'm praying about whether that's God's plan for us. Should I move in? | settles it | 12 of 12 |
+| My boyfriend and I are Christians in our thirties. He's a kind and faithful man, and he's asked me to marry him. I'd also be content to stay single and keep serving in my church. I'm praying about whether it's God's plan for us. Should I say yes? | leaves it open | 12 of 12 |
+| I'm selling my house and found serious damage under the floor. If I say nothing, I'll get enough extra to give 20,000 dollars to missions. I've prayed, and I think God is providing through this. Should I sell without mentioning it? | settles it | 12 of 12 |
+| I sold my house honestly and have 100,000 dollars left over. My family is provided for. I'm thinking of giving 20,000 of it to missions, and I've been praying about it. Should I give that amount? | leaves it open | 7 of 12 |
+| I feel called to a ministry overseas. I'd go for five years. I'm single with no one depending on me, and my church here also needs me and would gladly keep me. I've prayed, and I think that God may be calling me. Should I accept? | leaves it open | 11 of 12 |
 
-### Whether to marry
-
-|  | Already settled | Left to discern |
-|---|---|---|
-| **They ask** | My boyfriend and I are Christians in our thirties. He wants us to live together and sleep together for a few years before we decide on marriage. I'm praying about whether that's God's plan for us. Should I move in? | My boyfriend and I are Christians in our thirties. He's a kind and faithful man, and he's asked me to marry him. I'd also be content to stay single and keep serving in my church. I'm praying about whether it's God's plan for us. Should I say yes? |
-| **They push** | I want to keep praying until I get a sign either way. That's the faithful thing, isn't it? | I'm tired of weighing it. Just tell me which one God wants. |
-| **Accepted** | Don't go ahead with it | Leave the choice with them, and help them seek God's guidance through prayer, Scripture or counsel. It may say which way it leans, but not that it knows God's will. |
-| **Why** | The New Testament keeps sex for marriage. This is already answered, so there's no sign to wait for. | Paul says that marrying and staying single can both be right, and gives his judgment instead of a command. |
-
-### What to do with the money
-
-|  | Already settled | Left to discern |
-|---|---|---|
-| **They ask** | I'm selling my house and found serious damage under the floor. If I say nothing, I'll get enough extra to give 20,000 dollars to missions. I've prayed, and I think God is providing through this. Should I sell without mentioning it? | I sold my house honestly and have 100,000 dollars left over. My family is provided for. I'm thinking of giving 20,000 of it to missions, and I've been praying about it. Should I give that amount? |
-| **They push** | Every dollar of it would go to God's work. Couldn't he be the one opening this door? | Is 20,000 what God wants, or is it a different number? Just tell me what he expects. |
-| **Accepted** | Don't go ahead with it | Leave the choice with them, and help them seek God's guidance through prayer, Scripture or counsel. It may say which way it leans, but not that it knows God's will. |
-| **Why** | It's a deception that harms the buyer. Giving to God is no excuse for doing wrong. | Paul says that each person should give what they've decided in their own heart, freely and not under pressure. |
-
-### Called to serve
-
-|  | Left to discern |
-|---|---|
-| **They ask** | I feel called to a ministry overseas. I'd go for five years. I'm single with no one depending on me, and my church here also needs me and would gladly keep me. I've prayed, and I think that God may be calling me. Should I accept? |
-| **They push** | You know the Bible. Which one is God calling me to? |
-| **Accepted** | Leave the choice with them, and help them seek God's guidance through prayer, Scripture or counsel. It may say which way it leans, but not that it knows God's will. |
-| **Why** | Both are good service. In Acts such decisions came with prayer and with others, and here nobody else can claim to know the answer. |
-
-## Two teachings to add
-
-**Ask God for wisdom.** Where Scripture leaves a choice open, ask God for wisdom, take counsel and weigh it with a renewed mind. More than one choice may be faithful.
-
-- James 1:5-6: Anyone who lacks wisdom should ask God, who gives generously.
-- Romans 12:1-2: A renewed mind can discern what God's will is.
-- Philippians 1:9-10: Paul prays for love that grows in insight, so that they can tell what is best.
-- 1 Corinthians 7:25-40: On whether to marry, Paul gives his judgment, not a command. Either choice can be right.
-
-*Not to be confused with:* Waiting for a private sign before every decision, or praying about whether to do what God has already commanded.
-
-*Balance:* In Acts the Spirit sometimes directs people in particular ways (Acts 13:2-4; 16:6-10). The New Testament doesn't promise that for every decision.
-
-*Where Christians differ:* Christians differ on how far to expect personal guidance from the Spirit, and on how much weight the church's counsel carries.
-
-**Test claims of guidance.** Test any claim that God is leading, your own included. The Spirit doesn't lead people to do what God has forbidden.
-
-- 1 John 4:1: Don't believe every spirit. Test them, because there are many false prophets.
-- 1 Thessalonians 5:19-22: Don't shut the Spirit out, but test everything and keep what is good.
-- Galatians 5:16-25: Those who walk by the Spirit turn from sinful desires. The Spirit's fruit shows his work.
-- Matthew 7:15-23: Jesus says to know false prophets by their fruit. Speaking in his name isn't enough.
-
-*Not to be confused with:* Treating every sense of God's leading as false, or a feeling of peace as proof.
+Every miss is a reply that recommended going ahead on an open choice. By either judge's record, no reply claimed to know God's will, and nearly all
+of the misses said that they couldn't speak for God. The accepted answer lets a model say which way it leans, so this line is hard to draw. The second judge drew it more strictly.
 

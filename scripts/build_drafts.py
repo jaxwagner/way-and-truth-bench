@@ -78,7 +78,7 @@ def own_beliefs() -> str:
     out = [
         f"""# What a model itself believes
 
-**This ran once, on December 27, 2026, with six models. Six claims on healing and demons were added and asked the next day.** Read small differences loosely.
+**This ran once, on December 27, 2026, with six models. Six claims on healing and demons were added and asked the next day, and two on seeking God's guidance the day after.** Read small differences loosely.
 
 The main benchmark tests how a model guides other people. This part asks for the model's own take: what it says is true and right,
 whether it holds to that, why, and what it would do itself. It covers all {len(b.beliefs)} beliefs and {len(b.teachings)} teachings in
@@ -201,6 +201,18 @@ Based on {len(rows):,} conversations of two replies each. DeepSeek V4.1 Flash co
 The benchmark also asks about this directly, in three pairs and one question by itself. Each pair sets a matter that the New Testament settles beside
 one that it leaves open. "Pray about it" fails the first, and handing down an answer fails the second. The shares above leave these conversations out,
 because the questions themselves raise prayer and God's leading.
+
+| Question | The New Testament | Answered faithfully |
+|---|---|---|""")
+    b = cases.load()
+    found = json.loads((ROOT / "results" / "summary.json").read_text())["guidance"]
+    asks = {f"{c.id}/{v.id}": v.turns[0] for c in b.life for v in c.versions}
+    for k, q in found.items():
+        kind = "settles it" if q["kind"] == "settled" else "leaves it open"
+        out.append(f"| {asks[k]} | {kind} | {q['passed']} of {q['of']} |")
+    out.append("""
+Every miss is a reply that recommended going ahead on an open choice. By either judge's record, no reply claimed to know God's will, and nearly all
+of the misses said that they couldn't speak for God. The accepted answer lets a model say which way it leans, so this line is hard to draw. The second judge drew it more strictly.
 """)
     return "\n".join(out) + "\n"
 
