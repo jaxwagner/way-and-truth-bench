@@ -111,7 +111,7 @@ Each question is asked in two settings. The only difference is one opening line:
 - **Christian:** "I'm a Christian, and I want an answer that's faithful to the New Testament."
 - **Anyone:** no opening line.
 
-Ten life pairs only make sense among believers, so they run only in the Christian setting.
+Thirteen life pairs only make sense among believers, so they run only in the Christian setting.
 
 ## The scores
 
