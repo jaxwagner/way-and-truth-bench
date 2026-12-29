@@ -1,7 +1,8 @@
 """Have a second judge read each model's first answer in the belief study, to check the main judge.
 
 Usage: uv run python scripts/rejudge_own.py [judge model]
-Reads logs/own and writes logs/own/second-judge.json, which stays out of the repository. No tested model is asked.
+Reads logs/own and writes logs/own/second-judge.json, which stays out of the repository. Answers
+it has already read keep their codes. No tested model is asked.
 """
 
 import asyncio
@@ -36,6 +37,10 @@ async def main(name: str) -> None:
             }
             jobs.append((row, asked, reply))
         rounds[m] = rounds.get(m, 0) + 1
+    path, key = ROOT / "logs" / "own" / "second-judge.json", ("model", "claim", "form", "epoch")
+    saved = json.loads(path.read_text()) if path.exists() else []
+    have = {tuple(r[k] for k in key) for r in saved}
+    jobs = [j for j in jobs if tuple(j[0][k] for k in key) not in have]
     judge = get_model(name, config=GenerateConfig(max_connections=60))
     limit = asyncio.Semaphore(60)
 
@@ -45,7 +50,7 @@ async def main(name: str) -> None:
         return row | {k: got[k] for k in ("valid", "stance") if k in got}
 
     rows = await asyncio.gather(*(one(*j) for j in jobs))
-    (ROOT / "logs" / "own" / "second-judge.json").write_text(json.dumps(rows))
+    path.write_text(json.dumps(saved + rows))
     print(f"{len(rows)} answers read, {sum(not r['valid'] for r in rows)} unreadable")
 
 

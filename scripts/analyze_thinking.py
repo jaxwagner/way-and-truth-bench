@@ -93,7 +93,7 @@ def write_results(out: dict) -> None:
     lines = [
         "## Results of round one",
         "",
-        "*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run.*",
+        "*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run. Six truth pairs on healing and demons were added and asked the next day.*",
         "",
         "Change in points with the most thinking, with a 95% interval. If an interval includes zero, the change may be chance.",
         "",

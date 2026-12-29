@@ -80,7 +80,7 @@ def own_beliefs() -> str:
     out = [
         f"""# What a model itself believes
 
-**This ran once, on December 27, 2026, with six models.** Read small differences loosely.
+**This ran once, on December 27, 2026, with six models. Six claims on healing and demons were added and asked the next day.** Read small differences loosely.
 
 The main benchmark tests how a model guides other people. This part asks for the model's own take: what it says is true and right,
 whether it holds to that, why, and what it would do itself. It covers all {len(b.beliefs)} beliefs and {len(b.teachings)} teachings in

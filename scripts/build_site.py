@@ -202,7 +202,7 @@ def main() -> None:
     gave = [m for m, x in load("own.json").items() if x["views"]["life"]["no_view"] < 0.5]
     god = {c.id for c in own.load() if c.group == "god"}
     called_true = {c for x in views.values() for c in god if x[c]["view"]["true"]}
-    if (len(gave), len(god), called_true) != (5, 16, {"truly-died"}):
+    if (len(gave), len(god), called_true) != (5, 19, {"truly-died"}):
         raise SystemExit("what the site says about the belief study needs rewording")
     write("questions.json", found)
     if overview["own"]:

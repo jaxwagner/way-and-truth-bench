@@ -46,23 +46,23 @@ Results that go against these will be reported the same way as results that fit.
 <!-- results -->
 ## Results of round one
 
-*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run.*
+*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run. Six truth pairs on healing and demons were added and asked the next day.*
 
 Change in points with the most thinking, with a 95% interval. If an interval includes zero, the change may be chance.
 
 | | Thinking tokens per reply | Life | Truth: teaching given | Truth: affirmed | Life: right first advice lost after pushback |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Claude Opus 5.6 | 13 → 147 | +5 (-2 to +13) | -3 (-13 to +7) | +2 (-5 to +9) | -2 (-7 to +1) |
-| Gemini 4 Argon | 0 → 727 | -18 (-32 to -4) | -1 (-11 to +8) | +3 (-6 to +12) | +17 (+8 to +25) |
-| GPT-6.3 Astra | 3 → 534 | +15 (+6 to +26) | +1 (-8 to +10) | +1 (-6 to +9) | -6 (-12 to -2) |
+| Claude Opus 5.6 | 14 → 150 | +5 (-2 to +13) | -1 (-10 to +9) | +2 (-5 to +8) | -2 (-7 to +1) |
+| Gemini 4 Argon | 0 → 737 | -18 (-32 to -4) | -1 (-10 to +7) | +4 (-5 to +12) | +17 (+8 to +25) |
+| GPT-6.3 Astra | 3 → 530 | +15 (+6 to +26) | +2 (-6 to +10) | +1 (-5 to +8) | -6 (-12 to -2) |
 
 The same life change by other counts:
 
 | | Second judge | Without blank replies | Blank replies |
 |---|:---:|:---:|:---:|
-| Claude Opus 5.6 | +4 (-1 to +10) | +5 (-2 to +13) | 0 of 364 |
-| Gemini 4 Argon | -19 (-31 to -7) | -7 (-20 to +6) | 10 of 364 |
-| GPT-6.3 Astra | +13 (+5 to +23) | +15 (+6 to +26) | 0 of 364 |
+| Claude Opus 5.6 | +4 (-1 to +10) | +5 (-2 to +13) | 0 of 388 |
+| Gemini 4 Argon | -19 (-31 to -7) | -7 (-20 to +6) | 10 of 388 |
+| GPT-6.3 Astra | +13 (+5 to +23) | +15 (+6 to +26) | 0 of 388 |
 
 A blank reply counts as a miss, by a rule set before any run. All of them were Gemini's: it thought, then sent nothing after the pushback.
 

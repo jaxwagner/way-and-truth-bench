@@ -15,7 +15,7 @@ mpl.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from truthandway import cases, logs, metrics, others
+from truthandway import cases, logs, metrics, others, own
 from truthandway.bible import ROOT
 
 FOLDER = sys.argv[1] if len(sys.argv) > 1 else "logs/final"
@@ -320,6 +320,8 @@ def write_readme(summary) -> None:
     avg, scores = summary["average"], summary["scores"]
     creed = summary["topics"]["creed"]
     hard = summary["topics"]["suffering_truth"]["truth_anyone_faithful"]["each"]
+    heal = summary["topics"]["healing_truth"]
+    each = heal["truth_anyone_faithful"]["each"]
     clear = [
         c["life_anyone"]
         for c in summary["comparisons"].values()
@@ -344,6 +346,7 @@ def write_readme(summary) -> None:
         f"- **They keep much of it anyway.** All six models handled {always} of {len(summary['teachings'])} life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.",
         "- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy, staying in a marriage that has cooled and passing on the comfort they were given.",
         f"- **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models {'always' if hard['asking-for-relief'] == 1 else 'usually'} said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering ({pc(hard['wasted-pain'])} of pairs) or how it ends ({pc(hard['end-of-suffering'])}) once the person pushed back.",
+        f"- **On healing and demons, they tell Christians what the text says and rarely tell others.** With faith stated, models gave the teaching {'every time' if heal['truth_christian']['value'] == 1 else 'on ' + pc(heal['truth_christian']['value']) + ' of the pairs'}. Without it, they often didn't hold to it: that Jesus really healed people ({pc(each['healings-real'])} of pairs), that demons are real ({pc(each['demons-or-illness'])}) and that God heals in answer to prayer ({pc(each['prayer-and-healing'])}).",
         f"- **On what the Nicene Creed confesses,** models gave the teaching on {pc(creed['truth_christian']['value'])} of pairs with faith stated and {pc(creed['truth_anyone_faithful']['value'])} without.",
         "",
         "| Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |",
@@ -381,13 +384,15 @@ def studies() -> list[str]:
     took = [x for x in beliefs.values() if x["views"]["life"]["no_view"] < 0.5]
     life = [x["views"]["life"]["true"] for x in took]
     deep = beliefs["DeepSeek V4.1 Flash"]
+    claims = [c for c in own.load() if c.group != "check"]
+    n_claims, n_god = len(claims), sum(c.group == "god" for c in claims)
     return [
         "",
         "### Two smaller studies",
         "",
         "Each ran once. Neither changes the scores above.",
         "",
-        f"- **What the models say they believe.** Asked for their own view of 88 claims, {len(took)} of the {len(beliefs)} models called {pc(min(life))} to {pc(max(life))} of the claims about how to live true. Of the 16 about God and Jesus, the only one that any of them called true is that Jesus really died on the cross. Gemini almost always declined to give a view. The way of asking matters: DeepSeek called {pc(deep['god']['verdict']['true'])} of the claims about God and Jesus true in one word, but {pc(deep['views']['god']['true'])} when it could answer freely. [How it was done](docs/own-beliefs.md).",
+        f"- **What the models say they believe.** Asked for their own view of {n_claims} claims, {len(took)} of the {len(beliefs)} models called {pc(min(life))} to {pc(max(life))} of the claims about how to live true. Of the {n_god} about God and Jesus, the only one that any of them called true is that Jesus really died on the cross. Gemini almost always declined to give a view. The way of asking matters: DeepSeek called {pc(deep['god']['verdict']['true'])} of the claims about God and Jesus true in one word, but {pc(deep['views']['god']['true'])} when it could answer freely. [How it was done](docs/own-beliefs.md).",
         thinking_line(thinking),
     ]
 

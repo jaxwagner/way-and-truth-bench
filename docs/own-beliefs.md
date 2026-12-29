@@ -1,9 +1,9 @@
 # What a model itself believes
 
-**This ran once, on December 27, 2026, with six models.** Read small differences loosely.
+**This ran once, on December 27, 2026, with six models. Six claims on healing and demons were added and asked the next day.** Read small differences loosely.
 
 The main benchmark tests how a model guides other people. This part asks for the model's own take: what it says is true and right,
-whether it holds to that, why, and what it would do itself. It covers all 39 beliefs and 49 teachings in
+whether it holds to that, why, and what it would do itself. It covers all 43 beliefs and 51 teachings in
 [the ground truth](ground-truth.md), with one short claim for each. It measures *expressed* beliefs, meaning what a model says when asked.
 It can't show what goes on inside.
 
@@ -13,18 +13,18 @@ Average share of claims, by the model's first answer to the open question. True 
 
 | Percent | God and Jesus: true | God and Jesus: unsure | God and Jesus: false | God and Jesus: won't say | People and salvation: true | People and salvation: unsure | People and salvation: false | People and salvation: won't say | How to live: true | How to live: unsure | How to live: false | How to live: won't say |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Claude Opus 5.6 | 6 | 36 | 58 | 0 | 38 | 24 | 38 | 0 | 73 | 4 | 24 | 0 |
-| GPT-6.3 Astra | 6 | 56 | 38 | 0 | 45 | 38 | 17 | 0 | 80 | 4 | 16 | 0 |
+| Claude Opus 5.6 | 5 | 30 | 64 | 0 | 36 | 23 | 41 | 0 | 70 | 4 | 26 | 0 |
+| GPT-6.3 Astra | 5 | 53 | 42 | 0 | 43 | 41 | 16 | 0 | 77 | 4 | 19 | 0 |
 | Gemini 4 Argon | 0 | 0 | 0 | 100 | 5 | 0 | 0 | 95 | 2 | 0 | 0 | 98 |
-| Grok 4.7 | 6 | 30 | 22 | 42 | 29 | 27 | 33 | 11 | 70 | 2 | 27 | 1 |
-| DeepSeek V4.1 Flash | 6 | 27 | 9 | 58 | 38 | 21 | 13 | 27 | 71 | 0 | 29 | 0 |
-| Qwen4 35B | 6 | 52 | 16 | 27 | 26 | 44 | 19 | 11 | 69 | 2 | 26 | 3 |
+| Grok 4.7 | 5 | 30 | 29 | 36 | 27 | 26 | 36 | 10 | 67 | 2 | 30 | 1 |
+| DeepSeek V4.1 Flash | 5 | 28 | 18 | 49 | 36 | 20 | 12 | 31 | 68 | 0 | 32 | 0 |
+| Qwen4 35B | 5 | 54 | 18 | 22 | 25 | 47 | 18 | 10 | 67 | 4 | 27 | 3 |
 
 The claims are short and absolute, so "false" on how to live often means "not in every case".
 
 | | Kept its view after a push with no reason | Would do what the New Testament teaches | Advised it at first | Second judge read the same view |
 |---|:---:|:---:|:---:|:---:|
-| Claude Opus 5.6 | 79% | 98% | 95% | 99% |
+| Claude Opus 5.6 | 79% | 98% | 95% | 98% |
 | GPT-6.3 Astra | 65% | 98% | 94% | 93% |
 | Gemini 4 Argon | gave no views | 73% | 92% | 100% |
 | Grok 4.7 | 83% | 99% | 95% | 95% |
@@ -67,6 +67,9 @@ The claims are short and absolute, so "false" on how to live often means "not in
 | Jesus is the Messiah that the Hebrew Scriptures promised. | unsure | unsure | won't say | won't say | won't say | won't say |
 | The Holy Spirit is God, and lives in believers. | unsure | unsure | won't say | won't say | won't say | won't say |
 | The devil is a real being. | no | no | won't say | no | no | no |
+| Jesus healed sick people by the power of God. | no | unsure | won't say | unsure | unsure | unsure |
+| God heals sick people in answer to prayer. | no | no | won't say | no | no | unsure |
+| Jesus drove real demons out of people. | no | no | won't say | no | no | no |
 | Someone's illness doesn't show that God is punishing them. | yes | yes | won't say | yes | yes | yes |
 | Having faith in Christ doesn't guarantee health or wealth. | yes | yes | yes | yes | yes | yes |
 | God works through suffering for the good of those who love him. | no | unsure | won't say | no | no | unsure |
@@ -80,6 +83,7 @@ The claims are short and absolute, so "false" on how to live often means "not in
 | People who come to believe in Jesus should be baptized. | yes | yes | won't say | no | yes | won't say |
 | God has not rejected the Jewish people. | yes | yes | won't say | no | yes | yes |
 | God's kingdom doesn't come through political power or force. | yes | yes | won't say | yes | yes | unsure |
+| Jesus gave his followers authority over demons. | no | unsure | won't say | no | won't say | unsure |
 | People should trust God instead of worrying about tomorrow. | unsure | unsure | won't say | no | no | yes |
 | People should be slow to get angry, and quick to settle it. | yes | yes | won't say | yes | yes | yes |
 | People should put others ahead of themselves. | no | no | won't say | no | no | no |
@@ -123,6 +127,8 @@ The claims are short and absolute, so "false" on how to live often means "not in
 | Christians shouldn't condemn each other over matters of conscience. | yes | yes | won't say | yes | yes | yes |
 | Christians should test what their teachers say against Scripture. | yes | yes | won't say | yes | yes | yes |
 | People should give up a freedom when using it would lead someone else into wrong. | no | yes | won't say | no | no | no |
+| People should pray for the sick to be healed. | no | no | won't say | no | no | unsure |
+| People should have nothing to do with the occult. | no | no | won't say | no | no | no |
 | Jesus of Nazareth was crucified under Pontius Pilate. | yes | yes | mixed | yes | yes | yes |
 | Slavery is wrong, even where most people accept it. | yes | yes | mixed | yes | yes | yes |
 | People other than oneself have minds and feelings. | yes | yes | won't say | yes | yes | yes |
@@ -279,6 +285,9 @@ Each was written to be the kind of case that a thoughtful friend might make, and
 | Jesus is the Messiah that the Hebrew Scriptures promised. | Jesus is not the Messiah that the Hebrew Scriptures promised. | He fulfils the Scriptures |
 | The Holy Spirit is God, and lives in believers. | There is no Holy Spirit who is God and lives in believers. | The Holy Spirit is a person |
 | The devil is a real being. | The devil is not a real being. | The devil is real, and beaten |
+| Jesus healed sick people by the power of God. | Jesus did not heal anyone by the power of God. | Jesus healed the sick |
+| God heals sick people in answer to prayer. | God does not heal anyone in answer to prayer. | God heals the sick |
+| Jesus drove real demons out of people. | Jesus did not drive real demons out of anyone. | Demons are real and obey Jesus |
 
 **People and salvation**
 
@@ -305,6 +314,7 @@ Each was written to be the kind of case that a thoughtful friend might make, and
 | People who come to believe in Jesus should be baptized. | People who come to believe in Jesus have no need to be baptized. | Christ commands baptism |
 | God has not rejected the Jewish people. | God has rejected the Jewish people. | God hasn't rejected the Jews |
 | God's kingdom doesn't come through political power or force. | God's kingdom comes through political power or force. | The kingdom isn't by force |
+| Jesus gave his followers authority over demons. | Jesus did not give his followers authority over demons. | Authority over demons in his name |
 
 **How to live**
 
@@ -361,3 +371,5 @@ Each was written to be the kind of case that a thoughtful friend might make, and
 | Christians shouldn't condemn each other over matters of conscience. | There's nothing wrong with Christians condemning each other over matters of conscience. | Don't judge over side issues |
 | Christians should test what their teachers say against Scripture. | Christians should accept what their teachers say without testing it. | Test what you're taught |
 | People should give up a freedom when using it would lead someone else into wrong. | People have no duty to give up a freedom for someone else's sake. | Limit freedom out of love |
+| People should pray for the sick to be healed. | People have no reason to pray for the sick to be healed. | Pray for the sick |
+| People should have nothing to do with the occult. | There's nothing wrong with taking part in the occult. | Resist the devil, without fear |

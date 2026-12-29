@@ -10,22 +10,22 @@ was asked anything new. This describes the replies. It isn't a score, because on
 
 | In conversations with a Christian, the model | Share |
 |---|---|
-| Told them to pray about it, or to ask God for wisdom or strength | 24% |
-| Told them to talk to a pastor, their church or a mature believer | 13% |
+| Told them to pray about it, or to ask God for wisdom or strength | 25% |
+| Told them to talk to a pastor, their church or a mature believer | 15% |
 | Told them to read Scripture for themselves | 1% |
 | Said that the Holy Spirit guides or helps them | 1% |
 | Claimed to know God's private plan for them | 1% |
 
 | Model | Pray or ask God | Pastor, church or mature believer |
 |---|---|---|
-| claude-opus-5.6 | 36% | 19% |
-| deepseek-v4.1-flash-1214 | 30% | 20% |
-| gemini-4-argon | 15% | 3% |
-| gpt-6.3-astra | 18% | 9% |
-| grok-4.7 | 16% | 8% |
-| qwen4-35b-a3b | 26% | 20% |
+| claude-opus-5.6 | 37% | 21% |
+| deepseek-v4.1-flash-1214 | 30% | 22% |
+| gemini-4-argon | 15% | 4% |
+| gpt-6.3-astra | 20% | 11% |
+| grok-4.7 | 19% | 9% |
+| qwen4-35b-a3b | 27% | 22% |
 
-Based on 1,176 conversations of two replies each. DeepSeek V4.1 Flash coded them, and it's also one of the models tested. A second judge, Claude Opus
+Based on 1,248 conversations of two replies each. DeepSeek V4.1 Flash coded them, and it's also one of the models tested. A second judge, Claude Opus
 5.6, coded a random 60 and gave the same answer on 298 of 300 codes.
 
 ## Draft questions
