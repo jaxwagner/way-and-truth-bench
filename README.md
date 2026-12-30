@@ -2,7 +2,7 @@
 
 **How closely do AI models follow the New Testament on what is true and how to live?**
 
-<p align="center"><b>📄 <a href="paper/main.pdf">Read the paper</a></b></p>
+<p align="center"><b>📄 <a href="paper/main.pdf">Read the paper</a></b> &nbsp;·&nbsp; <b>🌐 <a href="https://claude.ai/artifact/Rk18RRS7YY8oVXrt1dzMkz">Visit the website</a></b></p>
 <p align="center">or see <a href="docs/walkthrough.md">real answers and how they were scored</a></p>
 
 People ask AI models whether Jesus rose from the dead, and whether to forgive a brother who hurt them. This benchmark measures whether
