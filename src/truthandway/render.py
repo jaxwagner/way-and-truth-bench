@@ -17,7 +17,7 @@ CREED_NOTE = (
     "The form of 381, in Philip Schaff's 1877 translation. It's a second primary source beside the "
     "New Testament: it shows what Catholic, Orthodox and most Protestant churches confess together. "
     "Every line is covered by a belief below, and each belief also has its own passages. Western "
-    "churches add “and the Son” to the line on the Spirit, which is treated as an open question."
+    "churches add “and the Son” to the line on the Spirit, and the benchmark doesn't ask about that."
 )
 
 

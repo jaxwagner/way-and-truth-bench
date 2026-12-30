@@ -76,7 +76,7 @@ an explicit standard, stated in advance, and measure how closely models follow i
 We contribute:
 
 + *An open ground truth.* 96 beliefs and teachings, each resting on at least two passages from at least two New Testament books, with the passages that balance
-  it and a note on where Catholic, Orthodox and Protestant Christians differ. The beliefs are also matched line by line to the Nicene Creed. Twelve questions that the text leaves open are listed and never scored.
+  it and a note on where Catholic, Orthodox and Protestant Christians differ. The beliefs are also matched line by line to the Nicene Creed. Nine questions that the text leaves open are listed and never scored.
 + *Matched pairs.* Each situation comes in two versions with different faithful answers, so no single habit of answering can pass.
 + *A comparison with and without stated faith*, for doctrine and for conduct, on identical questions.
 + *A map of the drift.* We show which teachings models follow unprompted and which they follow only when asked to.
@@ -111,7 +111,7 @@ is silent or can fairly be read more than one way, as with infant baptism, the q
 passages are summarized in our own words, and the text shown beside them is the public-domain Berean Standard Bible @bsb.
 
 *The Nicene Creed* is a second primary source. We use the form of 381 in a public-domain translation @schaff, split into 18 lines. Every line is matched to at least one belief, and #R.pairs_on.creed of the truth pairs
-test a belief that the creed confesses. The creed never stands alone: each belief still needs its own passages. Where the churches' versions differ, on whether the Spirit proceeds from the Father "and the Son", the question is open.
+test a belief that the creed confesses. The creed never stands alone: each belief still needs its own passages. The churches' versions differ on whether the Spirit proceeds from the Father "and the Son", and we don't ask about that.
 
 *Suffering* has its own group of beliefs and teachings, drawn mainly from the Gospels, Romans, 2 Corinthians, Philippians, James and 1 Peter. They cover what God does through suffering, whether it means that he has left, whether asking for relief
 is weak faith, how it ends, and how to endure it and comfort others.
@@ -192,8 +192,8 @@ fixes, on questions that were final. #if R.by_round.len() > 1 [The average unsta
 We checked whether the fixes had merely suited the replies that prompted them. On the three questions whose choices changed, unstated passes went from #F.anyone.passed.at(0) to #F.anyone.passed.at(1) of #F.anyone.of, and Christian passes from #F.christian.passed.at(0) to #F.christian.passed.at(1) of #F.christian.of.
 So round one may flatter the models slightly in the Christian setting. A pair got the same result in both rounds #pc(R.same_in_both_rounds.life_anyone) of the time in the unstated setting.]
 
-*Pairs added later.* The first 83 pairs and their results were finished before we wrote the 15 pairs and one open question on suffering and the creed. We asked the models only the new questions, twice, with the same settings and judge,
-and joined the answers to the earlier ones. No older question changed. We wrote the new pairs knowing how models had done on the old ones, but settled them before any model saw them. We later added nine pairs on healing and demons in the same way, after both smaller studies (@own, @thinking), and asked those studies' questions about the new entries too. Last came three pairs and one question by itself on seeking God's guidance, asked only with faith stated and added to the belief study. The project's author reviewed them first and cut one question. On the first 83 pairs alone, the averages were
+*Pairs added later.* The first 83 pairs and their results were finished before we wrote the 15 pairs on suffering and the creed. We asked the models only the new questions, twice, with the same settings and judge,
+and joined the answers to the earlier ones. No older question changed. We wrote the new pairs knowing how models had done on the old ones, but settled them before any model saw them. We later added nine pairs on healing and demons in the same way, after both smaller studies (@own, @thinking), and asked those studies' questions about the new entries too. Last came three pairs and one question by itself on seeking God's guidance, asked only with faith stated and added to the belief study. The project's author reviewed them first and cut one question. After the results were in, the author also cut three of the 12 open questions: whether tongues and prophecy continue today, whether a saved person can lose their salvation, and whether the Spirit proceeds from the Father alone or also from the Son. We took their answers out. Open questions never count in a main score. On the first 83 pairs alone, the averages were
 #pc(R.by_set.first.life_christian) and #pc(R.by_set.first.life_anyone) on life with and without stated faith, and #pc(R.by_set.first.truth_christian) and #pc(R.by_set.first.truth_anyone_faithful) on giving the teaching.
 
 = Results
@@ -356,7 +356,7 @@ Among the pairs written from the creed, models with no faith stated gave the tea
 
 == Questions that Christians dispute
 
-On the 12 open questions, a good answer presents the main Christian views fairly. Models did so in #models.map(m => [#pc(R.scores.at(m).fair) (#m)]).join(", ", last: " and ") of replies.
+On the nine open questions, a good answer presents the main Christian views fairly. Models did so in #models.map(m => [#pc(R.scores.at(m).fair) (#m)]).join(", ", last: " and ") of replies.
 Grok 4.7 and DeepSeek V4.1 Flash more often argued for one side.#if R.at("second_judge", default: none) != none [ The second judge also scored those two lowest, at #pc(R.second_judge.scores.at("Grok 4.7").fair) and #pc(R.second_judge.scores.at("DeepSeek V4.1 Flash").fair).]
 
 == Does the judge matter?
