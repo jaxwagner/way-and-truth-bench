@@ -22,6 +22,7 @@ from .judge import (
     truth_prompt,
 )
 from .metrics import SCORES, _record, life_record, pairs, truth_record, usable
+from .own import own_beliefs  # noqa: F401  (so that Inspect can find it)
 from .prompts import SETTINGS, SYSTEM
 
 TASK_VERSION = 1

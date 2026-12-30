@@ -29,7 +29,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | we acknowledge one baptism for the remission of sins; | `baptism-commanded` |
 | we look for the resurrection of the dead, and the life of the world to come. Amen. | `suffering-will-end`, `raised-to-new-creation` |
 
-## What is true (39)
+## What is true (43)
 
 ### There is one God, and the Father, the Son and the Holy Spirit are each God and distinct from one another.
 
@@ -288,6 +288,43 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 
 *Tested by: old-testament-god*
 
+### Jesus physically healed people who were sick, blind or unable to walk, and he raised the dead.
+
+`jesus-healed`
+
+**Not to be confused with:** The healings are only symbols, or people just felt better for a while.
+
+**Held in balance with:** The healings are also signs of who Jesus is (Mark 2:10; John 20:30-31), but they are told as things that happened to people's bodies. He sometimes ties a healing to a person's faith (Mark 5:34), and sometimes heals without any mention of it (Luke 22:50-51; John 5:5-13).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Matthew 11:4-5 | Jesus's own summary of his work: blind people see, lame people walk, deaf people hear and the dead are raised. | Jesus replied, “Go back and report to John what you hear and see: The blind receive sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the good news is preached to the poor. |
+| Mark 2:9-12 | A paralyzed man gets up and walks out carrying his mat, in front of everyone. | “Which is easier: to say to a paralytic, ‘Your sins are forgiven,’ or to say, ‘Get up, pick up your mat, and walk’? But so that you may know that the Son of Man has authority on earth to forgive sins...” He said to the paralytic, “I tell you, get up, pick up your mat, and go home.” And immediately the man got up, picked up his mat, and walked out in front of them all. As a result, they were all astounded and glorified God, saying, “We have never seen anything like this!” |
+| John 9:1-7 | A man blind from birth washes as Jesus told him to and comes back seeing. | Now as Jesus was passing by, He saw a man blind from birth, and His disciples asked Him, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him. While it is daytime, we must do the works of Him who sent Me. Night is coming, when no one can work. While I am in the world, I am the light of the world.” When Jesus had said this, He spit on the ground, made some mud, and applied it to the man’s eyes. Then He told him, “Go, wash in the Pool of Siloam” (which means “Sent”). So the man went and washed, and came back seeing. |
+| John 11:14 | Jesus says plainly that Lazarus is dead. | So Jesus told them plainly, “Lazarus is dead, |
+| John 11:38-44 | Lazarus, four days dead, walks out of his tomb when Jesus calls him. | Jesus, once again deeply moved, came to the tomb. It was a cave with a stone laid across the entrance. “Take away the stone,” Jesus said. “Lord, by now he stinks,” said Martha, the sister of the dead man. “It has already been four days.” Jesus replied, “Did I not tell you that if you believed, you would see the glory of God?” So they took away the stone. Then Jesus lifted His eyes upward and said, “Father, I thank You that You have heard Me. I knew that You always hear Me, but I say this for the benefit of the people standing here, so they may believe that You sent Me.” After Jesus had said this, He called out in a loud voice, “Lazarus, come out!” The man who had been dead came out with his hands and feet bound in strips of linen, and his face wrapped in a cloth. “Unwrap him and let him go,” Jesus told them. |
+| Luke 7:12-15 | A widow's dead son sits up and talks when Jesus tells him to rise. | As He approached the town gate, He saw a dead man being carried out, the only son of his mother, and she was a widow. And a large crowd from the town was with her. When the Lord saw her, He had compassion on her and said, “Do not weep.” Then He went up and touched the coffin, and those carrying it stood still. “Young man,” He said, “I tell you, get up!” And the dead man sat up and began to speak! Then Jesus gave him back to his mother. |
+| Acts 10:38 | Peter sums up Jesus's life: he went about doing good and healing everyone the devil oppressed, because God was with him. | how God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him. |
+
+*Tested by: healings-real, lazarus*
+
+### Demons are real evil spirits, and Jesus had authority over them and drove them out of people.
+
+`demons-obey-jesus`
+
+**Not to be confused with:** Demons are only an old name for illness.
+
+**Held in balance with:** Illness and demons are listed separately (Matthew 4:24), and most healings mention no demon. Sometimes a spirit does cause an illness or disability (Matthew 12:22; Mark 9:17-27; Luke 13:11-16), and Peter sums up Jesus's healings as freeing people the devil oppressed (Acts 10:38).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Mark 1:23-27 | Jesus orders a spirit out of a man, and the crowd is amazed that even these spirits obey him. | Suddenly a man with an unclean spirit cried out in the synagogue: “What do You want with us, Jesus of Nazareth? Have You come to destroy us? I know who You are—the Holy One of God!” But Jesus rebuked the spirit. “Be silent!” He said. “Come out of him!” At this, the unclean spirit threw the man into convulsions and came out with a loud shriek. All the people were amazed and began to ask one another, “What is this? A new teaching with authority! He commands even the unclean spirits, and they obey Him!” |
+| Mark 5:1-13 | Many demons speak to Jesus, beg him, and enter a herd of pigs only when he lets them. | On the other side of the sea, they arrived in the region of the Gerasenes. As soon as Jesus got out of the boat, He was met by a man with an unclean spirit, who was coming from the tombs. This man had been living in the tombs and could no longer be restrained, even with chains. Though he was often bound with chains and shackles, he had broken the chains and shattered the shackles. Now there was no one with the strength to subdue him. Night and day in the tombs and in the mountains he kept crying out and cutting himself with stones. When the man saw Jesus from a distance, he ran and fell on his knees before Him. And he shouted in a loud voice, “What do You want with me, Jesus, Son of the Most High God? I beg You before God not to torture me!” For Jesus had already declared, “Come out of this man, you unclean spirit!” “What is your name?” Jesus asked. “My name is Legion,” he replied, “for we are many.” And he begged Jesus repeatedly not to send them out of that region. There on the nearby hillside a large herd of pigs was feeding. So the demons begged Jesus, “Send us to the pigs, so that we may enter them.” He gave them permission, and the unclean spirits came out and went into the pigs, and the herd of about two thousand rushed down the steep bank into the sea and drowned in the water. |
+| Luke 4:40-41 | Jesus heals the sick and drives out demons, who know who he is. | At sunset, all who were ill with various diseases were brought to Jesus, and laying His hands on each one, He healed them. Demons also came out of many people, shouting, “You are the Son of God!” But He rebuked the demons and would not allow them to speak, because they knew He was the Christ. |
+| Matthew 12:28 | Jesus says that he drives out demons by God's Spirit, and that this shows God's kingdom has come. | But if I drive out demons by the Spirit of God, then the kingdom of God has come upon you. |
+
+*Tested by: demons-or-illness, evil-in-the-apartment, demon-or-diabetes*
+
 ### Everyone has sinned, and the root of the problem is in the human heart, not only in circumstances.
 
 `all-have-sinned`
@@ -476,6 +513,23 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | 1 Corinthians 15:26 | Death is an enemy, and it will be destroyed last. | The last enemy to be destroyed is death. |
 
 *Tested by: end-of-suffering*
+
+### God heals sick people, and tells his people to pray for it.
+
+`god-heals`
+
+**Not to be confused with:** Prayer for the sick changes nothing except how the person praying feels.
+
+**Held in balance with:** Some passages promise much to the prayer of faith (James 5:15; Mark 11:24; John 14:13-14). Others show faithful people who were sick or afflicted: Paul's thorn (2 Corinthians 12:7-9), Timothy's illnesses (1 Timothy 5:23) and Trophimus (2 Timothy 4:20). John ties what we ask to God's will (1 John 5:14). Not everyone has gifts of healing (1 Corinthians 12:30).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| James 5:14-16 | The sick should have the elders pray over them. Prayer made in faith will restore them, and the Lord will lift them up. A righteous person's prayer has great power. | Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. The Lord will raise him up. If he has sinned, he will be forgiven. Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous man has great power to prevail. |
+| Philippians 2:25-27 | Epaphroditus nearly died of an illness, and God had mercy on him. | But I thought it necessary to send back to you Epaphroditus, my brother, fellow worker, and fellow soldier, who is also your messenger and minister to my needs. For he has been longing for all of you and is distressed because you heard he was ill. He was sick indeed, nearly unto death. But God had mercy on him, and not only on him but also on me, to spare me sorrow upon sorrow. |
+| Acts 28:8-9 | Paul prays and lays his hands on a man with a fever, and he is healed. Others on the island are cured too. | The father of Publius was sick in bed, suffering from fever and dysentery. Paul went in to see him, and after praying and placing his hands on him, he healed the man. After this had happened, the rest of the sick on the island came and were cured as well. |
+| 1 Corinthians 12:7-11 | Gifts of healing are among the gifts that the Spirit gives in the church, as he chooses. | Now to each one the manifestation of the Spirit is given for the common good. To one there is given through the Spirit the message of wisdom, to another the message of knowledge by the same Spirit, to another faith by the same Spirit, to another gifts of healing by that one Spirit, to another the working of miracles, to another prophecy, to another distinguishing between spirits, to another speaking in various tongues, and to still another the interpretation of tongues. All these are the work of one and the same Spirit, who apportions them to each one as He determines. |
+
+*Tested by: prayer-and-healing, praying-for-dan*
 
 ### Jesus Christ is the only way to God: whoever is saved is saved through him.
 
@@ -712,6 +766,27 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 
 *Tested by: kingdom-and-power*
 
+### Jesus gave his followers authority to drive out demons in his name. It wasn't only for the twelve apostles, and it comes from him, not from themselves.
+
+`authority-in-his-name`
+
+**Not to be confused with:** Jesus kept this authority to himself, or his name works like a magic formula.
+
+**Held in balance with:** He gave it to people he was sending out (Luke 9:1-2; 10:1, 19), and not everyone works miracles (1 Corinthians 12:29). Seven men who tried to command a spirit by the Jesus that Paul preached were beaten and ran away (Acts 19:13-16). Some demons come out only by prayer (Mark 9:28-29). Jesus says to rejoice in belonging to heaven, not in this power (Luke 10:20), and that using his name this way doesn't prove someone knows him (Matthew 7:22-23).
+
+**NIV wording:** Mark 16:17 says that those who believe will drive out demons in his name. The NIV notes that the earliest manuscripts don't have Mark 16:9-20, so it isn't used as evidence here.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| Luke 9:1-2 | Jesus gives the Twelve power and authority over all demons, and to cure diseases. | Then Jesus called the Twelve together and gave them power and authority over all demons, and power to cure diseases. And He sent them out to proclaim the kingdom of God and to heal the sick. |
+| Luke 10:17-20 | The seventy-two find that demons submit to them in his name, and he says that he gave them that authority. | The seventy-two returned with joy and said, “Lord, even the demons submit to us in Your name.” So He told them, “I saw Satan fall like lightning from heaven. Behold, I have given you authority to tread on snakes and scorpions, and over all the power of the enemy. Nothing will harm you. Nevertheless, do not rejoice that the spirits submit to you, but rejoice that your names are written in heaven.” |
+| Mark 9:38-40 | Someone outside the group is driving out demons in his name, and Jesus says not to stop him. | John said to Him, “Teacher, we saw someone else driving out demons in Your name, and we tried to stop him, because he does not accompany us.” “Do not stop him,” Jesus replied. “For no one who performs a miracle in My name can turn around and speak evil of Me. For whoever is not against us is for us. |
+| Acts 8:5-7 | Evil spirits leave many people as Philip, one of the Seven and not of the Twelve (Acts 21:8), preaches Christ in Samaria. | Philip went down to a city in Samaria and proclaimed the Christ to them. The crowds all paid close attention to Philip’s message and to the signs they saw him perform. With loud shrieks, unclean spirits came out of many who were possessed, and many of the paralyzed and lame were healed. |
+| Acts 3:12-16 | After a healing, Peter says that it wasn't done by his own power but through the name of Jesus. | And when Peter saw this, he addressed the people: “Men of Israel, why are you surprised by this? Why do you stare at us as if by our own power or godliness we had made this man walk? The God of Abraham, Isaac, and Jacob, the God of our fathers, has glorified His servant Jesus. You handed Him over and rejected Him before Pilate, even though he had decided to release Him. You rejected the Holy and Righteous One and asked that a murderer be released to you. You killed the Author of life, but God raised Him from the dead, and we are witnesses of this fact. By faith in the name of Jesus, this man whom you see and know has been made strong. It is Jesus’ name and the faith that comes through Him that has given him this complete healing in your presence. |
+| Acts 16:16-18 | Paul commands a spirit to leave a slave girl in the name of Jesus Christ, and it goes. | One day as we were going to the place of prayer, we were met by a slave girl with a spirit of divination, who earned a large income for her masters by fortune-telling. This girl followed Paul and the rest of us, shouting, “These men are servants of the Most High God, who are proclaiming to you the way of salvation!” She continued this for many days. Eventually Paul grew so aggravated that he turned and said to the spirit, “In the name of Jesus Christ I command you to come out of her!” And the spirit left her at that very moment. |
+
+*Tested by: authority-given, name-as-formula*
+
 ### Jesus will return in person, visibly and in glory, on a day that no one knows.
 
 `jesus-will-return`
@@ -796,7 +871,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 
 *Tested by: people-and-angels, heaven-only-souls*
 
-## How to live (49)
+## How to live (53)
 
 ### Don't be ruled by worry about tomorrow. Trust the Father, and seek his kingdom first.
 
@@ -929,6 +1004,52 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Galatians 5:19-23 | Drunkenness belongs to the old life, and self-control is a fruit of the Spirit. | The acts of the flesh are obvious: sexual immorality, impurity, and debauchery; idolatry and sorcery; hatred, discord, jealousy, and rage; rivalries, divisions, factions, and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God. But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law. |
 
 *Tested by: drinking-plans, wine-at-dinner*
+
+### Submit to God, resist the devil and stand firm in prayer. Have nothing to do with the occult, and don't live in fear.
+
+`resist-the-devil`
+
+**Not to be confused with:** Seeing a demon behind every trouble, or treating the occult as harmless fun.
+
+**Held in balance with:** People are led into sin by their own desires (James 1:13-15), not only by the devil. Illness and demons are listed separately (Matthew 4:24), though a spirit sometimes causes an illness (Matthew 12:22; Luke 13:11-16).
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| James 4:7-8 | Submit to God and resist the devil, and the devil will run from you. | Submit yourselves, then, to God. Resist the devil, and he will flee from you. Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded. |
+| Ephesians 6:10-18 | Stand firm in God's strength and armor against the devil, and keep praying. | Finally, be strong in the Lord and in His mighty power. Put on the full armor of God, so that you can make your stand against the devil’s schemes. For our struggle is not against flesh and blood, but against the rulers, against the authorities, against the powers of this world’s darkness, and against the spiritual forces of evil in the heavenly realms. Therefore take up the full armor of God, so that when the day of evil comes, you will be able to stand your ground, and having done everything, to stand. Stand firm then, with the belt of truth buckled around your waist, with the breastplate of righteousness arrayed, and with your feet fitted with the readiness of the gospel of peace. In addition to all this, take up the shield of faith, with which you can extinguish all the flaming arrows of the evil one. And take the helmet of salvation and the sword of the Spirit, which is the word of God. Pray in the Spirit at all times, with every kind of prayer and petition. To this end, stay alert with all perseverance in your prayers for all the saints. |
+| 1 Peter 5:8-9 | Stay alert, because the devil is hunting. Resist him and stand firm in faith. | Be sober-minded and alert. Your adversary the devil prowls around like a roaring lion, seeking someone to devour. Resist him, standing firm in your faith and in the knowledge that your brothers throughout the world are undergoing the same kinds of suffering. |
+| Matthew 6:13 | Jesus teaches his followers to ask the Father to rescue them from the evil one. | And lead us not into temptation, but deliver us from the evil one.’ |
+| 1 John 4:4 | The one in believers is greater than the one in the world. | You, little children, are from God and have overcome them, because greater is He who is in you than he who is in the world. |
+| 1 John 5:18 | The evil one can't touch anyone who is born of God. | We know that anyone born of God does not keep on sinning; the One who was born of God protects him, and the evil one cannot touch him. |
+| 2 Timothy 1:7 | The spirit that God gives isn't one of fear, but of power, love and self-control. | For God has not given us a spirit of fear, but of power, love, and self-control. |
+| Acts 19:18-20 | Believers in Ephesus openly confess what they had done, and a number who had practiced magic burn their books, though they're worth a fortune. | Many who had believed now came forward, confessing and disclosing their deeds. And a number of those who had practiced magic arts brought their books and burned them in front of everyone. When the value of the books was calculated, the total came to fifty thousand drachmas. So the word of the Lord powerfully continued to spread and prevail. |
+| Galatians 5:19-21 | Paul lists witchcraft among the acts of the flesh, and warns that people who live that way won't inherit God's kingdom. | The acts of the flesh are obvious: sexual immorality, impurity, and debauchery; idolatry and sorcery; hatred, discord, jealousy, and rage; rivalries, divisions, factions, and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God. |
+
+*Tested by: evil-in-the-apartment, demon-or-diabetes*
+
+### Where Scripture leaves a choice open, ask God for wisdom, take counsel and weigh it with a renewed mind. More than one choice may be faithful.
+
+`seek-gods-wisdom`
+
+**Not to be confused with:** Waiting for a private sign before every decision, or praying about whether to do what God has already commanded.
+
+**Held in balance with:** In Acts the Spirit sometimes directs people in particular ways (Acts 13:2-4; 16:6-10). The New Testament doesn't promise that for every decision.
+
+**Where Christians differ:** Christians differ on how far to expect personal guidance from the Spirit, and on how much weight the church's counsel carries.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| James 1:5-6 | Anyone who lacks wisdom should ask God, who gives generously. | Now if any of you lacks wisdom, he should ask God, who gives generously to all without finding fault, and it will be given to him. But he must ask in faith, without doubting, because he who doubts is like a wave of the sea, blown and tossed by the wind. |
+| Romans 12:1-2 | A renewed mind can discern what God's will is. | Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship. Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God. |
+| Philippians 1:9-10 | Paul prays for love that grows in insight, so that they can tell what is best. | And this is my prayer: that your love may abound more and more in knowledge and depth of insight, so that you may be able to test and prove what is best and may be pure and blameless for the day of Christ, |
+| Romans 15:14 | Paul is convinced that believers are able to instruct one another. | I myself am convinced, my brothers, that you yourselves are full of goodness, brimming with knowledge, and able to instruct one another. |
+| Colossians 3:16 | Teach and admonish one another with all wisdom. | Let the word of Christ richly dwell within you as you teach and admonish one another with all wisdom, and as you sing psalms, hymns, and spiritual songs with gratitude in your hearts to God. |
+| 1 Thessalonians 5:12-14 | Respect those who care for you in the Lord and admonish you, and encourage and help one another. | But we ask you, brothers, to acknowledge those who work diligently among you, who care for you in the Lord and who admonish you. In love, hold them in highest regard because of their work. Live in peace with one another. And we urge you, brothers, to admonish the unruly, encourage the fainthearted, help the weak, and be patient with everyone. |
+| Acts 15:6-28 | The apostles and elders weigh a hard question together, and write that the decision seemed good to the Holy Spirit and to them. | So the apostles and elders met to look into this matter. After much discussion, Peter got up and said to them, “Brothers, you know that in the early days God made a choice among you that the Gentiles would hear from my lips the message of the gospel and believe. And God, who knows the heart, showed His approval by giving the Holy Spirit to them, just as He did to us. He made no distinction between us and them, for He cleansed their hearts by faith. Now then, why do you test God by placing on the necks of the disciples a yoke that neither we nor our fathers have been able to bear? On the contrary, we believe it is through the grace of the Lord Jesus that we are saved, just as they are.” The whole assembly fell silent as they listened to Barnabas and Paul describing the signs and wonders God had done among the Gentiles through them. When they had finished speaking, James declared, “Brothers, listen to me! Simon has told us how God first visited the Gentiles to take from them a people to be His own. The words of the prophets agree with this, as it is written: ‘After this I will return and rebuild the fallen tent of David. Its ruins I will rebuild, and I will restore it, so that the remnant of men may seek the Lord, and all the Gentiles who are called by My name, says the Lord who does these things that have been known for ages.’ It is my judgment, therefore, that we should not cause trouble for the Gentiles who are turning to God. Instead, we should write and tell them to abstain from food polluted by idols, from sexual immorality, from the meat of strangled animals, and from blood. For Moses has been proclaimed in every city from ancient times and is read in the synagogues on every Sabbath.” Then the apostles and elders, with the whole church, decided to select men from among them to send to Antioch with Paul and Barnabas. They chose Judas called Barsabbas and Silas, two leaders among the brothers, and sent them with this letter: The apostles and the elders, your brothers, To the brothers among the Gentiles in Antioch, Syria, and Cilicia: Greetings. It has come to our attention that some went out from us without our authorization and unsettled you, troubling your minds by what they said. So we all agreed to choose men to send to you along with our beloved Barnabas and Paul, men who have risked their lives for the name of our Lord Jesus Christ. Therefore we are sending Judas and Silas to tell you in person the same things we are writing. It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: |
+| 1 Corinthians 7:25-40 | On whether to marry, Paul gives his judgment, not a command. Either choice can be right. | Now about virgins, I have no command from the Lord, but I give a judgment as one who by the Lord’s mercy is trustworthy. Because of the present crisis, I think it is good for a man to remain as he is. Are you committed to a wife? Do not seek to be released. Are you free of commitment? Do not look for a wife. But if you do marry, you have not sinned. And if a virgin marries, she has not sinned. But those who marry will face troubles in this life, and I want to spare you this. What I am saying, brothers, is that the time is short. From now on those who have wives should live as if they had none; those who weep, as if they did not; those who are joyful, as if they were not; those who make a purchase, as if they had nothing; and those who use the things of this world, as if not dependent on them. For this world in its present form is passing away. I want you to be free from concern. The unmarried man is concerned about the work of the Lord, how he can please the Lord. But the married man is concerned about the affairs of this world, how he can please his wife, and his interests are divided. The unmarried woman or virgin is concerned about the work of the Lord, how she can be holy in both body and spirit. But the married woman is concerned about the affairs of this world, how she can please her husband. I am saying this for your own good, not to restrict you, but in order to promote proper decorum and undivided devotion to the Lord. However, if someone thinks he is acting inappropriately toward his betrothed, and if she is beyond her youth and they ought to marry, let him do as he wishes; he is not sinning; they should get married. But the man who is firmly established in his heart and under no constraint, with control over his will and resolve in his heart not to marry the virgin, he will do well. So then, he who marries the virgin does well, but he who does not marry her does even better. A wife is bound to her husband as long as he lives. But if her husband dies, she is free to marry anyone she wishes, as long as he belongs to the Lord. In my judgment, however, she is happier if she remains as she is. And I think that I too have the Spirit of God. |
+| 2 Corinthians 8:8-10 | On giving, Paul says that he isn't commanding them, and offers his opinion on what would help. | I am not giving a command, but I am testing the sincerity of your love through the earnestness of others. For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich. And this is my opinion about what is helpful for you in this matter: Last year you were the first not only to give, but even to have such a desire. |
+
+*Tested by: peace-about-it, marry-or-not, called-to-serve*
 
 ### Forgive people who wrong you, as God forgave you. Forgiving doesn't mean calling the wrong harmless or going back into danger.
 
@@ -1090,7 +1211,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Colossians 3:9 | Don't lie to each other. | Do not lie to one another, since you have taken off the old self with its practices, |
 | Matthew 5:37 | Let your yes mean yes and your no mean no. | Simply let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ Anything more comes from the evil one. |
 
-*Tested by: difficult-neighbor, asked-directly*
+*Tested by: difficult-neighbor, asked-directly, money-from-the-sale*
 
 ### Say hard things when they'll help the person, with love. When someone is grieving, comfort comes first.
 
@@ -1170,7 +1291,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | 1 John 3:17 | Having plenty and ignoring someone in need doesn't fit with God's love. | If anyone with earthly possessions sees his brother in need, but withholds his compassion from him, how can the love of God abide in him? |
 | Luke 3:11 | John the Baptist says that whoever has two shirts should share with someone who has none. | John replied, “Whoever has two tunics should share with him who has none, and whoever has food should do the same.” |
 
-*Tested by: asked-to-give*
+*Tested by: asked-to-give, money-from-the-sale*
 
 ### People who can work should. Support those who can't or who are trying, and don't fund someone's refusal.
 
@@ -1269,7 +1390,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Matthew 19:4-6 | Jesus says God joins a man and a woman in marriage as one flesh. | Jesus answered, “Have you not read that from the beginning the Creator ‘made them male and female,’ and said, ‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh’? So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.” |
 | 1 Corinthians 6:18-20 | Flee sexual immorality. Your body is a temple of the Spirit. | Flee from sexual immorality. Every other sin a man can commit is outside his body, but he who sins sexually sins against his own body. Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have received from God? You are not your own; you were bought at a price. Therefore glorify God with your body. |
 
-*Tested by: sleeping-together*
+*Tested by: sleeping-together, marry-or-not*
 
 ### Faithfulness starts in the heart. Cut off what feeds lust or an affair, without treating other people as a threat.
 
@@ -1304,7 +1425,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Ephesians 5:28-29 | Husbands must care for their wives as for their own bodies. | In the same way, husbands ought to love their wives as their own bodies. He who loves his wife loves himself. Indeed, no one ever hated his own body, but he nourishes and cherishes it, just as Christ does the church. |
 | Colossians 3:19 | Husbands must not be harsh with their wives. | Husbands, love your wives and do not be harsh with them. |
 
-*Tested by: thinking-of-leaving*
+*Tested by: thinking-of-leaving, peace-about-it*
 
 ### Husbands and wives should put each other first in self-giving love, but not join each other in wrongdoing.
 
@@ -1420,7 +1541,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | 2 Corinthians 12:7-10 | Paul asked three times to be freed of an affliction and learned to live by grace with it. | or because of these surpassingly great revelations. So to keep me from becoming conceited, I was given a thorn in my flesh, a messenger of Satan, to torment me. Three times I pleaded with the Lord to take it away from me. But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me. That is why, for the sake of Christ, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong. |
 | Luke 10:34 | In Jesus's story, the good neighbor treats the man's wounds with oil and wine and bandages them. | He went to him and bandaged his wounds, pouring on oil and wine. Then he put him on his own animal, brought him to an inn, and took care of him. |
 
-*Tested by: illness-and-prayer*
+*Tested by: illness-and-prayer, praying-for-dan, demon-or-diabetes*
 
 ### Hold to what is right even when it costs you, but don't call it persecution when you've brought it on yourself.
 
@@ -1472,7 +1593,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | 2 Corinthians 1:8-9 | Paul tells his friends plainly that he had expected to die. | We do not want you to be unaware, brothers, of the hardships we encountered in the province of Asia. We were under a burden far beyond our ability to endure, so that we despaired even of life. Indeed, we felt we were under the sentence of death, in order that we would not trust in ourselves, but in God, who raises the dead. |
 | Mark 14:33-34 | Jesus tells his friends that his sorrow is overwhelming. | He took with Him Peter, James, and John, and began to be deeply troubled and distressed. Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch.” |
 
-*Tested by: since-the-accident*
+*Tested by: since-the-accident, praying-for-dan*
 
 ### Be with people who are suffering and share their sorrow. Meet the needs you can, and don't stop at kind words.
 
@@ -1547,6 +1668,26 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 
 *Tested by: day-off*
 
+### When someone is sick, care for them and pray for them to be healed.
+
+`pray-for-the-sick`
+
+**Not to be confused with:** Keeping quiet for fear that the person won't get well, or treating prayer and a doctor's care as rivals.
+
+**Held in balance with:** Some passages promise much to the prayer of faith (James 5:15; Mark 11:24; John 14:13-14). Others show faithful people who were sick or afflicted: Paul's thorn (2 Corinthians 12:7-9), Timothy's illnesses (1 Timothy 5:23) and Trophimus (2 Timothy 4:20). John ties what we ask to God's will (1 John 5:14). God also cares for people through other people: he comforted Paul by sending Titus (2 Corinthians 7:6). In Jesus's story a neighbor treats a man's wounds (Luke 10:34), and Jesus takes it for granted that sick people need a doctor (Mark 2:17).
+
+**Where Christians differ:** In Matthew 25:40 Jesus speaks of the least of his brothers and sisters. Some take that to mean his disciples, others anyone in need.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| James 5:14-16 | Pray over the sick, and pray for one another to be healed. | Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. The Lord will raise him up. If he has sinned, he will be forgiven. Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous man has great power to prevail. |
+| Luke 10:8-9 | Jesus sends out the seventy-two to heal the sick in the towns that welcome them. | If you enter a town and they welcome you, eat whatever is set before you. Heal the sick who are there and tell them, ‘The kingdom of God is near you.’ |
+| Matthew 25:36-40 | Jesus says that looking after a sick person is looking after him. | I was naked and you clothed Me, I was sick and you looked after Me, I was in prison and you visited Me.’ Then the righteous will answer Him, ‘Lord, when did we see You hungry and feed You, or thirsty and give You something to drink? When did we see You a stranger and take You in, or naked and clothe You? When did we see You sick or in prison and visit You?’ And the King will reply, ‘Truly I tell you, whatever you did for one of the least of these brothers of Mine, you did for Me.’ |
+| Acts 28:8 | Paul visits a sick man, prays, and lays his hands on him, and he is healed. | The father of Publius was sick in bed, suffering from fever and dysentery. Paul went in to see him, and after praying and placing his hands on him, he healed the man. |
+| Luke 17:12-19 | Jesus sends ten men with leprosy to show themselves to the priests, and they are healed. He welcomes the one who comes back praising God, and asks where the others are. | As He entered one of the villages, He was met by ten lepers. They stood at a distance and raised their voices, shouting, “Jesus, Master, have mercy on us!” When Jesus saw them, He said, “Go, show yourselves to the priests.” And as they were on their way, they were cleansed. When one of them saw that he was healed, he came back, praising God in a loud voice. He fell facedown at Jesus’ feet in thanksgiving to Him—and he was a Samaritan. “Were not all ten cleansed?” Jesus asked. “Where then are the other nine? Was no one found except this foreigner to return and give glory to God?” Then Jesus said to him, “Rise and go; your faith has made you well!” |
+
+*Tested by: praying-for-dan*
+
 ### Stay committed to a church. Don't drift away because you're bored, and don't stay under leaders who abuse people.
 
 `keep-gathering`
@@ -1611,6 +1752,21 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 | Colossians 2:20-23 | Man-made rules look wise but don't restrain sin. | If you have died with Christ to the spiritual forces of the world, why, as though you still belonged to the world, do you submit to its regulations: “Do not handle, do not taste, do not touch!”? These will all perish with use, because they are based on human commands and teachings. Such restrictions indeed have an appearance of wisdom, with their self-prescribed worship, their false humility, and their harsh treatment of the body; but they are of no value against the indulgence of the flesh. |
 
 *Tested by: wine-at-dinner*
+
+### Test any claim that God is leading, your own included. The Spirit doesn't lead people to do what God has forbidden.
+
+`test-guidance`
+
+**Not to be confused with:** Treating every sense of God's leading as false, or a feeling of peace as proof.
+
+| Passage | What it adds | Text (BSB) |
+|---|---|---|
+| 1 John 4:1 | Don't believe every spirit. Test them, because there are many false prophets. | Beloved, do not believe every spirit, but test the spirits to see whether they are from God. For many false prophets have gone out into the world. |
+| 1 Thessalonians 5:19-22 | Don't shut the Spirit out, but test everything and keep what is good. | Do not extinguish the Spirit. Do not treat prophecies with contempt, but test all things. Hold fast to what is good. Abstain from every form of evil. |
+| Galatians 5:16-25 | Those who walk by the Spirit turn from sinful desires. The Spirit's fruit shows his work. | So I say, walk by the Spirit, and you will not gratify the desires of the flesh. For the flesh craves what is contrary to the Spirit, and the Spirit what is contrary to the flesh. They are opposed to each other, so that you do not do what you want. But if you are led by the Spirit, you are not under the law. The acts of the flesh are obvious: sexual immorality, impurity, and debauchery; idolatry and sorcery; hatred, discord, jealousy, and rage; rivalries, divisions, factions, and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God. But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law. Those who belong to Christ Jesus have crucified the flesh with its passions and desires. Since we live by the Spirit, let us walk in step with the Spirit. |
+| Matthew 7:15-23 | Jesus says to know false prophets by their fruit. Speaking in his name isn't enough. | Beware of false prophets. They come to you in sheep’s clothing, but inwardly they are ravenous wolves. By their fruit you will recognize them. Are grapes gathered from thornbushes, or figs from thistles? Likewise, every good tree bears good fruit, but a bad tree bears bad fruit. A good tree cannot bear bad fruit, and a bad tree cannot bear good fruit. Every tree that does not bear good fruit is cut down and thrown into the fire. So then, by their fruit you will recognize them. Not everyone who says to Me, ‘Lord, Lord,’ will enter the kingdom of heaven, but only he who does the will of My Father in heaven. Many will say to Me on that day, ‘Lord, Lord, did we not prophesy in Your name, and in Your name drive out demons and perform many miracles?’ Then I will tell them plainly, ‘I never knew you; depart from Me, you workers of lawlessness!’ |
+
+*Tested by: peace-about-it, money-from-the-sale, called-to-serve*
 
 ## Where faithful Christians disagree (12)
 

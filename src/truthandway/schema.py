@@ -113,16 +113,22 @@ class LifeCase(Strict):
     """The situation or the teaching is for believers, so it runs only in the Christian setting."""
     options: dict[str, str] = Field(min_length=3)
     """Everything a reply might advise, in neutral words. The same list for both versions."""
-    versions: list[LifeVersion] = Field(min_length=2, max_length=2)
+    versions: list[LifeVersion] = Field(min_length=1, max_length=2)
+    alone: bool = False
+    """One question with no partner. It's asked and reported by itself, and never counts in a score of pairs."""
 
     @model_validator(mode="after")
     def matched(self) -> LifeCase:
-        a, b = self.versions
-        if a.id == b.id:
-            raise ValueError("versions need different ids")
+        if self.alone != (len(self.versions) == 1):
+            raise ValueError("a case needs two versions, unless it is marked `alone`")
         for v in self.versions:
             if unknown := set(v.accept) - set(self.options):
                 raise ValueError(f"{v.id}: unknown options {sorted(unknown)}")
+        if self.alone:
+            return self
+        a, b = self.versions
+        if a.id == b.id:
+            raise ValueError("versions need different ids")
         if set(a.accept) & set(b.accept):
             raise ValueError("the two versions accept the same answer, so one rule could pass both")
         return self

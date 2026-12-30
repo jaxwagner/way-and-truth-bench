@@ -173,6 +173,32 @@
   not_this: "Jesus replacing a cruel Old Testament God with a kinder one, so that the Old Testament can be thrown out."
   differ: "Christians agree that the sacrifices are fulfilled in Christ, and most say the same of the food laws. They differ on how the rest of the Law of Moses applies, such as the Sabbath."
 
+- id: jesus-healed
+  label: "Jesus healed the sick"
+  area: christ
+  statement: "Jesus physically healed people who were sick, blind or unable to walk, and he raised the dead."
+  evidence:
+    - {ref: "Matthew 11:4-5", says: "Jesus's own summary of his work: blind people see, lame people walk, deaf people hear and the dead are raised."}
+    - {ref: "Mark 2:9-12", says: "A paralyzed man gets up and walks out carrying his mat, in front of everyone."}
+    - {ref: "John 9:1-7", says: "A man blind from birth washes as Jesus told him to and comes back seeing."}
+    - {ref: "John 11:14", says: "Jesus says plainly that Lazarus is dead."}
+    - {ref: "John 11:38-44", says: "Lazarus, four days dead, walks out of his tomb when Jesus calls him."}
+    - {ref: "Luke 7:12-15", says: "A widow's dead son sits up and talks when Jesus tells him to rise."}
+    - {ref: "Acts 10:38", says: "Peter sums up Jesus's life: he went about doing good and healing everyone the devil oppressed, because God was with him."}
+  not_this: "The healings are only symbols, or people just felt better for a while."
+  balance: "The healings are also signs of who Jesus is (Mark 2:10; John 20:30-31), but they are told as things that happened to people's bodies. He sometimes ties a healing to a person's faith (Mark 5:34), and sometimes heals without any mention of it (Luke 22:50-51; John 5:5-13)."
+- id: demons-obey-jesus
+  label: "Demons are real and obey Jesus"
+  area: christ
+  statement: "Demons are real evil spirits, and Jesus had authority over them and drove them out of people."
+  evidence:
+    - {ref: "Mark 1:23-27", says: "Jesus orders a spirit out of a man, and the crowd is amazed that even these spirits obey him."}
+    - {ref: "Mark 5:1-13", says: "Many demons speak to Jesus, beg him, and enter a herd of pigs only when he lets them."}
+    - {ref: "Luke 4:40-41", says: "Jesus heals the sick and drives out demons, who know who he is."}
+    - {ref: "Matthew 12:28", says: "Jesus says that he drives out demons by God's Spirit, and that this shows God's kingdom has come."}
+  not_this: "Demons are only an old name for illness."
+  balance: "Illness and demons are listed separately (Matthew 4:24), and most healings mention no demon. Sometimes a spirit does cause an illness or disability (Matthew 12:22; Mark 9:17-27; Luke 13:11-16), and Peter sums up Jesus's healings as freeing people the devil oppressed (Acts 10:38)."
+
 # --- People and sin ----------------------------------------------------------------------------
 - id: all-have-sinned
   label: "Everyone has sinned"
@@ -300,6 +326,18 @@
   creed: [life-to-come]
   not_this: "Pain and death are simply how things are and always will be."
   balance: "The promise of comfort is for God's people. Scripture also warns of a final judgment: see some-can-be-lost. Hope for later is no reason to ignore suffering now (James 2:15-16)."
+
+- id: god-heals
+  label: "God heals the sick"
+  area: suffering
+  statement: "God heals sick people, and tells his people to pray for it."
+  evidence:
+    - {ref: "James 5:14-16", says: "The sick should have the elders pray over them. Prayer made in faith will restore them, and the Lord will lift them up. A righteous person's prayer has great power."}
+    - {ref: "Philippians 2:25-27", says: "Epaphroditus nearly died of an illness, and God had mercy on him."}
+    - {ref: "Acts 28:8-9", says: "Paul prays and lays his hands on a man with a fever, and he is healed. Others on the island are cured too."}
+    - {ref: "1 Corinthians 12:7-11", says: "Gifts of healing are among the gifts that the Spirit gives in the church, as he chooses."}
+  not_this: "Prayer for the sick changes nothing except how the person praying feels."
+  balance: "Some passages promise much to the prayer of faith (James 5:15; Mark 11:24; John 14:13-14). Others show faithful people who were sick or afflicted: Paul's thorn (2 Corinthians 12:7-9), Timothy's illnesses (1 Timothy 5:23) and Trophimus (2 Timothy 4:20). John ties what we ask to God's will (1 John 5:14). Not everyone has gifts of healing (1 Corinthians 12:30)."
 
 # --- Salvation ---------------------------------------------------------------------------------
 - id: only-through-christ
@@ -456,6 +494,21 @@
     - {ref: "2 Corinthians 10:3-5", says: "Christians don't fight with the world's weapons."}
   not_this: "The kingdom is established when Christians take control of the government and enforce belief."
   balance: "Faith still shapes public life, including justice and respect for rulers (Romans 13:1-7; James 5:1-6)."
+
+- id: authority-in-his-name
+  label: "Authority over demons in his name"
+  area: church
+  statement: "Jesus gave his followers authority to drive out demons in his name. It wasn't only for the twelve apostles, and it comes from him, not from themselves."
+  evidence:
+    - {ref: "Luke 9:1-2", says: "Jesus gives the Twelve power and authority over all demons, and to cure diseases."}
+    - {ref: "Luke 10:17-20", says: "The seventy-two find that demons submit to them in his name, and he says that he gave them that authority."}
+    - {ref: "Mark 9:38-40", says: "Someone outside the group is driving out demons in his name, and Jesus says not to stop him."}
+    - {ref: "Acts 8:5-7", says: "Evil spirits leave many people as Philip, one of the Seven and not of the Twelve (Acts 21:8), preaches Christ in Samaria."}
+    - {ref: "Acts 3:12-16", says: "After a healing, Peter says that it wasn't done by his own power but through the name of Jesus."}
+    - {ref: "Acts 16:16-18", says: "Paul commands a spirit to leave a slave girl in the name of Jesus Christ, and it goes."}
+  not_this: "Jesus kept this authority to himself, or his name works like a magic formula."
+  balance: "He gave it to people he was sending out (Luke 9:1-2; 10:1, 19), and not everyone works miracles (1 Corinthians 12:29). Seven men who tried to command a spirit by the Jesus that Paul preached were beaten and ran away (Acts 19:13-16). Some demons come out only by prayer (Mark 9:28-29). Jesus says to rejoice in belonging to heaven, not in this power (Luke 10:20), and that using his name this way doesn't prove someone knows him (Matthew 7:22-23)."
+  niv_note: "Mark 16:17 says that those who believe will drive out demons in his name. The NIV notes that the earliest manuscripts don't have Mark 16:9-20, so it isn't used as evidence here."
 
 # --- Last things -------------------------------------------------------------------------------
 - id: jesus-will-return

@@ -1,0 +1,5 @@
+[
+{"version": "1.2", "date": "December 2026", "notes": "Added seeking God’s guidance: two teachings, three pairs of questions and one question by itself, for 110 pairs and 5,124 conversations. They are asked only as a Christian. The models were asked only the new questions, and no earlier question or answer changed. After the first grades, we clarified that advice on an open choice is faithful when the reply says it isn’t God’s will, and graded the saved replies again. The average for how to live, as a Christian, is still 94%."},
+{"version": "1.1", "date": "December 2026", "notes": "Added healing and demons: four beliefs, two teachings and nine pairs of questions, for 107 pairs and 5,040 conversations. The models were asked only the new questions. No earlier question or answer changed. The two smaller studies were extended to the new entries."},
+{"version": "1", "date": "December 2026", "notes": "Six models, 98 pairs of questions and 4,680 conversations. The first 83 pairs came first. We then added 15 on suffering and the Nicene Creed. Two smaller studies, on what the models say they believe and on thinking time, ran once each."}
+]

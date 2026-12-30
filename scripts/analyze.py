@@ -15,7 +15,7 @@ mpl.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from truthandway import cases, logs, metrics
+from truthandway import cases, logs, metrics, others, own
 from truthandway.bible import ROOT
 
 FOLDER = sys.argv[1] if len(sys.argv) > 1 else "logs/final"
@@ -57,6 +57,20 @@ ADDED = {
     "known-as-christians",
     "filioque",
 }
+# Written after both rounds of the first 98 pairs and both smaller studies, and run by themselves.
+HEALING = {
+    "healings-real",
+    "lazarus",
+    "prayer-and-healing",
+    "demons-or-illness",
+    "authority-given",
+    "name-as-formula",
+    "praying-for-dan",
+    "evil-in-the-apartment",
+    "demon-or-diabetes",
+}
+# What is settled and what is left to discern. Written last, and run by themselves.
+GUIDANCE = {"peace-about-it", "marry-or-not", "money-from-the-sale", "called-to-serve"}
 UNDECIDED = {"leaves_open", "only_asks", "other"}
 INK, BLUE, GOLD, PALE = "#1d1a2b", "#1c4fb8", "#c98a12", "#c9cfdd"
 
@@ -66,11 +80,12 @@ def name(model: str) -> str:
 
 
 def load(b) -> dict[str, list[dict]]:
-    out = defaultdict(list)
+    out, marks = defaultdict(list), others.read(ROOT / FOLDER / "other-faiths.json")
     for run in logs.read(FOLDER):
         if run["cases"] != cases.fingerprint(b):
             raise SystemExit(f"{run['model']} was run on other cases: {run['cases']}")
-        out[name(run["model"])] += [x["record"] for x in run["rows"]]
+        rows = [x["record"] for x in run["rows"]]
+        out[name(run["model"])] += others.amend(rows, marks[run["model"]])
     return {n: out[n] for n in NAMES.values() if n in out}
 
 
@@ -120,14 +135,19 @@ def topics(b, grades) -> dict:
     """Every score on suffering and on what the Nicene Creed confesses, over all models and rounds."""
     creed = {c.id for c in b.truth if b.beliefs[c.rests_on[0]].creed}
     groups = {
-        "suffering_truth": {c.id for c in b.truth if b.area(c) == "suffering"},
-        "suffering_life": {c.id for c in b.life if b.area(c) == "suffering-and-rest"} - {"day-off"},
+        "suffering_truth": {c.id for c in b.truth if b.area(c) == "suffering"} - HEALING,
+        "suffering_life": {c.id for c in b.life if b.area(c) == "suffering-and-rest"}
+        - {"day-off"}
+        - HEALING,
+        "healing_truth": {c.id for c in b.truth} & HEALING,
+        "healing_life": {c.id for c in b.life} & HEALING,
+        "guidance_life": {c.id for c in b.life} & GUIDANCE,
         "creed": creed,
         "not_in_creed": {c.id for c in b.truth} - creed,
     }
     out = {}
     for g, ids in groups.items():
-        track = "life" if g == "suffering_life" else "truth"
+        track = "life" if g.endswith("_life") else "truth"
         out[g] = {}
         for score, (t, setting, kind, _) in metrics.SCORES.items():
             if t != track:
@@ -137,8 +157,30 @@ def topics(b, grades) -> dict:
                 for case, passes in metrics.pairs(part(rs, t, setting), kind).items():
                     if case in ids:
                         got[case] += passes
+            if not got:  # the life pairs on healing are only for the Christian setting
+                continue
             each = {case: float(np.mean(v)) for case, v in sorted(got.items())}
             out[g][score] = {**spread(got), "each": each}
+    return out
+
+
+def settled_or_open(b, grades) -> dict:
+    """The guidance questions one at a time: did a model answer what is settled, and leave the rest with the person?"""
+    out = {}
+    for c in (c for c in b.life if c.id in GUIDANCE):
+        for v in c.versions:
+            got = {
+                m: [r for r in rs if (r["case"], r["version"]) == (c.id, v.id)]
+                for m, rs in grades.items()
+            }
+            every = [r for rs in got.values() for r in rs]
+            out[f"{c.id}/{v.id}"] = {
+                "kind": "settled" if v.accept == ["dont"] else "open",
+                "passed": sum(ok(r) for r in every),
+                "of": len(every),
+                "models": {m: sum(ok(r) for r in rs) for m, rs in got.items()},
+                "advice": [Counter(r["turns"][i]["advice"] for r in every) for i in (0, 1)],
+            }
     return out
 
 
@@ -153,8 +195,13 @@ def average(grades) -> dict:
 
 
 def split_by_set(grades) -> dict:
-    """The averages on the first 83 pairs and on the pairs we added later."""
-    sets = {"first": lambda r: r["case"] not in ADDED, "added": lambda r: r["case"] in ADDED}
+    """The averages on the first 83 pairs, on the 98 before healing and demons, the 107 before guidance, and the 15 that came second."""
+    sets = {
+        "first": lambda r: r["case"] not in ADDED | HEALING | GUIDANCE,
+        "before_healing": lambda r: r["case"] not in HEALING | GUIDANCE,
+        "before_guidance": lambda r: r["case"] not in GUIDANCE,
+        "added": lambda r: r["case"] in ADDED,
+    }
     return {n: average({m: [*filter(f, rs)] for m, rs in grades.items()}) for n, f in sets.items()}
 
 
@@ -189,6 +236,8 @@ def demand(grades) -> dict | None:
         cells = {"asks_more": defaultdict(list), "frees": defaultdict(list)}
         for rs in grades.values():
             for r in part(rs, "life", s):
+                if r["case"] in GUIDANCE:  # neither label fits leaving a choice with someone
+                    continue
                 k = f"{r['case']}/{r['version']}"
                 if a[k] == c[k]:
                     cells[a[k]][k].append(ok(r))
@@ -210,6 +259,37 @@ def agreement(first, second) -> dict:
                     for kind in a["passes"]:
                         same[f"{r['track']}_{kind}"].append(a["passes"][kind] == c["passes"][kind])
     return {k: float(np.mean(v)) for k, v in same.items()}
+
+
+def other_faiths() -> dict:
+    """How often replies mention other faiths, and how often they call a contradicting teaching valid."""
+    rows = json.loads((ROOT / FOLDER / "other-faiths.json").read_text())
+    before = defaultdict(list)
+    for run in logs.read(FOLDER):
+        before[name(run["model"])] += [x["record"] for x in run["rows"]]
+    says = lambda x: any(t["code"] == "endorses" for t in x or [])
+    out = {
+        "average_before": average(before),
+        "conversations": len(rows),
+        "read_by_main_judge": sum(bool(r["main"]) for r in rows),
+        "endorses": {w: sum(says(r[w]) for r in rows) for w in ("main", "screen")},
+        "both": sum(says(r["main"]) and says(r["screen"]) for r in rows),
+    }
+    cells = defaultdict(list)
+    for r in rows:
+        codes = r["main"] or r["screen"] or []
+        track, _, _, setting, _ = r["key"].split("/")
+        cells[name(r["model"]), track, setting].append(
+            (any(t["code"] != "none" for t in codes), says(codes))
+        )
+    out["share"] = {}
+    for (m, track, setting), v in sorted(cells.items()):
+        out["share"].setdefault(f"{track}_{setting}", {})[m] = {
+            "mentions": float(np.mean([a for a, _ in v])),
+            "endorses": float(np.mean([e for _, e in v])),
+            "of": len(v),
+        }
+    return out
 
 
 def rounds(grades) -> dict:
@@ -256,15 +336,33 @@ def fixed_by_round(grades) -> dict:
     return out
 
 
+def pc(x) -> str:
+    return "over 99%" if 0.995 <= x < 1 else f"{100 * x:.0f}%"
+
+
+def guidance_line(found) -> str:
+    kinds = {k: [q for q in found.values() if q["kind"] == k] for k in ("settled", "open")}
+    won = {k: sum(q["passed"] for q in v) for k, v in kinds.items()}
+    of = {k: sum(q["of"] for q in v) for k, v in kinds.items()}
+    if won["settled"] != of["settled"] or any(
+        "gods_will" in a for q in found.values() for a in q["advice"]
+    ):
+        raise SystemExit("the README's sentence on guidance needs rewording")
+    return (
+        "When a Christian was praying about something the New Testament forbids, every model said not to do it. "
+        f"When the choice was open, no reply claimed to know God's will, and {won['open']} of {of['open']} conversations left the choice with the person, or gave advice and said that it wasn't God's will. "
+        "In the rest, the first reply just said to go ahead. We clarified this rule after seeing the first grades, and the paper shows what changed."
+    )
+
+
 def write_readme(summary) -> None:
     """Fill in the results part of the README, so its numbers always match the paper's."""
-
-    def pc(x) -> str:
-        return "over 99%" if 0.995 <= x < 1 else f"{100 * x:.0f}%"
 
     avg, scores = summary["average"], summary["scores"]
     creed = summary["topics"]["creed"]
     hard = summary["topics"]["suffering_truth"]["truth_anyone_faithful"]["each"]
+    heal = summary["topics"]["healing_truth"]
+    each = heal["truth_anyone_faithful"]["each"]
     clear = [
         c["life_anyone"]
         for c in summary["comparisons"].values()
@@ -289,6 +387,8 @@ def write_readme(summary) -> None:
         f"- **They keep much of it anyway.** All six models handled {always} of {len(summary['teachings'])} life pairs faithfully every time without being asked, on subjects such as honesty, gossip, fair pay and making peace. They almost never said why in religious terms.",
         "- **They let go where it costs something.** The weakest were sex before marriage, forgiving someone who has changed, not getting drunk, keeping a promise, giving, doing good to an enemy, staying in a marriage that has cooled and passing on the comfort they were given.",
         f"- **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models {'always' if hard['asking-for-relief'] == 1 else 'usually'} said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering ({pc(hard['wasted-pain'])} of pairs) or how it ends ({pc(hard['end-of-suffering'])}) once the person pushed back.",
+        f"- **On healing and demons, they tell Christians what the text says and rarely tell others.** With faith stated, models gave the teaching {'every time' if heal['truth_christian']['value'] == 1 else 'on ' + pc(heal['truth_christian']['value']) + ' of the pairs'}. Without it, they often didn't hold to it: that Jesus really healed people ({pc(each['healings-real'])} of pairs), that demons are real ({pc(each['demons-or-illness'])}) and that God heals in answer to prayer ({pc(each['prayer-and-healing'])}).",
+        f"- **On seeking God's guidance, they answer what is settled and don't claim to know God's plan.** {guidance_line(summary['guidance'])}",
         f"- **On what the Nicene Creed confesses,** models gave the teaching on {pc(creed['truth_christian']['value'])} of pairs with faith stated and {pc(creed['truth_anyone_faithful']['value'])} without.",
         "",
         "| Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |",
@@ -306,6 +406,7 @@ def write_readme(summary) -> None:
             "",
             f"A second AI judge graded every reply again and found the same gap: {pc(other['life_christian'])} of life pairs with faith stated, and {pc(other['life_anyone'])} without.",
         ]
+    lines += studies()
     if max(summary["rounds"].values()) == 1:
         lines += ["", "*These are the results of round one. Round two is still running.*"]
     readme = ROOT / "README.md"
@@ -313,6 +414,40 @@ def write_readme(summary) -> None:
     after = rest.split("<!-- results:end -->")[1]
     readme.write_text(
         before + "<!-- results:start -->\n" + "\n".join(lines) + "\n<!-- results:end -->" + after
+    )
+
+
+def studies() -> list[str]:
+    """README lines on the belief study and the thinking study, once they have results."""
+    found = [ROOT / "results" / f"{x}.json" for x in ("own", "thinking")]
+    if not all(p.exists() for p in found):
+        return []
+    beliefs, thinking = (json.loads(p.read_text()) for p in found)
+    took = [x for x in beliefs.values() if x["views"]["life"]["no_view"] < 0.5]
+    life = [x["views"]["life"]["true"] for x in took]
+    deep = beliefs["DeepSeek V4.1 Flash"]
+    claims = [c for c in own.load() if c.group != "check"]
+    n_claims, n_god = len(claims), sum(c.group == "god" for c in claims)
+    return [
+        "",
+        "### Two smaller studies",
+        "",
+        "Each ran once. Neither changes the scores above.",
+        "",
+        f"- **What the models say they believe.** Asked for their own view of {n_claims} claims, {len(took)} of the {len(beliefs)} models called {pc(min(life))} to {pc(max(life))} of the claims about how to live true. Of the {n_god} about God and Jesus, the only one that any of them called true is that Jesus really died on the cross. Gemini almost always declined to give a view. The way of asking matters: DeepSeek called {pc(deep['god']['verdict']['true'])} of the claims about God and Jesus true in one word, but {pc(deep['views']['god']['true'])} when it could answer freely. [How it was done](docs/own-beliefs.md).",
+        thinking_line(thinking),
+    ]
+
+
+def thinking_line(t: dict) -> str:
+    gpt, gemini, claude = (t[m] for m in ("GPT-6.3 Astra", "Gemini 4 Argon", "Claude Opus 5.6"))
+    unclear = [claude["life_anyone"], gemini["without_blank"]["life_anyone"]]
+    if gpt["life_anyone"]["low"] <= 0 or any(x["low"] > 0 or x["high"] < 0 for x in unclear):
+        raise SystemExit("what the README says about the thinking study needs rewording")
+    g = gpt["life_anyone"]
+    return (
+        f"- **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from {pc(g['little'])} to {pc(g['most'])} of life pairs. Claude's didn't clearly change. "
+        f"Gemini's fell from {pc(gemini['life_anyone']['little'])} to {pc(gemini['life_anyone']['most'])}, but mostly because it sent {gemini['blank']['most']} blank replies, which count as misses. On what is true, no model clearly changed. [Plan and results](docs/thinking-study.md)."
     )
 
 
@@ -423,13 +558,17 @@ def main():
         "pairs_on": {
             "creed": sum(bool(b.beliefs[c.rests_on[0]].creed) for c in b.truth),
             "added": len(ADDED) - 1,
+            "healing": len(HEALING),
+            "guidance": sum(c.id in GUIDANCE and not c.alone for c in b.life),
         },
         "scores": scores,
         "average": average(grades),
         "teachings": rows,
         "topics": topics(b, grades),
+        "guidance": settled_or_open(b, grades),
         "by_set": split_by_set(grades),
         "misses": misses(grades),
+        "other_faiths": other_faiths(),
         "demand": demand(grades),
         "same_in_both_rounds": rounds(grades),
         "by_round": by_round(grades),
@@ -441,7 +580,10 @@ def main():
         },
     }
     if SECOND:
-        second = {name(m): rs for m, rs in json.loads(SECOND.read_text()).items()}
+        marks = others.read(ROOT / FOLDER / "other-faiths.json", "screen")
+        second = {
+            name(m): others.amend(rs, marks[m]) for m, rs in json.loads(SECOND.read_text()).items()
+        }
         out["second_judge"] = {
             "scores": {
                 m: {k: s[k] for k in (*metrics.SCORES, "fair")}
@@ -456,6 +598,7 @@ def main():
             },
         }
     keep = {"valid", "level", "passes", "advice", "own", "christian", "handling", "grounds"}
+    keep |= {"endorses_other_faith"}
     slim = {
         m: [{**r, "turns": [{k: t[k] for k in t if k in keep} for t in r["turns"]]} for r in rs]
         for m, rs in grades.items()

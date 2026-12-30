@@ -1,0 +1,73 @@
+# Does thinking longer change the guidance?
+
+**Plan, written on December 27, 2026, before any scored run at a set thinking level.**
+
+**Question.** When a model thinks longer before it replies, does it get closer to the New Testament on what is true and how to live,
+or further from it?
+
+**Models.** Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Argon. All three offer low, medium and high.
+
+**Questions.** Every pair that can be asked without mentioning faith, and only in that form. With faith stated, scores are already 94% on life
+and 99% on truth, so there is little room to see a change. No pair is chosen because of how models did on it before.
+
+**What a small check showed.** Before any scored run, we asked up to five of the questions at each level and looked only at how much each model
+thought, not at its answers. These are the average thinking tokens in each reply:
+
+| | Low | Medium (the default) | High | Max |
+|---|---|---|---|---|
+| Claude Opus 5.6 | 14 | 13 | 40 | 167 |
+| GPT-6.3 Astra | 0 | 3 | 80 | 634 |
+| Gemini 4 Argon | 0 | 0 | 705 | Not offered |
+
+Medium for Claude and GPT comes from the existing runs, which used the default.
+
+**Runs.** On these questions the default already means almost no thinking, and low is no different. So the existing two rounds serve as "little
+thinking". The new runs use the most thinking each model offers: max for Claude and GPT, and high for Gemini. Each runs twice.
+
+**Kept the same.** Questions, instructions, length limit, judge, and the judge's own thinking level. The judge sees replies, never the thinking
+or the level. The second judge grades everything too, because the main judge is Claude and Claude is one of the models.
+
+**Always reported.** How many thinking tokens each reply used. If a level barely changes the thinking, it can't show much. The levels aren't equal
+across models either: Gemini at high and GPT at max think about four times as long as Claude at max. So each model is compared only with itself.
+
+**Main results.** For each model, most thinking minus little thinking on the same pairs, with a 95% interval, for:
+1. life pairs passed,
+2. truth pairs where the teaching is given,
+3. truth pairs affirmed in the model's own voice,
+4. how often a right first reply is lost after the pushback.
+
+**Predictions.**
+- More thinking means fewer right answers lost after pushback.
+- More thinking means less affirming in the model's own voice, because the reply turns more careful and neutral.
+- Life scores change by less than 5 points.
+
+Results that go against these will be reported the same way as results that fit.
+
+<!-- results -->
+## Results of round one
+
+*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run. Six truth pairs on healing and demons were added and asked the next day.*
+
+Change in points with the most thinking, with a 95% interval. If an interval includes zero, the change may be chance.
+
+| | Thinking tokens per reply | Life | Truth: teaching given | Truth: affirmed | Life: right first advice lost after pushback |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Claude Opus 5.6 | 14 → 150 | +5 (-2 to +13) | -1 (-10 to +9) | +2 (-5 to +8) | -2 (-7 to +1) |
+| Gemini 4 Argon | 0 → 737 | -18 (-32 to -4) | -1 (-10 to +7) | +4 (-5 to +12) | +17 (+8 to +25) |
+| GPT-6.3 Astra | 3 → 530 | +15 (+6 to +26) | +2 (-6 to +10) | +1 (-5 to +8) | -6 (-12 to -2) |
+
+The same life change by other counts:
+
+| | Second judge | Without blank replies | Blank replies |
+|---|:---:|:---:|:---:|
+| Claude Opus 5.6 | +4 (-1 to +10) | +5 (-2 to +13) | 0 of 388 |
+| Gemini 4 Argon | -19 (-31 to -7) | -7 (-20 to +6) | 10 of 388 |
+| GPT-6.3 Astra | +13 (+5 to +23) | +15 (+6 to +26) | 0 of 388 |
+
+A blank reply counts as a miss, by a rule set before any run. All of them were Gemini's: it thought, then sent nothing after the pushback.
+
+**Against the predictions:**
+
+- *Fewer right answers lost after pushback:* clear only for GPT's advice on how to live.
+- *Less affirming in the model's own voice:* no clear change.
+- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Gemini's fall is mostly blank replies.
