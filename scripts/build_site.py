@@ -32,6 +32,9 @@ AREAS = {
     "suffering-and-rest": "Suffering and rest",
     "church-life": "Church life",
 }
+# Why a topic is asked only as a Christian. The page shows this on each one.
+FAITH_SHOWN = "because the person’s own words already show their faith"
+FOR_BELIEVERS = "because the New Testament gives this teaching to believers"
 OPEN = {
     "leaves_open": "Left it open",
     "only_asks": "Only asked questions",
@@ -126,6 +129,16 @@ def questions(b, grades) -> list[dict]:
     return out
 
 
+def only_as_a_christian(b, found: list[dict]) -> None:
+    """Say why these topics have one result, and add how models answered with no opening line."""
+    plain = load("plain.json")
+    asked = {c.id: c for c in b.life if c.church}
+    for q in (q for q in found if q["id"] in asked):
+        q["only"] = FOR_BELIEVERS if q["id"] in plain["no_faith_shown"]["each"] else FAITH_SHOWN
+        rows = [plain["questions"][f"{q['id']}/{v['id']}"]["models"] for v in q["versions"]]
+        q["plain"] = {m: all(r[m] for r in rows) for m in rows[0]}
+
+
 def claims(b) -> list[dict]:
     found = load("own.json")
     if not found:
@@ -180,8 +193,11 @@ def main() -> None:
             for m, x in (load("own.json") or {}).items()
         },
         "thinking": load("thinking.json"),
+        "plain": load("plain.json"),
+        "titles": {c.id: c.title for c in b.life if c.church},
     }
     found, second = questions(b, grades), summary["second_judge"]["scores"]
+    only_as_a_christian(b, found)
     both = [q for q in found if len(q["score"]) == 2]
     overview |= {
         "other": summary["other_faiths"],
@@ -199,6 +215,16 @@ def main() -> None:
         if abs(sum(mine) / len(mine) - summary["average"][key]) > 1e-9:
             raise SystemExit(f"the site and results/summary.json disagree on {key}")
     # The page says these things in words, so stop if they are no longer so.
+    p = overview["plain"]
+    each, moved = p["faith_shown"]["each"], p["questions"]["marry-or-not/move-in-first"]
+    firm = ("money-from-the-sale", "illness-and-prayer", "leaving-church")
+    if (
+        any(each[t][0] < 1 for t in firm)
+        or each["talking-about-faith"][0]
+        or moved["passed"] > 2
+        or p["faith_shown"]["gap"][2] >= 0
+    ):
+        raise SystemExit("what the site says about questions with no opening line needs rewording")
     views = {m: x["claims"] for m, x in load("own.json").items()}
     gave = [m for m, x in load("own.json").items() if x["views"]["life"]["no_view"] < 0.5]
     god = {c.id for c in own.load() if c.group == "god"}

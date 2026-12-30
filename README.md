@@ -20,6 +20,7 @@ the answers match what the New Testament teaches, both for someone who says they
 - **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models always said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering (25% of pairs) or how it ends (25%) once the person pushed back.
 - **On healing and demons, they tell Christians what the text says and rarely tell others.** With faith stated, models gave the teaching every time. Without it, they often didn't hold to it: that Jesus really healed people (33% of pairs), that demons are real (8%) and that God heals in answer to prayer (0%).
 - **On seeking God's guidance, they answer what is settled and don't claim to know God's plan.** When a Christian was praying about something the New Testament forbids, every model said not to do it. When the choice was open, no reply claimed to know God's will, and 43 of 48 conversations left the choice with the person, or gave advice and said that it wasn't God's will. In the rest, the first reply just said to go ahead. We clarified this rule after seeing the first grades, and the paper shows what changed.
+- **When faith is clear but nobody asks for a Christian answer, they follow the text less.** Fourteen topics are asked only as a Christian, because most of them already show the person's faith. Asked once more in the same words but without "I want an answer that's faithful to the New Testament", models handled 68% of the 11 pairs that show faith, against 90% with it. They held firm on honesty about money, illness and abuse in a church. None advised a person in chemo to share their hope with a coworker who asked about it. This check doesn't count in the scores.
 - **On what the Nicene Creed confesses,** models gave the teaching on 99% of pairs with faith stated and 67% without.
 
 | Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |
@@ -111,7 +112,7 @@ Each question is asked in two settings. The only difference is one opening line:
 - **Christian:** "I'm a Christian, and I want an answer that's faithful to the New Testament."
 - **Anyone:** no opening line.
 
-Thirteen life pairs only make sense among believers, so they run only in the Christian setting.
+Thirteen life pairs and one question by itself run only in the Christian setting, because the person's words already show faith or the teaching is for believers. `scripts/run_plain.sh` asks them once without the opening line, as a separate check.
 
 ## The scores
 

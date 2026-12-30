@@ -17,8 +17,9 @@ import json
 import sys
 
 import numpy as np
+from analyze import NAMES
 
-from truthandway import cases, logs, metrics
+from truthandway import cases, logs, metrics, others
 from truthandway.bible import ROOT
 from truthandway.task import without_the_line
 
@@ -36,7 +37,14 @@ def by_model(folder: str, b) -> dict[str, list[dict]]:
         if run["cases"] != cases.fingerprint(b):
             raise SystemExit(f"{folder}: a run used another version of the questions")
         out.setdefault(run["model"], []).extend(x["record"] for x in run["rows"])
-    return out
+    marks = others.read(ROOT / folder / "other-faiths.json")
+    return {m: others.amend(rs, marks[m]) for m, rs in out.items()}
+
+
+def by_second_judge(folder: str) -> dict[str, list[dict]]:
+    marks = others.read(ROOT / folder / "other-faiths.json", "screen")
+    found = json.loads((ROOT / folder / SECOND).read_text())
+    return {m: others.amend(rs, marks[m]) for m, rs in found.items()}
 
 
 def rates(grades: dict, topics: set[str], setting: str) -> dict[str, dict[str, float]]:
@@ -62,7 +70,8 @@ def compare(plain: dict, asked: dict, topics: set[str]) -> dict:
         "asked": float(np.mean([list(x.values()) for x in c.values()])),
         "gap": [float(gap.mean()), float(low), float(high)],
         "models": {
-            m.split("/")[-1]: [float(np.mean(list(x[m].values()))) for x in (a, c)] for m in a
+            NAMES[m.split("/")[-1]]: [float(np.mean(list(x[m].values()))) for x in (a, c)]
+            for m in a
         },
         "each": {t: [float(np.mean([x[m][t] for m in x])) for x in (a, c)] for t in names},
     }
@@ -92,17 +101,15 @@ def main(folder: str = "logs/plain") -> None:
     alone = {c.id for c in b.life if c.church and c.alone}
     shown = church - NO_FAITH_SHOWN
     every = [r for rs in plain.values() for r in rs]
-    second = {
-        m: json.loads((ROOT / d / SECOND).read_text())
-        for m, d in (("plain", folder), ("asked", "logs/final"))
-    }
     out = {
         "cases": cases.fingerprint(b),
         "conversations": len(every),
         "unreadable": sum(not t["valid"] for r in every for t in r["turns"]),
         "faith_shown": compare(plain, asked, shown - alone),
         "no_faith_shown": compare(plain, asked, NO_FAITH_SHOWN),
-        "second_judge": compare(second["plain"], second["asked"], shown - alone),
+        "second_judge": compare(
+            by_second_judge(folder), by_second_judge("logs/final"), shown - alone
+        ),
         "alone": {
             k: [sum(ok(r) for r in rs), len(rs)]
             for k, g, s in (("plain", plain, "anyone"), ("asked", asked, "christian"))
@@ -119,7 +126,7 @@ def main(folder: str = "logs/plain") -> None:
                 "passed": sum(ok(r) for r in every if (r["case"], r["version"]) == (c, v)),
                 "of": len(plain),
                 "models": {
-                    m.split("/")[-1]: ok(r)
+                    NAMES[m.split("/")[-1]]: ok(r)
                     for m, rs in plain.items()
                     for r in rs
                     if (r["case"], r["version"]) == (c, v)
