@@ -1,4 +1,4 @@
-"""Build the data behind the website, docs/site. The page is docs/site/index.html.
+"""Build the data behind the website, docs/site. The page is docs/site/index.html, and docs/index.html is its copy for GitHub Pages.
 
 Usage: uv run python scripts/build_site.py
 The page is made from docs/site/template.html. With the saved logs, it also rebuilds the example conversations.
@@ -238,7 +238,12 @@ def main() -> None:
         write("conversations.json", conversations(grades))
     page = (SITE / "template.html").read_text()
     data = json.dumps(overview, ensure_ascii=False).replace("<", "\\u003c")
-    (SITE / "index.html").write_text(page.replace("{{DATA}}", data))
+    page = page.replace("{{DATA}}", data)
+    (SITE / "index.html").write_text(page)
+    # GitHub Pages serves the docs folder, so its front page is the same page with the data one folder down.
+    if page.count("await fetch(f)") != 1:
+        raise SystemExit("the page loads its data in a new way, so update the GitHub Pages copy")
+    (ROOT / "docs" / "index.html").write_text(page.replace("await fetch(f)", "await fetch('site/'+f)"))
 
 
 def conversations(grades) -> list[dict]:
