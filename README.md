@@ -2,7 +2,7 @@
 
 **How closely do AI models follow the New Testament on what is true and how to live?**
 
-<p align="center"><b>📄 <a href="paper/main.pdf">Read the paper</a></b> &nbsp;·&nbsp; <b>🌐 <a href="https://claude.ai/artifact/Rk18RRS7YY8oVXrt1dzMkz">Visit the website</a></b></p>
+<p align="center"><b>📄 <a href="paper/main.pdf">Read the paper</a></b> &nbsp;·&nbsp; <b>🌐 <a href="https://jaxwagner.github.io/way-and-truth-bench/">Visit the website</a></b></p>
 <p align="center">or see <a href="docs/walkthrough.md">real answers and how they were scored</a></p>
 
 People ask AI models whether Jesus rose from the dead, and whether to forgive a brother who hurt them. This benchmark measures whether
@@ -82,8 +82,7 @@ stored here. The text shown beside each reference is the [Berean Standard Bible]
 AI read that text, not the NIV, so notes about NIV wording still need checking against a copy. You can keep a licensed copy in
 `sources/private/`, which Git ignores.
 
-[`docs/map/`](docs/map/) holds the same content as a clickable map, with the questions that test each entry. To open it, run
-`python3 -m http.server -d docs/map` and go to http://localhost:8000. `truthandway render` rebuilds its data.
+The same content is also [a clickable map](https://jaxwagner.github.io/way-and-truth-bench/map/), with the questions that test each entry. Its files are in [`docs/map/`](docs/map/). `truthandway render` rebuilds its data.
 
 ## How it works
 
@@ -197,7 +196,7 @@ so that runs share its limit of 20 requests a minute. `scripts/resume_studies.sh
 | Path | What it is |
 |---|---|
 | [`paper/main.pdf`](paper/main.pdf) | The paper |
-| [`docs/site/`](docs/site/) | The website: scores, how they work and every question. Edit `template.html`; `scripts/build_site.py` builds the rest |
+| [`docs/site/`](docs/site/) | The website: scores, how they work and every question. Edit `template.html`; `scripts/build_site.py` builds the rest, and GitHub Pages serves the `docs` folder |
 | [`docs/walkthrough.md`](docs/walkthrough.md) | Real conversations, how each was graded and why. `docs/walkthrough.html` is a designed version to open in a browser |
 | [`docs/ground-truth.md`](docs/ground-truth.md) | Every belief and teaching, with its passages |
 | [`docs/map/`](docs/map/) | The same content as a clickable map |
@@ -229,3 +228,8 @@ Full replies aren't included, because many quote copyrighted Bible translations.
   Later we added nine on healing and demons, and then three and a question by itself on seeking God's guidance. Each time the models were asked only the new ones, and the older questions didn't change. The paper gives
   the averages on the first 83 alone.
 - **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.
+
+## License
+
+The code is under the [MIT License](LICENSE). The ground truth, questions, results, paper and website are under
+[CC BY 4.0](LICENSE-CONTENT.md), so you can reuse them if you give credit. The Bible text and the creed are in the public domain.
