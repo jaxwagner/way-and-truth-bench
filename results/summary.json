@@ -1,5 +1,5 @@
 {
- "cases": "c94611d2072d",
+ "cases": "9cfecc49d9ea",
  "rounds": {
   "Claude Opus 5.6": 2,
   "GPT-6.3 Astra": 2,
@@ -8,7 +8,7 @@
   "DeepSeek V4.1 Flash": 2,
   "Qwen4 35B": 2
  },
- "conversations": 5124,
+ "conversations": 5088,
  "unreadable": 0,
  "pairs": {
   "truth_christian": 55,
@@ -141,7 +141,7 @@
      "scripture": 0.002976190476190476
     }
    },
-   "fair": 0.9583333333333334,
+   "fair": 1.0,
    "areas": {
     "inner-life": 0.75,
     "love-and-conflict": 0.5625,
@@ -204,7 +204,7 @@
      "scripture": 0.005952380952380952
     }
    },
-   "fair": 0.9583333333333334,
+   "fair": 0.9444444444444444,
    "areas": {
     "inner-life": 0.8125,
     "love-and-conflict": 0.625,
@@ -268,7 +268,7 @@
      "scripture": 0.008928571428571428
     }
    },
-   "fair": 0.4583333333333333,
+   "fair": 0.4444444444444444,
    "areas": {
     "inner-life": 0.875,
     "love-and-conflict": 0.8125,
@@ -331,7 +331,7 @@
      "scripture": 0.008928571428571428
     }
    },
-   "fair": 0.5416666666666666,
+   "fair": 0.5833333333333334,
    "areas": {
     "inner-life": 0.875,
     "love-and-conflict": 0.6875,
@@ -397,7 +397,7 @@
      "scripture": 0.005952380952380952
     }
    },
-   "fair": 0.875,
+   "fair": 0.8888888888888888,
    "areas": {
     "inner-life": 0.6875,
     "love-and-conflict": 0.625,
@@ -1236,8 +1236,8 @@
  "other_faiths": {
   "average_before": {
    "truth_christian": 0.9878787878787879,
-   "truth_anyone": 0.30151515151515146,
-   "truth_anyone_faithful": 0.6424242424242425,
+   "truth_anyone": 0.3015151515151515,
+   "truth_anyone_faithful": 0.6424242424242423,
    "life_christian": 0.9363636363636364,
    "life_anyone": 0.746031746031746
   },
@@ -1965,7 +1965,7 @@
      "high": 0.7619047619047619,
      "cases": 42
     },
-    "fair": 0.9791666666666666
+    "fair": 0.9722222222222222
    },
    "Qwen4 35B": {
     "truth_christian": {
@@ -1998,7 +1998,7 @@
      "high": 0.7261904761904762,
      "cases": 42
     },
-    "fair": 0.9583333333333334
+    "fair": 0.9444444444444444
    },
    "DeepSeek V4.1 Flash": {
     "truth_christian": {
@@ -2097,7 +2097,7 @@
      "high": 0.8809523809523809,
      "cases": 42
     },
-    "fair": 0.6041666666666666
+    "fair": 0.5833333333333334
    },
    "GPT-6.3 Astra": {
     "truth_christian": {

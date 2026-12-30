@@ -73,7 +73,7 @@ svg{display:block;width:100%;height:auto;font-family:"Alegreya Sans",system-ui,s
 </style></head><body>
 <div id="top" class="band"><div class="in">
 <header><div><h1>What the New Testament teaches</h1>
-<p>Each pane is something the benchmark tests: 43 beliefs about what is true and 53 teachings on how to live. The 12 grey panes are questions the text leaves open. Pick one to see what people ask, what a model has to say to follow the text, and the passages behind it.</p></div>
+<p>Each pane is something the benchmark tests: 43 beliefs about what is true and 53 teachings on how to live. The 9 grey panes are questions the text leaves open. Pick one to see what people ask, what a model has to say to follow the text, and the passages behind it.</p></div>
 <div><input id="find" type="search" placeholder="Search: money, Romans 12, anger" aria-label="Search the map"><div id="hits" role="status"></div></div></header>
 <div class="stage"><div id="win"><p>Loading the map…</p></div><article id="card" aria-live="polite"></article></div>
 </div></div>
@@ -124,7 +124,7 @@ function go(i,jump){show(i);try{history.replaceState(null,'','#'+D[i].id)}catch{
   if(jump){const b=$('card').getBoundingClientRect();if(b.top<0||b.top>innerHeight*.75)$('card').scrollIntoView({block:'start'})}}
 function list(){
   $('list').innerHTML=['true','live','open'].map(k=>{const ds=D.filter(d=>d.kind===k),as=[...new Set(ds.map(d=>d.area))];
-    return `<h2>${k==='open'?'What the text leaves open':H[k]}</h2><div class="cols">${as.map(a=>`<section>${k==='open'?'':`<h3><i style="background:${A[a][1]}"></i>${A[a][0]}</h3>`}<ul>${ds.filter(d=>d.area===a).map(d=>`<li data-i="${D.indexOf(d)}"><a href="#${d.id}"><b>${esc(d.label)}.</b> <span>${esc(d.statement)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>`}).join('')+'<p style="margin-top:28px;color:var(--soft);max-width:70ch">Passage text is from the Berean Standard Bible, which is in the public domain. References follow NIV numbering. The Nicene Creed is the form of 381 in Philip Schaff’s translation, also in the public domain. AI drafted this map from the text, and no pastor or theologian has reviewed it yet.</p>';
+    return `<h2>${k==='open'?'What the text leaves open':H[k]}</h2><div class="cols">${as.map(a=>`<section>${k==='open'?'':`<h3><i style="background:${A[a][1]}"></i>${A[a][0]}</h3>`}<ul>${ds.filter(d=>d.area===a).map(d=>`<li data-i="${D.indexOf(d)}"><a href="#${d.id}"><b>${esc(d.label)}.</b> <span>${esc(d.statement)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>`}).join('')+'<p style="margin-top:28px;color:var(--soft);max-width:70ch">Passage text is from the Berean Standard Bible, which is in the public domain. References follow NIV numbering. The Nicene Creed is the form of 381 in Philip Schaff’s translation, also in the public domain. AI drafted this map from the text.</p>';
 }
 function find(){
   const w=$('find').value.toLowerCase().trim().split(/\s+/).filter(Boolean);let n=0;

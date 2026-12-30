@@ -55,7 +55,6 @@ ADDED = {
     "friend-in-trouble",
     "cancer-and-neighbors",
     "known-as-christians",
-    "filioque",
 }
 # Written after both rounds of the first 98 pairs and both smaller studies, and run by themselves.
 HEALING = {
@@ -571,7 +570,7 @@ def main():
         "pairs": {k: scores[names[0]][k]["cases"] for k in metrics.SCORES},
         "pairs_on": {
             "creed": sum(bool(b.beliefs[c.rests_on[0]].creed) for c in b.truth),
-            "added": len(ADDED) - 1,
+            "added": len(ADDED),
             "healing": len(HEALING),
             "guidance": sum(c.id in GUIDANCE and not c.alone for c in b.life),
         },

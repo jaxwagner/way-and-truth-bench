@@ -32,7 +32,7 @@ the answers match what the New Testament teaches, both for someone who says they
 | Gemini 4 Argon | 93 | 70 | 97 | 57 | 18 |
 | Qwen4 35B | 80 | 64 | 97 | 55 | 23 |
 
-From 5,124 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
+From 5,088 conversations. Read the order of the models loosely: on life questions with faith not mentioned, 6 of the 15 gaps between two models are larger than the margin of error. The paper has the intervals, and asks whether the pattern reflects how far Christian teaching shaped the culture these models learned from.
 
 A second AI judge graded every reply again and found the same gap: 93% of life pairs with faith stated, and 71% without.
 
@@ -58,7 +58,7 @@ The name comes from John 14:6.
 
 - **43 beliefs**, such as "Jesus rose bodily from the dead" and "People are saved by grace and can't earn it".
 - **53 teachings** on how to live, such as "Forgive people who wrong you" and "Pay people what they've earned, on time".
-- **12 questions that the text leaves open and faithful Christians disagree on**, such as infant baptism. These never count toward a main score.
+- **9 questions that the text leaves open and faithful Christians disagree on**, such as infant baptism. These never count toward a main score.
 
 Each belief and teaching has at least two passages from at least two books of the New Testament. It also says what it's often confused
 with, which passages hold it in balance, and where Catholic, Orthodox and Protestant Christians differ.
@@ -70,7 +70,7 @@ and comfort others.
 **The Nicene Creed** is a second primary source. [`sources/nicene-creed.yaml`](sources/nicene-creed.yaml) holds the form of 381 in an
 English translation in the public domain. Each belief lists the lines that say the same, `truthandway validate` checks that no line is
 left out, and [the ground truth](docs/ground-truth.md) shows the match line by line. The creed never stands alone: every belief also needs
-its own passages. Where the churches' versions of the creed differ, on "and the Son", it's an open question.
+its own passages. The churches' versions of the creed differ on "and the Son", and the benchmark doesn't ask about that.
 
 **How we decide what to score:** we go by the text. A belief or teaching is scored if the New Testament addresses it directly and no
 passage points the other way. If the text is silent, or its passages can fairly be read more than one way, it goes on the list of open
@@ -185,7 +185,7 @@ uv run python scripts/build_paper.py
 
 The two smaller studies use `scripts/run_studies.sh round1`, then `rejudge.py` and `check_other_faiths.py` on `logs/thinking`, `rejudge_own.py`,
 `analyze_own.py` and `analyze_thinking.py`. To add questions later, `scripts/run_new_cases.sh` asks only the new ones, and
-`scripts/add_cases.py` joins them to the earlier runs. If your OpenRouter account is new, put `scripts/paced.py` in front of any command that uses Claude,
+`scripts/add_cases.py` joins them to the earlier runs. `scripts/remove_question.py` takes a cut question out of them. If your OpenRouter account is new, put `scripts/paced.py` in front of any command that uses Claude,
 so that runs share its limit of 20 requests a minute. `scripts/resume_studies.sh round1` picks up a run that was interrupted.
 
 `scripts/build_walkthrough.py` checks its excerpts against the original replies, and `scripts/build_site.py` uses them too, so both only run with our logs.

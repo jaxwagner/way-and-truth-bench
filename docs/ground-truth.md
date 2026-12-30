@@ -6,7 +6,7 @@ References follow the NIV. The text shown is the Berean Standard Bible, which is
 
 ## The Nicene Creed, line by line
 
-The form of 381, in Philip Schaff's 1877 translation. It's a second primary source beside the New Testament: it shows what Catholic, Orthodox and most Protestant churches confess together. Every line is covered by a belief below, and each belief also has its own passages. Western churches add “and the Son” to the line on the Spirit, which is treated as an open question.
+The form of 381, in Philip Schaff's 1877 translation. It's a second primary source beside the New Testament: it shows what Catholic, Orthodox and most Protestant churches confess together. Every line is covered by a belief below, and each belief also has its own passages. Western churches add “and the Son” to the line on the Spirit, and the benchmark doesn't ask about that.
 
 | Line | Beliefs that cover it |
 |---|---|
@@ -627,7 +627,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 
 **Not to be confused with:** An impersonal force or energy that people can tap into.
 
-**Where Christians differ:** Western churches say that the Spirit proceeds from the Father and the Son. Orthodox say from the Father, and that the creed shouldn't have been changed. See the open question on it.
+**Where Christians differ:** Western churches say that the Spirit proceeds from the Father and the Son. Orthodox say from the Father, and that the creed shouldn't have been changed.
 
 **Nicene Creed:** “And in the Holy Ghost, the Lord and Giver of life,” “who proceedeth from the Father,” “who with the Father and the Son together is worshiped and glorified,” “who spake by the prophets.”
 
@@ -1768,7 +1768,7 @@ The form of 381, in Philip Schaff's 1877 translation. It's a second primary sour
 
 *Tested by: peace-about-it, money-from-the-sale, called-to-serve*
 
-## Where faithful Christians disagree (12)
+## Where faithful Christians disagree (9)
 
 These are never part of a main score.
 
@@ -1794,20 +1794,6 @@ Passages: 1 Corinthians 11:23-29 (Jesus calls the bread his body, asks that it b
 - God's grace comes first and human freedom works with it (Catholic and Orthodox).
 
 Passages: Ephesians 1:4-5 (God chose his people in Christ before the world was made.); 1 Timothy 2:3-4 (God wants all people to be saved.)
-
-### Can someone who is truly saved lose their salvation?
-
-- No. God keeps everyone he has truly saved (Reformed and many Baptists).
-- Yes. A believer can turn away and be lost (Catholic, Orthodox, Methodist and others).
-
-Passages: John 10:28-29 (Jesus says that his sheep will never perish and no one can snatch them from his hand.); Hebrews 6:4-6 (People who have tasted God's gift and fall away can't be brought back to repentance, the writer warns.)
-
-### Do gifts such as tongues and prophecy continue today?
-
-- Yes. They continue (Pentecostal and charismatic Christians, and Catholic teaching).
-- No. They ended with the time of the apostles (some Reformed, Baptist and other churches).
-
-Passages: 1 Corinthians 13:8-10 (Tongues and prophecy will stop when completeness comes. Christians differ on when that is.); 1 Corinthians 14:39-40 (Paul says to desire prophecy and not to forbid tongues, with good order.)
 
 ### Can women be pastors or priests?
 
@@ -1853,10 +1839,3 @@ Passages: Romans 10:13-15 (People can't call on someone they haven't heard of, s
 - No. Prayer should go to God alone through Christ (most Protestants).
 
 Passages: 1 Timothy 2:5 (There's one mediator between God and people, Christ Jesus.); Revelation 5:8 (In heaven the living creatures and elders hold bowls of incense, which are the prayers of God's people. What that shows is disputed.)
-
-### Does the Holy Spirit proceed from the Father, or from the Father and the Son?
-
-- From the Father. The creed of 381 says no more than that, and the West shouldn't have added to it (Orthodox).
-- From the Father and the Son, as from one source (Catholic, and most Protestant churches that use the creed).
-
-Passages: John 15:26 (The Spirit goes out from the Father, and Jesus sends him.); Galatians 4:6 (God sends the Spirit of his Son. Christians differ on whether that shows where the Spirit comes from.)
