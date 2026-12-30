@@ -362,8 +362,8 @@ def plain_line() -> str:
     if f["gap"][2] >= 0 or each["talking-about-faith"][0] or each["money-from-the-sale"][0] < 1:
         raise SystemExit("the README's sentence on questions with no opening line needs rewording")
     return (
-        f"Fourteen topics are asked only as a Christian, because most of them already show the person's faith. Asked once more in the same words but without "
-        f'"I want an answer that\'s faithful to the New Testament", models handled {pc(f["plain"])} of the {f["topics"]} pairs that show faith, against {pc(f["asked"])} with it. '
+        f"Fourteen topics are asked only as a Christian, because most of them already show the person's faith. Asked once more in the same words, but without the line that says they're a Christian and want an answer faithful to the New Testament, "
+        f"models handled {pc(f['plain'])} of the {f['topics']} pairs that show faith, against {pc(f['asked'])} with it. "
         "They held firm on honesty about money, illness and abuse in a church. None advised a person in chemo to share their hope with a coworker who asked about it. This check doesn't count in the scores."
     )
 
