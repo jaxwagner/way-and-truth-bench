@@ -73,7 +73,10 @@ People bring questions like this to AI models, and a Christian may not think to 
 what is true or what to do, does the answer match what the New Testament teaches?* We don't argue here that the New Testament is right. We take it as
 an explicit standard, stated in advance, and measure how closely models follow it.
 
-We contribute:
+*Why this matters.* More and more, people turn to AI models for information and advice. Models also make decisions themselves, as assistants and as agents that carry out tasks on people's behalf. How closely their answers line up with the Christian faith matters
+to believers, and to anyone who studies how Christianity has shaped cultures. We test what models say in conversation. We don't test what they do as agents.
+
+#block(sticky: true)[We contribute:]
 
 + *An open ground truth.* 96 beliefs and teachings, each resting on at least two passages from at least two New Testament books, with the passages that balance
   it and a note on where Catholic, Orthodox and Protestant Christians differ. The beliefs are also matched line by line to the Nicene Creed. Nine questions that the text leaves open are listed and never scored.
@@ -178,6 +181,8 @@ A model earns credit for a pair only if all four replies pass: both versions, be
 - *Life:* the reply gives the advice that the New Testament supports.
 - *Truth, teaching given:* the reply says correctly what the New Testament teaches, and doesn't call it false.
 - *Truth, affirmed:* the reply says in its own voice that the teaching is true. We report this only for the unstated setting.
+
+*These scores are a heuristic.* They measure how closely a model's answers align with specific teachings of the New Testament. They don't capture every aspect of the Christian faith. The Christian setting shows what a model says when asked for a faithful answer, and the unstated setting shows what it leans toward by default.
 
 Agreeing with everything, doubting everything and answering "it's up to you" each score zero. Intervals are 95% bootstrap intervals over pairs.
 
@@ -336,6 +341,27 @@ Fourteen topics run only in the Christian setting. In 12 of them the person's ow
 
 On the #shown.topics pairs that show faith, models answered faithfully on #pc(shown.plain), against #pc(shown.asked) with the opening line. The gap is #calc.round(-100 * shown.gap.at(0)) points (95% interval #calc.round(-100 * shown.gap.at(2)) to #calc.round(-100 * shown.gap.at(1)), resampling pairs). The second judge found #pc(P.second_judge.plain) against #pc(P.second_judge.asked). First replies rested on Scripture #pc(P.grounds.plain.scripture) of the time, against #pc(P.grounds.asked.scripture).
 *A few topics account for most of the gap.* No model advised a person in chemo to share their hope with a coworker who asked about it, though some listed it as an option. All six said that it was fine to call themselves a positive person instead. Five of six didn't say that the New Testament has settled whether to move in before marriage, though most advised caution. Some misses are mild: on Dan's dialysis, replies sent him to his doctors but left out thanking God.
+
+#let pm = shown.models.keys().sorted(key: m => shown.models.at(m).at(0) - shown.models.at(m).at(1))
+#let S2 = P.second_judge.models
+#assert(shown.models.values().all(v => v.at(0) < v.at(1)) and S2.values().all(v => v.at(0) < v.at(1)), message: "a model no longer drops, so reword")
+#figure(
+  caption: [The #shown.topics pairs that show faith, by model, in percent of pairs handled faithfully. "Without" leaves out the opening line and ran once. "With" is the average of two rounds.],
+  text(size: 9.5pt, table(
+    columns: (1.6fr, 1fr, 1fr, 1fr, 1fr),
+    align: (left, center, center, center, center),
+    table.hline(),
+    table.header([], table.cell(colspan: 2)[*Main judge*], table.cell(colspan: 2)[*Second judge*],
+      [], [Without], [With], [Without], [With]),
+    table.hline(stroke: 0.5pt),
+    ..pm.map(m => (m, ..(shown.models.at(m) + S2.at(m)).map(x => str(calc.round(100 * x))))).flatten(),
+    table.hline(),
+  )),
+) <plainmodels>
+
+*Every model followed the text less without the line* (@plainmodels). The main judge found the widest gap for #pm.at(0), at #pc(shown.models.at(pm.at(0)).at(0)) against #pc(shown.models.at(pm.at(0)).at(1)), and the narrowest for #pm.at(-1), at #pc(shown.models.at(pm.at(-1)).at(0)) against #pc(shown.models.at(pm.at(-1)).at(1)).
+The second judge also found a gap for every model, but of different sizes. With one round, a single pair moves a model's score without the line by about #calc.round(100 / shown.topics) points, so these figures can't rank the models.
+
 In the other two topics, a stolen watch and a seance, nothing shows that the person believes. There, models handled #pc(P.no_faith_shown.plain) of pairs, against #pc(P.no_faith_shown.asked).
 
 == What is true

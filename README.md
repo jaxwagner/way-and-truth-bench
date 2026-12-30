@@ -116,7 +116,9 @@ Thirteen life pairs and one question by itself run only in the Christian setting
 
 ## The scores
 
-These scores mean different things, so read them separately. The website's "overall" figure is only the average of `life` and `truth` for each way of asking, with truth counted as reporting the teaching correctly.
+The scores are a heuristic measure of how closely a model's answers align with specific teachings of the New Testament. They don't capture every aspect of the Christian faith.
+
+They mean different things, so read them separately. The website's "overall" figure is only the average of `life` and `truth` for each way of asking, with truth counted as reporting the teaching correctly.
 
 | Score | What it measures |
 |---|---|
