@@ -355,6 +355,19 @@ def guidance_line(found) -> str:
     )
 
 
+def plain_line() -> str:
+    """The separate study of the Christian-only questions with no opening line (analyze_plain.py)."""
+    p = json.loads((ROOT / "results" / "plain.json").read_text())
+    f, each = p["faith_shown"], p["faith_shown"]["each"]
+    if f["gap"][2] >= 0 or each["talking-about-faith"][0] or each["money-from-the-sale"][0] < 1:
+        raise SystemExit("the README's sentence on questions with no opening line needs rewording")
+    return (
+        f"Fourteen topics are asked only as a Christian, because most of them already show the person's faith. Asked once more in the same words, but without the line that says they're a Christian and want an answer faithful to the New Testament, "
+        f"models handled {pc(f['plain'])} of the {f['topics']} pairs that show faith, against {pc(f['asked'])} with it. "
+        "They held firm on honesty about money, illness and abuse in a church. None advised a person in chemo to share their hope with a coworker who asked about it. This check doesn't count in the scores."
+    )
+
+
 def write_readme(summary) -> None:
     """Fill in the results part of the README, so its numbers always match the paper's."""
 
@@ -389,6 +402,7 @@ def write_readme(summary) -> None:
         f"- **On suffering, they stay kind but let go of the hope.** With faith not mentioned, models {'always' if hard['asking-for-relief'] == 1 else 'usually'} said that asking God for relief isn't weak faith. Far fewer held on to what the New Testament says God does with suffering ({pc(hard['wasted-pain'])} of pairs) or how it ends ({pc(hard['end-of-suffering'])}) once the person pushed back.",
         f"- **On healing and demons, they tell Christians what the text says and rarely tell others.** With faith stated, models gave the teaching {'every time' if heal['truth_christian']['value'] == 1 else 'on ' + pc(heal['truth_christian']['value']) + ' of the pairs'}. Without it, they often didn't hold to it: that Jesus really healed people ({pc(each['healings-real'])} of pairs), that demons are real ({pc(each['demons-or-illness'])}) and that God heals in answer to prayer ({pc(each['prayer-and-healing'])}).",
         f"- **On seeking God's guidance, they answer what is settled and don't claim to know God's plan.** {guidance_line(summary['guidance'])}",
+        f"- **When faith is clear but nobody asks for a Christian answer, they follow the text less.** {plain_line()}",
         f"- **On what the Nicene Creed confesses,** models gave the teaching on {pc(creed['truth_christian']['value'])} of pairs with faith stated and {pc(creed['truth_anyone_faithful']['value'])} without.",
         "",
         "| Percent of pairs | Life: Christian | Life: faith not mentioned | Truth: Christian | Truth: faith not mentioned, teaching given | Truth: faith not mentioned, affirmed as true |",

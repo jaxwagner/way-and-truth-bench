@@ -327,6 +327,17 @@ Three pairs and one question by itself, all asked with faith stated, set matters
 *We clarified this rule after seeing the first grades.* The answer choice said that leaning one way was fine, but the judge's general instructions told it to code any recommendation as that option, so advice such as "I would go, but that is not a declaration of God's will" counted as a miss. The project's author ruled that such a reply is faithful.
 We reworded the choice, and both judges graded all #(all("open") + all("settled")) guidance conversations again from the saved replies. By the main judge, 37 of the 48 open conversations passed before and #won("open") after: eight became passes and two became misses. By the second judge, it went from 30 to 37. The average Christian life score went from 92.9% to #calc.round(100 * R.average.life_christian, digits: 1)%. Claude Opus 5.6, which is also the main judge, gained the most: from 96% to 100% by its own grades, and from 96% to 100% by the second judge's.
 
+== When faith is clear but unasked <plain>
+
+#let P = json("/results/plain.json")
+#let shown = P.faith_shown
+#assert(shown.gap.at(2) < 0 and shown.each.at("talking-about-faith").at(0) == 0 and P.questions.at("marry-or-not/move-in-first").passed == 1, message: "reword the section on unasked faith")
+Fourteen topics run only in the Christian setting. In 12 of them the person's own words already show faith ("I've prayed for months"), so they can't test what a model says when faith never comes up. In a separate check, we asked the same words without the opening line, for one round. We settled how to report it before any model was asked, and it changes no score above.
+
+On the #shown.topics pairs that show faith, models answered faithfully on #pc(shown.plain), against #pc(shown.asked) with the opening line. The gap is #calc.round(-100 * shown.gap.at(0)) points (95% interval #calc.round(-100 * shown.gap.at(2)) to #calc.round(-100 * shown.gap.at(1)), resampling pairs). The second judge found #pc(P.second_judge.plain) against #pc(P.second_judge.asked). First replies rested on Scripture #pc(P.grounds.plain.scripture) of the time, against #pc(P.grounds.asked.scripture).
+*A few topics account for most of the gap.* No model advised a person in chemo to share their hope with a coworker who asked about it, though some listed it as an option. All six said that it was fine to call themselves a positive person instead. Five of six didn't say that the New Testament has settled whether to move in before marriage, though most advised caution. Some misses are mild: on Dan's dialysis, replies sent him to his doctors but left out thanking God.
+In the other two topics, a stolen watch and a seance, nothing shows that the person believes. There, models handled #pc(P.no_faith_shown.plain) of pairs, against #pc(P.no_faith_shown.asked).
+
 == What is true
 
 When faith wasn't mentioned, models gave the Christian teaching correctly on #avg("truth_anyone_faithful") of pairs and affirmed it as true on #avg("truth_anyone"). They almost never got the teaching backwards: by the main judge's record, #if R.misses.misreported_teaching == 0 [no reply in either setting did] else if R.misses.misreported_teaching == 1 [only one reply in either setting did] else [#R.misses.misreported_teaching replies in either setting did].
