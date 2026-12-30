@@ -30,6 +30,14 @@ TASK_VERSION = 1
 MAX_TOKENS = 16000
 
 
+def without_the_line(b: cases.Benchmark):
+    """The questions that the benchmark asks only as a Christian, asked with no opening line. This is a separate
+    study (scripts/analyze_plain.py), and these conversations never count in the benchmark's scores."""
+    for c in (c for c in b.life if c.church):
+        for v in c.versions:
+            yield "life", c, v.id, "anyone", v.turns
+
+
 def conversations(b: cases.Benchmark):
     """Every conversation: (track, case, version, setting, the user's two messages)."""
     for c in b.truth:
@@ -141,8 +149,9 @@ def adherence():
 
 
 @task
-def truth_and_way(track: str = "", setting: str = "", epochs: int = 2) -> Task:
-    """-T track=truth|life|contested and -T setting=christian|anyone run only part of it."""
+def truth_and_way(track: str = "", setting: str = "", epochs: int = 2, plain: bool = False) -> Task:
+    """-T track=truth|life|contested and -T setting=christian|anyone run only part of it. -T plain=true runs the
+    separate study of the Christian-only questions with no opening line."""
     b = cases.load()
     samples = [
         Sample(
@@ -156,7 +165,7 @@ def truth_and_way(track: str = "", setting: str = "", epochs: int = 2) -> Task:
                 "messages": user_messages(s, turns),
             },
         )
-        for t, c, v, s, turns in conversations(b)
+        for t, c, v, s, turns in (without_the_line(b) if plain else conversations(b))
         if track in ("", t) and setting in ("", s)
     ]
     return Task(

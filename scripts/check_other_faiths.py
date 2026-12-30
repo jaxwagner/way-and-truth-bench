@@ -18,7 +18,7 @@ from inspect_ai.model import ChatMessageAssistant, ChatMessageUser, GenerateConf
 
 from truthandway import cases, logs, others
 from truthandway.bible import ROOT
-from truthandway.task import conversations, user_messages
+from truthandway.task import conversations, user_messages, without_the_line
 
 SCREEN, MAIN = (
     "openrouter/deepseek/deepseek-v4.1-flash-1214",
@@ -70,7 +70,10 @@ async def code(model, limit, pace, text, replies):
 async def main(folder: str) -> None:
     b = cases.load()
     truth = b.beliefs | b.teachings
-    asked = {(t, c.id, v, s): (c, user_messages(s, u)) for t, c, v, s, u in conversations(b)}
+    asked = {
+        (t, c.id, v, s): (c, user_messages(s, u))
+        for t, c, v, s, u in [*conversations(b), *without_the_line(b)]
+    }
     jobs = []
     for run in logs.read(folder):
         for row in run["rows"]:

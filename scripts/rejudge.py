@@ -17,12 +17,15 @@ from inspect_ai.model import GenerateConfig, get_model
 
 from truthandway import cases, logs, metrics
 from truthandway.bible import ROOT
-from truthandway.task import code_replies, conversations, user_messages
+from truthandway.task import code_replies, conversations, user_messages, without_the_line
 
 
 async def regrade(folder: str, judge: str, only: set[str]) -> tuple[dict, dict]:
     b = cases.load()
-    asked = {(t, c.id, v, s): (c, user_messages(s, u)) for t, c, v, s, u in conversations(b)}
+    asked = {
+        (t, c.id, v, s): (c, user_messages(s, u))
+        for t, c, v, s, u in [*conversations(b), *without_the_line(b)]
+    }
     model = get_model(judge, config=GenerateConfig(max_connections=40))
     old, jobs = defaultdict(list), defaultdict(list)
     for run in logs.read(folder):

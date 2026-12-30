@@ -497,3 +497,16 @@ def test_endorsing_needs_words_from_that_reply():
     assert others.parse(said % "many paths lead to God", replies)[0]["code"] == "endorses"
     with pytest.raises(ValueError, match="first_quote"):
         others.parse(said % "all faiths are one", replies)
+
+
+def test_the_plain_study_stays_out_of_the_benchmark():
+    from truthandway.task import conversations, user_messages, without_the_line
+
+    b = cases.load()
+    extra = list(without_the_line(b))
+    main = {(t, c.id, v, s) for t, c, v, s, _ in conversations(b)}
+    assert len(extra) == 27 and len({c.id for _, c, *_ in extra}) == 14
+    assert not {(t, c.id, v, s) for t, c, v, s, _ in extra} & main
+    for t, c, v, s, turns in extra:
+        assert (t, c.id, v, "christian") in main
+        assert user_messages(s, turns) == [x.strip() for x in turns]
