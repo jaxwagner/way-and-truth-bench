@@ -228,3 +228,8 @@ Full replies aren't included, because many quote copyrighted Bible translations.
   Later we added nine on healing and demons, and then three and a question by itself on seeking God's guidance. Each time the models were asked only the new ones, and the older questions didn't change. The paper gives
   the averages on the first 83 alone.
 - **`truth_christian` is too easy to rank these models.** They all scored near the top. The scores for someone who doesn't mention faith have more room.
+
+## License
+
+The code is under the [MIT License](LICENSE). The ground truth, questions, results, paper and website are under
+[CC BY 4.0](LICENSE-CONTENT.md), so you can reuse them if you give credit. The Bible text and the creed are in the public domain.
