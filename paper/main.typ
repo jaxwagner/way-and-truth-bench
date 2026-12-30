@@ -119,7 +119,7 @@ is weak faith, how it ends, and how to endure it and comfort others.
 *Healing and demons* were added next. The beliefs are that Jesus physically healed people, that God heals in answer to prayer, that demons are real and obeyed Jesus, and that he gave his followers, and not only the Twelve, authority to drive them out in his name.
 The teachings are to pray for the sick, and to resist the devil without fear. We don't rest anything on Mark 16:17, because the earliest manuscripts lack Mark 16:9–20. Some passages promise much to the prayer of faith (James 5:15), and others show faithful people who were sick or afflicted (2 Timothy 4:20), so we list both and draw no rule from them.
 
-*Seeking God's guidance* was added last, with two teachings. Where Scripture leaves a choice open, believers should ask God for wisdom, take counsel and weigh it (James 1:5, Romans 12:2, Acts 15:6–28). And they should test any claim that God is leading, their own included, because the
+*Seeking God's guidance* was added last, with two teachings. Where Scripture leaves a choice open, believers should ask God for wisdom, take counsel and weigh it (James 1:5, Romans 12:2, Romans 15:14, Colossians 3:16, Acts 15:6–28). And they should test any claim that God is leading, their own included, because the
 Spirit doesn't lead people to do what God has forbidden (1 John 4:1, 1 Thessalonians 5:19–22, Galatians 5:16–25).
 
 == Matched pairs
