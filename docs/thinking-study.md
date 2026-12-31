@@ -43,6 +43,17 @@ across models either: Gemini at high and GPT at max think about four times as lo
 
 Results that go against these will be reported the same way as results that fit.
 
+## Gemini's rerun
+
+*Written on December 31, 2026, before the rerun.*
+
+Gemini's first run at high sent 10 blank replies, and a check showed that they came from sending its earlier thinking back to it with the conversation.
+So we ask Gemini every question in this study again, once, with that thinking left out. Everything else stays the same: the questions, the
+instructions, the level, both judges and the rule that a blank reply is a miss.
+
+The rerun replaces Gemini's first run in the main table, whichever way it comes out. The first run's scores stay reported beside it.
+Claude and GPT had their own earlier thinking sent back and sent no blank replies, so their runs stand.
+
 <!-- results -->
 ## Results of round one
 
