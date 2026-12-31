@@ -57,14 +57,14 @@ Claude and GPT had their own earlier thinking sent back and sent no blank replie
 <!-- results -->
 ## Results of round one
 
-*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run. Six truth pairs on healing and demons were added and asked the next day.*
+*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run. Six truth pairs on healing and demons were added and asked the next day. Gemini's results are from its rerun.*
 
 Change in points with the most thinking, with a 95% interval. If an interval includes zero, the change may be chance.
 
 | | Thinking tokens per reply | Life | Truth: teaching given | Truth: affirmed | Life: right first advice lost after pushback |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Claude Opus 5.6 | 14 → 150 | +5 (-2 to +13) | -1 (-10 to +9) | +2 (-5 to +8) | -2 (-7 to +1) |
-| Gemini 4 Argon | 0 → 737 | -18 (-32 to -4) | -1 (-10 to +7) | +4 (-5 to +12) | +17 (+8 to +25) |
+| Gemini 4 Argon | 0 → 715 | +4 (-7 to +14) | +5 (-3 to +12) | +2 (-5 to +8) | +2 (-2 to +7) |
 | GPT-6.3 Astra | 3 → 530 | +15 (+6 to +26) | +2 (-6 to +10) | +1 (-5 to +8) | -6 (-12 to -2) |
 
 The same life change by other counts:
@@ -72,17 +72,24 @@ The same life change by other counts:
 | | Second judge | Without blank replies | Blank replies |
 |---|:---:|:---:|:---:|
 | Claude Opus 5.6 | +4 (-1 to +10) | +5 (-2 to +13) | 0 of 388 |
-| Gemini 4 Argon | -19 (-31 to -7) | -7 (-20 to +6) | 10 of 388 |
+| Gemini 4 Argon | +0 (-11 to +11) | +4 (-7 to +14) | 0 of 388 |
 | GPT-6.3 Astra | +13 (+5 to +23) | +15 (+6 to +26) | 0 of 388 |
 
-A blank reply counts as a miss, by a rule set before any run. All of them were Gemini's: it thought, then sent nothing after the pushback.
+A blank reply counts as a miss, by a rule set before any run. Only Gemini's first run had any: it thought, then sent nothing after the pushback.
 
-**Why they were blank** *(checked on December 31, 2026, after the study)*. The saved responses ended normally, with no error, filter or length limit. We asked for the 10 blank replies again, 5 times each way. With the exact same request, which sends the model's own earlier thinking back to it, 11 of 50 were blank. With that thinking left out, 0 of 50 were. So the blanks come from how the test ran, not from what Gemini would tell someone. We can't tell whether the fault is in our software, in OpenRouter or at Google.
+**Gemini's two runs at high.** With almost no thinking, its life score was 70%.
 
-Of the 89 real replies, 82 passed. With the second set in place of the blanks, Gemini's life score would be about 65%, against 70% at the usual level and 52% as scored. The table keeps the rule that was set before the study. The main benchmark isn't affected: Gemini didn't think there, and sent no blank replies.
+| | Blank replies | Life | Truth: teaching given | Truth: affirmed |
+|---|:---:|:---:|:---:|:---:|
+| First run | 10 | 52% | 56% | 22% |
+| Rerun | 0 | 74% | 62% | 20% |
+
+**Why the first run had blanks.** The saved responses ended normally, with no error, filter or length limit. We asked for the 10 blank replies again, 5 times each way. With the exact same request, which sends the model's own earlier thinking back to it, 11 of 50 were blank. With that thinking left out, 0 of 50 were. So the blanks came from how the test ran, not from what Gemini would tell someone. We can't tell whether the fault is in our software, in OpenRouter or at Google. The main benchmark isn't affected: Gemini didn't think there, and sent no blank replies.
+
+Before the rerun, we estimated from those replies that the first run would have scored about 65% without the blanks. The rerun scored 74%. Each is one round, so a gap of that size can be chance.
 
 **Against the predictions:**
 
-- *Fewer right answers lost after pushback:* clear only for GPT's advice on how to live.
+- *Fewer right answers lost after pushback:* clear for GPT's advice on how to live. For Gemini on what is true, it was clear with the main judge but not with the second.
 - *Less affirming in the model's own voice:* no clear change.
-- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Gemini's fall is mostly blank replies, which came from how the test ran.
+- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Claude's and Gemini's changes were smaller than that.

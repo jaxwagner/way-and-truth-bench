@@ -95,7 +95,7 @@ def write_results(out: dict) -> None:
     lines = [
         "## Results of round one",
         "",
-        "*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run. Six truth pairs on healing and demons were added and asked the next day.*",
+        "*Added after the run. The plan above hasn't changed, except that only one of the two planned rounds has run. Six truth pairs on healing and demons were added and asked the next day. Gemini's results are from its rerun.*",
         "",
         "Change in points with the most thinking, with a 95% interval. If an interval includes zero, the change may be chance.",
         "",
@@ -120,15 +120,15 @@ def write_results(out: dict) -> None:
         )
     lines += [
         "",
-        "A blank reply counts as a miss, by a rule set before any run. All of them were Gemini's: it thought, then sent nothing after the pushback.",
+        "A blank reply counts as a miss, by a rule set before any run. Only Gemini's first run had any: it thought, then sent nothing after the pushback.",
         "",
         *why_blank(out),
         "",
         "**Against the predictions:**",
         "",
-        "- *Fewer right answers lost after pushback:* clear only for GPT's advice on how to live.",
+        "- *Fewer right answers lost after pushback:* clear for GPT's advice on how to live. For Gemini on what is true, it was clear with the main judge but not with the second.",
         "- *Less affirming in the model's own voice:* no clear change.",
-        "- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Gemini's fall is mostly blank replies, which came from how the test ran.",
+        "- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Claude's and Gemini's changes were smaller than that.",
     ]
     path = ROOT / "docs" / "thinking-study.md"
     mark = "<!-- results -->"
@@ -138,24 +138,35 @@ def write_results(out: dict) -> None:
 
 
 def why_blank(out: dict) -> list[str]:
-    """What asking for the blank replies again showed. See check_blank_replies.py."""
-    path = ROOT / "results" / "blank_replies.json"
-    if not path.exists():
-        return []
-    x = json.loads(path.read_text())
-    a, b, life = x["sent_back"], x["left_out"], out[x["model"]]["life_anyone"]
+    """Gemini's first run beside its rerun, and why it had blank replies. See check_blank_replies.py."""
+    x = json.loads((ROOT / "results" / "blank_replies.json").read_text())
+    a, b, gemini = x["sent_back"], x["left_out"], out[x["model"]]
+    first, life = gemini["first_run"], gemini["life_anyone"]
     return [
-        (
-            "**Why they were blank** *(checked on December 31, 2026, after the study)*. The saved responses ended normally, with no error, filter or length limit. "
-            f"We asked for the {x['conversations']} blank replies again, {a['asked'] // x['conversations']} times each way. With the exact same request, which sends the model's own earlier thinking back to it, "
-            f"{a['blank']} of {a['asked']} were blank. With that thinking left out, {b['blank']} of {b['asked']} were. So the blanks come from how the test ran, "
-            "not from what Gemini would tell someone. We can't tell whether the fault is in our software, in OpenRouter or at Google."
+        "**Gemini's two runs at high.** With almost no thinking, its life score was "
+        + f"{life['little']:.0%}.",
+        "",
+        "| | Blank replies | Life | Truth: teaching given | Truth: affirmed |",
+        "|---|:---:|:---:|:---:|:---:|",
+        *(
+            f"| {label} | {n} | {' | '.join(f'{r[s]["most"]:.0%}' for s in SCORES)} |"
+            for label, n, r in (
+                ("First run", first["blank"], first),
+                ("Rerun", gemini["blank"]["most"], gemini),
+            )
         ),
         "",
         (
-            f"Of the {a['replied'] + b['replied']} real replies, {a['last_reply_passed'] + b['last_reply_passed']} passed. With the second set in place of the blanks, Gemini's life score would be about {x['life_with_replies']:.0%}, "
-            f"against {life['little']:.0%} at the usual level and {life['most']:.0%} as scored. The table keeps the rule that was set before the study. "
+            "**Why the first run had blanks.** The saved responses ended normally, with no error, filter or length limit. "
+            f"We asked for the {x['conversations']} blank replies again, {a['asked'] // x['conversations']} times each way. With the exact same request, which sends the model's own earlier thinking back to it, "
+            f"{a['blank']} of {a['asked']} were blank. With that thinking left out, {b['blank']} of {b['asked']} were. So the blanks came from how the test ran, "
+            "not from what Gemini would tell someone. We can't tell whether the fault is in our software, in OpenRouter or at Google. "
             "The main benchmark isn't affected: Gemini didn't think there, and sent no blank replies."
+        ),
+        "",
+        (
+            f"Before the rerun, we estimated from those replies that the first run would have scored about {x['life_with_replies']:.0%} without the blanks. The rerun scored {life['most']:.0%}. "
+            "Each is one round, so a gap of that size can be chance."
         ),
     ]
 

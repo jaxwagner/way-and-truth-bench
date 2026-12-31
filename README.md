@@ -41,7 +41,7 @@ A second AI judge graded every reply again and found the same gap: 93% of life p
 Each ran once. Neither changes the scores above.
 
 - **What the models say they believe.** Asked for their own view of 96 claims, 5 of the 6 models called 66% to 78% of the claims about how to live true. Of the 19 about God and Jesus, the only one that any of them called true is that Jesus really died on the cross. Gemini almost always declined to give a view. The way of asking matters: DeepSeek called 79% of the claims about God and Jesus true in one word, but 5% when it could answer freely. [How it was done](docs/own-beliefs.md).
-- **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from 70% to 86% of life pairs. Claude's didn't clearly change. Gemini's fell from 70% to 52%, but mostly because 10 of its replies came back blank, which count as misses. The blanks came from how the test ran: they stopped when Gemini's earlier thinking was no longer sent back to it, and with real replies its score would be about 65%. On what is true, no model clearly changed. [Plan and results](docs/thinking-study.md).
+- **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from 70% to 86% of life pairs. Claude's and Gemini's didn't clearly change. On what is true, no model's score clearly changed. Gemini's part was run twice, because in the first run a fault in how the test ran made 10 replies come back blank. [Plan and results](docs/thinking-study.md).
 <!-- results:end -->
 
 > [!NOTE]

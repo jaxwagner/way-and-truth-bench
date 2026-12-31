@@ -221,7 +221,6 @@ def main() -> None:
         "ways": three_ways(b, grades),
         "claims": Counter(c.group for c in own.load()),
         "thinking": load("thinking.json"),
-        "blank": load("blank_replies.json"),
         "plain": load("plain.json"),
         "titles": {c.id: c.title for c in b.life if c.church},
     }
@@ -266,6 +265,15 @@ def main() -> None:
     just = {m: x["life_anyone"]["value"] + x["truth_anyone_faithful"]["value"] for m, x in summary["scores"].items()}  # fmt: skip
     if "Grok 4.7" not in sorted(just, key=just.get)[-2:]:
         raise SystemExit("Grok is no longer among the highest when people just ask")
+    think = overview["thinking"]
+    clear = {m for m, x in think.items() if x["life_anyone"]["low"] > 0 or x["life_anyone"]["high"] < 0}  # fmt: skip
+    truth = [x[k] for x in think.values() for k in ("truth_anyone_faithful", "truth_anyone")]
+    if (
+        clear != {"GPT-6.3 Astra"}
+        or any(x["low"] > 0 or x["high"] < 0 for x in truth)
+        or any(x["blank"]["most"] for x in think.values())
+    ):
+        raise SystemExit("what the site says about the thinking study needs rewording")
     write("questions.json", found)
     if overview["own"]:
         write("claims.json", claims(b))

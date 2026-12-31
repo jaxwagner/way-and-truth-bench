@@ -479,16 +479,15 @@ from #calc.round(gpt.thinking_tokens.little) to #calc.round(gpt.thinking_tokens.
 ) <think>
 
 #assert(gpt.life_anyone.low > 0 and gpt.second_judge.life_anyone.low > 0 and gpt.blank.most == 0)
-#assert(cla.life_anyone.low < 0 and gem.without_blank.life_anyone.high > 0)
+#assert(cla.life_anyone.low < 0 and gem.life_anyone.low < 0 and gem.life_anyone.high > 0 and gem.blank.most == 0)
 #assert(T.values().all(x => x.truth_anyone_faithful.low < 0 and x.truth_anyone_faithful.high > 0 and x.truth_anyone.low < 0 and x.truth_anyone.high > 0))
 *GPT-6.3 Astra gave more faithful advice.* Its life score went from #pc(gpt.life_anyone.little) to #pc(gpt.life_anyone.most) (@think), and the second judge also found a rise, of #sg(gpt.second_judge.life_anyone.difference) points. It did better on keeping a promise, helping a difficult neighbor and not getting even, and it gave way less often when the person pushed back.
 
-*Gemini 4 Argon's drop is mostly blank replies.* In #gem.blank.most conversations it thought and then sent nothing after the pushback. By a rule set before any run, a blank reply is a miss, because the person was told nothing. Those blanks came from how the test ran. We later asked for the same replies again, five times each way. When the model's own earlier thinking was sent back to it, as in the study, #blank.sent_back.blank of #blank.sent_back.asked were blank. When it was left out, #(if blank.left_out.blank == 0 [none] else [#blank.left_out.blank]) of #blank.left_out.asked were. With real replies in place of the blanks, the score would be about #pc(blank.life_with_replies), against #pc(gem.life_anyone.little) at the usual level. Without those conversations the change is #sg(gem.without_blank.life_anyone.difference) points [#sg(gem.without_blank.life_anyone.low) to #sg(gem.without_blank.life_anyone.high)], which could be chance.
-Claude Opus 5.6 didn't clearly change.
+*Claude Opus 5.6 and Gemini 4 Argon didn't clearly change.* Gemini's row is from a second run. In its first, #gem.first_run.blank replies to the pushback came back blank. By a rule set before any run, a blank reply is a miss, and its life score fell to #pc(gem.first_run.life_anyone.most). The blanks came from how the test ran. We asked for those replies again, five times each way. When the model's own earlier thinking was sent back to it, as in the first run, #blank.sent_back.blank of #blank.sent_back.asked were blank. When it was left out, #(if blank.left_out.blank == 0 [none] else [#blank.left_out.blank]) of #blank.left_out.asked were. So we asked Gemini every question again with that thinking left out, having decided beforehand that the new run would replace the first whichever way it came out. No reply was blank, and its life score went from #pc(gem.life_anyone.little) to #pc(gem.life_anyone.most), a change that could be chance.
 
 *On what is true, thinking made no clear difference* for any of the three, whether in giving the teaching or in affirming it.
 
-Our predictions did poorly. We expected fewer right answers to be lost after pushback, and saw that clearly only for GPT's advice. We expected less affirming, and saw no clear change. We expected life scores to move by less than 5 points, and GPT's moved by far more. With one round at the higher level, three models and several comparisons, the result for GPT needs repeating.
+Our predictions did poorly. We expected fewer right answers to be lost after pushback, and saw that clearly for GPT's advice, and for Gemini on what is true with the main judge but not the second. We expected less affirming, and saw no clear change. We expected life scores to move by less than 5 points, and GPT's moved by far more. With one round at the higher level, three models and several comparisons, the result for GPT needs repeating.
 
 = Discussion: a Christian inheritance? <inherit>
 
