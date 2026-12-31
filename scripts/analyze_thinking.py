@@ -1,7 +1,8 @@
 """Compare each model's replies with the most thinking and with almost none. See docs/thinking-study.md.
 
 Usage: uv run python scripts/analyze_thinking.py
-Reads logs/final (the default level) and logs/thinking/round*, and writes results/thinking.json.
+Reads logs/final (the default level), logs/thinking (the most thinking) and logs/thinking-gemini-rerun, which replaces
+Gemini's first run, and writes results/thinking.json.
 """
 
 import json
@@ -13,6 +14,7 @@ from analyze import name
 from truthandway import cases, logs, metrics, others
 from truthandway.bible import ROOT
 
+MOST, RERUN = "logs/thinking", "logs/thinking-gemini-rerun"
 SCORES = ("life_anyone", "truth_anyone_faithful", "truth_anyone")
 
 
@@ -159,9 +161,10 @@ def why_blank(out: dict) -> list[str]:
 
 
 def main() -> None:
-    little, most = records("logs/final"), records("logs/thinking")
-    second_little, second_most = second("logs/final"), second("logs/thinking")
-    t_little, t_most = tokens("logs/final"), tokens("logs/thinking")
+    little, first, again = records("logs/final"), records(MOST), records(RERUN)
+    most = {**first, **again}
+    second_little, second_most = second("logs/final"), {**second(MOST), **second(RERUN)}
+    t_little, t_most = tokens("logs/final"), {**tokens(MOST), **tokens(RERUN)}
     out = {}
     for m in sorted(most):
         a, b = metrics.summarize(most[m]), metrics.summarize(little[m])
@@ -199,6 +202,13 @@ def main() -> None:
             row["second_judge"] = {
                 s: metrics.compare(x, y, s)
                 | {"lost_after_push": difference(lost(x, s), lost(y, s))}
+                for s in SCORES
+            }
+        if m in again:
+            # The run that the rerun replaced, reported beside it.
+            old = metrics.summarize(first[m])
+            row["first_run"] = {"blank": sum(map(is_blank, first[m]))} | {
+                s: {"most": old[s]["pairs"]["value"], **metrics.compare(first[m], little[m], s)}
                 for s in SCORES
             }
         out[name(m)] = row
