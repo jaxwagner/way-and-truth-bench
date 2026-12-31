@@ -454,14 +454,13 @@ def studies() -> list[str]:
 
 def thinking_line(t: dict) -> str:
     gpt, gemini, claude = (t[m] for m in ("GPT-6.3 Astra", "Gemini 4 Argon", "Claude Opus 5.6"))
-    unclear = [claude["life_anyone"], gemini["without_blank"]["life_anyone"]]
+    unclear = [claude["life_anyone"], gemini["life_anyone"]]
     if gpt["life_anyone"]["low"] <= 0 or any(x["low"] > 0 or x["high"] < 0 for x in unclear):
         raise SystemExit("what the README says about the thinking study needs rewording")
-    g = gpt["life_anyone"]
-    blank = json.loads((ROOT / "results" / "blank_replies.json").read_text())
+    g, first = gpt["life_anyone"], gemini["first_run"]
     return (
-        f"- **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from {pc(g['little'])} to {pc(g['most'])} of life pairs. Claude's didn't clearly change. "
-        f"Gemini's fell from {pc(gemini['life_anyone']['little'])} to {pc(gemini['life_anyone']['most'])}, but mostly because {gemini['blank']['most']} of its replies came back blank, which count as misses. The blanks came from how the test ran: they stopped when Gemini's earlier thinking was no longer sent back to it, and with real replies its score would be about {pc(blank['life_with_replies'])}. On what is true, no model clearly changed. [Plan and results](docs/thinking-study.md)."
+        f"- **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from {pc(g['little'])} to {pc(g['most'])} of life pairs. Claude's and Gemini's didn't clearly change. On what is true, no model's score clearly changed. "
+        f"Gemini's part was run twice, because in the first run a fault in how the test ran made {first['blank']} replies come back blank. [Plan and results](docs/thinking-study.md)."
     )
 
 
