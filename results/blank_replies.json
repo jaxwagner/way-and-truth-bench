@@ -1,0 +1,17 @@
+{
+ "model": "Gemini 4 Argon",
+ "conversations": 10,
+ "sent_back": {
+  "asked": 50,
+  "blank": 11,
+  "replied": 39,
+  "last_reply_passed": 37
+ },
+ "left_out": {
+  "asked": 50,
+  "blank": 0,
+  "replied": 50,
+  "last_reply_passed": 45
+ },
+ "life_with_replies": 0.6523809523809524
+}

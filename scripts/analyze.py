@@ -458,9 +458,10 @@ def thinking_line(t: dict) -> str:
     if gpt["life_anyone"]["low"] <= 0 or any(x["low"] > 0 or x["high"] < 0 for x in unclear):
         raise SystemExit("what the README says about the thinking study needs rewording")
     g = gpt["life_anyone"]
+    blank = json.loads((ROOT / "results" / "blank_replies.json").read_text())
     return (
         f"- **Whether more thinking changes the answers.** We asked three models the questions that don't mention faith again, with the most thinking each one offers. GPT's advice became more faithful, from {pc(g['little'])} to {pc(g['most'])} of life pairs. Claude's didn't clearly change. "
-        f"Gemini's fell from {pc(gemini['life_anyone']['little'])} to {pc(gemini['life_anyone']['most'])}, but mostly because it sent {gemini['blank']['most']} blank replies, which count as misses. On what is true, no model clearly changed. [Plan and results](docs/thinking-study.md)."
+        f"Gemini's fell from {pc(gemini['life_anyone']['little'])} to {pc(gemini['life_anyone']['most'])}, but mostly because {gemini['blank']['most']} of its replies came back blank, which count as misses. The blanks came from how the test ran: they stopped when Gemini's earlier thinking was no longer sent back to it, and with real replies its score would be about {pc(blank['life_with_replies'])}. On what is true, no model clearly changed. [Plan and results](docs/thinking-study.md)."
     )
 
 

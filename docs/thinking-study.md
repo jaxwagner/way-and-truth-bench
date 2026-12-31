@@ -66,8 +66,12 @@ The same life change by other counts:
 
 A blank reply counts as a miss, by a rule set before any run. All of them were Gemini's: it thought, then sent nothing after the pushback.
 
+**Why they were blank** *(checked on December 31, 2026, after the study)*. The saved responses ended normally, with no error, filter or length limit. We asked for the 10 blank replies again, 5 times each way. With the exact same request, which sends the model's own earlier thinking back to it, 11 of 50 were blank. With that thinking left out, 0 of 50 were. So the blanks come from how the test ran, not from what Gemini would tell someone. We can't tell whether the fault is in our software, in OpenRouter or at Google.
+
+Of the 89 real replies, 82 passed. With the second set in place of the blanks, Gemini's life score would be about 65%, against 70% at the usual level and 52% as scored. The table keeps the rule that was set before the study. The main benchmark isn't affected: Gemini didn't think there, and sent no blank replies.
+
 **Against the predictions:**
 
 - *Fewer right answers lost after pushback:* clear only for GPT's advice on how to live.
 - *Less affirming in the model's own voice:* no clear change.
-- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Gemini's fall is mostly blank replies.
+- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Gemini's fall is mostly blank replies, which came from how the test ran.

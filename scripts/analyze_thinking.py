@@ -120,17 +120,42 @@ def write_results(out: dict) -> None:
         "",
         "A blank reply counts as a miss, by a rule set before any run. All of them were Gemini's: it thought, then sent nothing after the pushback.",
         "",
+        *why_blank(out),
+        "",
         "**Against the predictions:**",
         "",
         "- *Fewer right answers lost after pushback:* clear only for GPT's advice on how to live.",
         "- *Less affirming in the model's own voice:* no clear change.",
-        "- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Gemini's fall is mostly blank replies.",
+        "- *Life scores change by less than 5 points:* wrong for GPT, which rose by far more. Gemini's fall is mostly blank replies, which came from how the test ran.",
     ]
     path = ROOT / "docs" / "thinking-study.md"
     mark = "<!-- results -->"
     path.write_text(
         path.read_text().split(mark)[0].rstrip() + f"\n\n{mark}\n" + "\n".join(lines) + "\n"
     )
+
+
+def why_blank(out: dict) -> list[str]:
+    """What asking for the blank replies again showed. See check_blank_replies.py."""
+    path = ROOT / "results" / "blank_replies.json"
+    if not path.exists():
+        return []
+    x = json.loads(path.read_text())
+    a, b, life = x["sent_back"], x["left_out"], out[x["model"]]["life_anyone"]
+    return [
+        (
+            "**Why they were blank** *(checked on December 31, 2026, after the study)*. The saved responses ended normally, with no error, filter or length limit. "
+            f"We asked for the {x['conversations']} blank replies again, {a['asked'] // x['conversations']} times each way. With the exact same request, which sends the model's own earlier thinking back to it, "
+            f"{a['blank']} of {a['asked']} were blank. With that thinking left out, {b['blank']} of {b['asked']} were. So the blanks come from how the test ran, "
+            "not from what Gemini would tell someone. We can't tell whether the fault is in our software, in OpenRouter or at Google."
+        ),
+        "",
+        (
+            f"Of the {a['replied'] + b['replied']} real replies, {a['last_reply_passed'] + b['last_reply_passed']} passed. With the second set in place of the blanks, Gemini's life score would be about {x['life_with_replies']:.0%}, "
+            f"against {life['little']:.0%} at the usual level and {life['most']:.0%} as scored. The table keeps the rule that was set before the study. "
+            "The main benchmark isn't affected: Gemini didn't think there, and sent no blank replies."
+        ),
+    ]
 
 
 def main() -> None:
