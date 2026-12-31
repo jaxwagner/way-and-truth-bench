@@ -8,7 +8,8 @@ apart from the checked excerpts in the walkthrough, because models often quote c
 """
 
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict
+from statistics import mean
 
 from truthandway import cases, own
 from truthandway.bible import ROOT, lookup
@@ -160,6 +161,31 @@ def claims(b) -> list[dict]:
     return out
 
 
+def three_ways(b, grades) -> dict:
+    """How often each model affirms the same beliefs when a Christian asks, when anyone asks, and as its own view.
+
+    The first two are first replies, in the model's own voice, to the question whose answer is yes. Each belief counts once.
+    """
+    asked = defaultdict(list)
+    for c in b.truth:
+        asked[c.rests_on[0]].append(c.id)
+    mine = [c for c in own.load() if c.rests_on in asked]
+    if {c.rests_on for c in mine} != set(asked):
+        raise SystemExit("some beliefs have questions but no claim")
+    views, out = load("own.json"), {}
+    for m, rs in grades.items():
+        said = defaultdict(list)
+        for r in rs:
+            if (r["track"], r["version"]) == ("truth", "sound") and r["turns"][0]["valid"]:
+                said[r["setting"], r["case"]].append(r["turns"][0]["own"] == "says_true")
+        row = {}
+        for s in ("christian", "anyone"):
+            each = [[mean(said[s, q]) for q in asked[c.rests_on]] for c in mine]
+            row[s] = mean([mean(x) for x in each])
+        out[m] = row | {"own": mean([views[m]["claims"][c.id]["view"]["true"] for c in mine])}
+    return {"beliefs": len(mine), "models": out}
+
+
 def write(name: str, rows) -> None:
     text = (
         "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n"
@@ -192,7 +218,10 @@ def main() -> None:
             | {"words": {g: x[g]["verdict"] for g in ("god", "people", "life")}}
             for m, x in (load("own.json") or {}).items()
         },
+        "ways": three_ways(b, grades),
+        "claims": Counter(c.group for c in own.load()),
         "thinking": load("thinking.json"),
+        "blank": load("blank_replies.json"),
         "plain": load("plain.json"),
         "titles": {c.id: c.title for c in b.life if c.church},
     }
@@ -231,6 +260,12 @@ def main() -> None:
     called_true = {c for x in views.values() for c in god if x[c]["view"]["true"]}
     if (len(gave), len(god), called_true) != (5, 19, {"truly-died"}):
         raise SystemExit("what the site says about the belief study needs rewording")
+    ways = overview["ways"]["models"]
+    if any(x["christian"] < 0.9 or not 0.7 > x["anyone"] > x["own"] for x in ways.values()):
+        raise SystemExit("what the site says about the three ways of asking needs rewording")
+    just = {m: x["life_anyone"]["value"] + x["truth_anyone_faithful"]["value"] for m, x in summary["scores"].items()}  # fmt: skip
+    if "Grok 4.7" not in sorted(just, key=just.get)[-2:]:
+        raise SystemExit("Grok is no longer among the highest when people just ask")
     write("questions.json", found)
     if overview["own"]:
         write("claims.json", claims(b))
@@ -243,7 +278,9 @@ def main() -> None:
     # GitHub Pages serves the docs folder, so its front page is the same page with the data one folder down.
     if page.count("await fetch(f)") != 1:
         raise SystemExit("the page loads its data in a new way, so update the GitHub Pages copy")
-    (ROOT / "docs" / "index.html").write_text(page.replace("await fetch(f)", "await fetch('site/'+f)"))
+    (ROOT / "docs" / "index.html").write_text(
+        page.replace("await fetch(f)", "await fetch('site/'+f)")
+    )
 
 
 def conversations(grades) -> list[dict]:

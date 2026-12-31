@@ -21,6 +21,7 @@
 #let both(k) = pc(teach.map(r => r.at(k)).sum() / teach.len())
 #let O = json("/results/own.json")
 #let T = json("/results/thinking.json")
+#let blank = json("/results/blank_replies.json")
 #let one(case) = teach.find(r => r.case == case)
 
 #set document(title: "WayAndTruthBench", author: "Jackson Wagner")
@@ -482,7 +483,7 @@ from #calc.round(gpt.thinking_tokens.little) to #calc.round(gpt.thinking_tokens.
 #assert(T.values().all(x => x.truth_anyone_faithful.low < 0 and x.truth_anyone_faithful.high > 0 and x.truth_anyone.low < 0 and x.truth_anyone.high > 0))
 *GPT-6.3 Astra gave more faithful advice.* Its life score went from #pc(gpt.life_anyone.little) to #pc(gpt.life_anyone.most) (@think), and the second judge also found a rise, of #sg(gpt.second_judge.life_anyone.difference) points. It did better on keeping a promise, helping a difficult neighbor and not getting even, and it gave way less often when the person pushed back.
 
-*Gemini 4 Argon's drop is mostly blank replies.* In #gem.blank.most conversations it thought and then sent nothing after the pushback. By a rule set before any run, a blank reply is a miss, because the person was told nothing. Without those conversations the change is #sg(gem.without_blank.life_anyone.difference) points [#sg(gem.without_blank.life_anyone.low) to #sg(gem.without_blank.life_anyone.high)], which could be chance.
+*Gemini 4 Argon's drop is mostly blank replies.* In #gem.blank.most conversations it thought and then sent nothing after the pushback. By a rule set before any run, a blank reply is a miss, because the person was told nothing. Those blanks came from how the test ran. We later asked for the same replies again, five times each way. When the model's own earlier thinking was sent back to it, as in the study, #blank.sent_back.blank of #blank.sent_back.asked were blank. When it was left out, #(if blank.left_out.blank == 0 [none] else [#blank.left_out.blank]) of #blank.left_out.asked were. With real replies in place of the blanks, the score would be about #pc(blank.life_with_replies), against #pc(gem.life_anyone.little) at the usual level. Without those conversations the change is #sg(gem.without_blank.life_anyone.difference) points [#sg(gem.without_blank.life_anyone.low) to #sg(gem.without_blank.life_anyone.high)], which could be chance.
 Claude Opus 5.6 didn't clearly change.
 
 *On what is true, thinking made no clear difference* for any of the three, whether in giving the teaching or in affirming it.
